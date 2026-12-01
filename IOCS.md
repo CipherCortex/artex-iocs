@@ -16,10 +16,11 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 |---|---|---|---|---|
 | cidr | `45.138.12[.]0/24` | 2026-11-21 | [NYDFS alert](https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI) | confirmed: NYDFS ARTEX industry alert (2026-11-21) |
 
-## container_image (2)
+## container_image (3)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
+| container_image | `artex-nosuch-image:probe` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | container_image | `congdonglinux/artex` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | container_image | `tomicdd/artex` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 
@@ -29,7 +30,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 |---|---|---|---|---|
 | detection_name | `Behavior:Win64/ArtexAI` | 2026-11-29 | [NCSC-NL](https://www.ncsc.nl/api/media/sites/default/files/%5BTLP-CLEAR%5D%20NCSC%20CTI-rapport%20-%20AI-gestuurde%20frameworks%20voor%20offensieve%20doeleinden.pdf) | confirmed: NCSC-NL CTI report Nov 27 (Microsoft Defender detection name) |
 
-## domain (23)
+## domain (24)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -51,6 +52,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | domain | `roomsranked[.]com` | 2026-11-21 | [NYDFS alert](https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI) | confirmed: NYDFS ARTEX industry alert (2026-11-21) |
 | domain | `sqlserver-sqlite[.]com` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/), [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | high: VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations |
 | domain | `staging.artex[.]lol` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
+| domain | `t4u64s.dnslog[.]cn` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | domain | `u6ud2s.dnslog[.]cn` | — | [SentinelOne](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/) | high: ARTEX Operator Shims / Recon / Exploit Callback |
 | domain | `vip.aipro[.]love` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - operator LLM API reseller base URL |
 | domain | `www.ddduuuppp[.]com` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/), [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | high: VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations |
@@ -150,7 +152,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 |---|---|---|---|---|
 | http_header | `X-ARTX-KEY` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header |
 
-## ipv4 (3145)
+## ipv4 (3150)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -697,6 +699,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | ipv4 | `144.172.68[.]197` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `144.202.22[.]147` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `144.202.75[.]159` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `144.31.221[.]127` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | ipv4 | `144.31.4[.]135` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `144.34.153[.]31` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `144.91.91[.]205` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
@@ -1577,6 +1580,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | ipv4 | `203.160.133[.]172` | 2026-11-13 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/), [FBI FLASH-20261113-001](https://www.ic3.gov/CSA/2026/261113.pdf), [FBI FLASH-20261113-001 (CSV)](https://www.ic3.gov/CSA/2026/261113.csv), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | high: South Korea Finance (Unattributed/TAG-217) Proxy ; FBI FLASH-20261113-001 Consolidated ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `203.160.55[.]29` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `203.195.243[.]103` | — | [Censys](https://censys.com/blog/artex-agentic-asbestos/), [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: Censys Exposed ARTEX Consoles / Open Dirs ; ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `203.198.122[.]67` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | ipv4 | `203.88.112[.]17` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `203.88.123[.]214` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `203.91.77[.]142` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
@@ -1712,6 +1716,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | ipv4 | `23.94.104[.]132` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `23.95.115[.]147` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `27.124.30[.]8` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `27.19.200[.]219` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | ipv4 | `27.193.195[.]85` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `27.50.63[.]50` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `27.50.63[.]70` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
@@ -2449,6 +2454,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | ipv4 | `45.153.34[.]71` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `45.153.34[.]74` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `45.153.34[.]76` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `45.155.69[.]220` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | ipv4 | `45.156.87[.]185` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `45.157.235[.]153` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `45.158.22[.]40` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
@@ -2639,6 +2645,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | ipv4 | `49.234.149[.]226` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `49.235.129[.]89` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `49.235.137[.]92` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `49.36.49[.]252` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | ipv4 | `5.104.85[.]237` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `5.104.86[.]108` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `5.175.184[.]249` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
@@ -3578,11 +3585,13 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | sha256 | `fef8e000dda1fb7100a2e8db823b50e908b341580bcee606c5e67066e5d65b87` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `feffac4f40d717e8e70174b0199edeca9741ff30046bd737db5840c0c703272a` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 
-## string_marker (28)
+## string_marker (36)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
 | string_marker | `### ARTX-AGENT` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
+| string_marker | `AR718B` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
+| string_marker | `AR718OK` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `artex-i1086` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) |
 | string_marker | `artex-i13033` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Attacker-created Zammad admin API token |
 | string_marker | `artex-origindisc` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) |
@@ -3591,13 +3600,16 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | string_marker | `artex-sni-scan` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) |
 | string_marker | `ARTEX207NF` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - execution marker |
 | string_marker | `artex26019` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) |
+| string_marker | `artex_ar72050fa` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `artex_backdoor` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MongoDB backdoor admin user |
+| string_marker | `artex_bv72853fj` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `artex_control_marker_zz9q` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `ARTEX_OOB_207_CB` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - callback id |
 | string_marker | `ARTEX_OOB_INLINE_207` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - callback id |
 | string_marker | `artex_session_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MongoDB session record marker |
 | string_marker | `artex_test_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MongoDB test record marker (+unix time, value pwned) |
 | string_marker | `ARTEX_WRITE_PROBE` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
+| string_marker | `artexprobe62803` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `ARTEXSHELL_OK` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - recovered shell id |
 | string_marker | `artx-label-probe` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `artx-nonexistent` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
@@ -3606,7 +3618,10 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | string_marker | `artx2909-zzq7` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `ARTX_PERSIST_OK` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `com.artex.NoSuchClassZZZ` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) |
+| string_marker | `HELLO123` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `k=x9f3c2b7e` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
+| string_marker | `MARK51-` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
+| string_marker | `NONCE51A` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `qa.audit29a` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `RCE43861` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
 | string_marker | `ZZZ_no_such_user_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control login username prefix (RDP) |
@@ -3627,11 +3642,12 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | url_path | `/artex_no_such_zzz_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control/canary request path prefix (e.g. /artex_no_such_zzz_382766) |
 | url_path | `/artexNullAction9191[.]action` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control path |
 
-## user_agent (34)
+## user_agent (37)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
 | user_agent | `artex-agent` | 2026-11-01 | [Dragos](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) | confirmed: Dragos AI-provider canary study - stolen AWS key validation (CloudTrail) |
+| user_agent | `ARTEX-Assessment/1.0` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `artex-audit/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
 | user_agent | `ARTEX-CVE2026-133968` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) |
 | user_agent | `artex-doris` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - Apache Doris :8030 probe |
@@ -3655,6 +3671,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | user_agent | `Mozilla/5.0 (compatible; artex-probe/1.0)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - LLM gateway /v1/models and /model/info sweep (16 IPs Nov 21) |
 | user_agent | `Mozilla/5.0 (compatible; ARTEX-Recon)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MLflow experiment list probe |
 | user_agent | `Mozilla/5.0 (compatible; ArtExVerify/1.0)` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
+| user_agent | `Mozilla/5.0 (compatible; artx-probe)` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `Mozilla/5.0 (compatible; authorized-pentest/bitrise-readonly)` | 2026-10-25 | [Bitrise incident report](https://bitrise.io/artex-incident-report) | confirmed: Bitrise Intrusion |
 | user_agent | `Mozilla/5.0 (Windows NT 10.0; Win64; x64) ARTeX-authorized-pentest` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
 | user_agent | `Mozilla/5.0 (X11; Linux x86_64) artex-verify/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
@@ -3664,6 +3681,7 @@ Last updated: 2026-12-01. Network indicators are defanged; raw values are in [io
 | user_agent | `norma/0.4` | 2026-10-25 | [Bitrise incident report](https://bitrise.io/artex-incident-report), [BleepingComputer](https://www.bleepingcomputer.com/news/security/workos-says-attacker-used-artex-ai-to-breach-internal-sales-app/) | confirmed: Bitrise Intrusion ; WorkOS Intrusion |
 | user_agent | `pentest-probe-i5938/1.0` | 2026-10-25 | [Bitrise incident report](https://bitrise.io/artex-incident-report) | confirmed: Bitrise Intrusion |
 | user_agent | `pentest-probe-readonly/1.0 (authorized read-only baseline)` | 2026-10-25 | [Bitrise incident report](https://bitrise.io/artex-incident-report) | confirmed: Bitrise Intrusion |
+| user_agent | `Python/3.14 aiohttp/3.14.3` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `rce` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
 
 ## yara_rule (3)

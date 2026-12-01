@@ -15,18 +15,18 @@ Generated 2026-12-01 by `analyze.py` from `iocs.csv`. Every figure here is compu
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 addresses | 4748 |
-| Reported in public sources (not leads) | 3145 |
+| Unique IPv4 addresses | 4753 |
+| Reported in public sources (not leads) | 3150 |
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
-| Both reported and console | 2130 (67.7% of reported) |
+| Both reported and console | 2130 (67.6% of reported) |
 | Leads only (source says suspected) | 78 |
-| Reported with confirmed/high confidence | 98 |
+| Reported with confirmed/high confidence | 103 |
 
-Indicator rows by type: host 3707, ipv4 3223, sha256 244, file_path 46, user_agent 35, string_marker 28, domain 23, exploited_cve 20, email 7, account 3, md5 3, sha1 3, url 3, url_path 3, yara_rule 3, cidr 2, container_image 2, scheduled_task 2, asn 1, detection_name 1, http_header 1, ipv6 1
+Indicator rows by type: host 3710, ipv4 3228, sha256 244, file_path 46, user_agent 38, string_marker 36, domain 24, exploited_cve 20, email 7, account 3, container_image 3, md5 3, sha1 3, url 3, url_path 3, yara_rule 3, cidr 2, scheduled_task 2, asn 1, detection_name 1, http_header 1, ipv6 1
 
 ## Network blocks
 
-- 2803 distinct /24s. 438 hold 2 or more IPs, covering 2383 IPs (50.2%).
+- 2808 distinct /24s. 438 hold 2 or more IPs, covering 2383 IPs (50.1%).
 - 29 /24s hold 10 or more IPs, 1262 IPs in total. No /24 is fully populated; the densest holds 245 of 256 addresses.
 - 83 contiguous runs of 3 or more consecutive IPs cover 1237 IPs. The longest is 92.255.57.17–92.255.57.254 (238 addresses, SERVER-MANIA - B2 Net Solutions Inc.).
 
@@ -106,7 +106,7 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 ## Hosting: ASNs and countries
 
-430 ASNs in total. The top 10 hold 2378 IPs (50.1%).
+434 ASNs in total. The top 10 hold 2378 IPs (50.0%).
 
 | ASN | Org | IPs | % of all | Reported | Console | Top CC |
 |---|---|---|---|---|---|---|
@@ -139,14 +139,14 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 | Country | IPs | % of all | Reported | Console |
 |---|---|---|---|---|
 | US | 1590 | 33.5% | 1211 | 1328 |
-| CN | 1164 | 24.5% | 559 | 993 |
-| HK | 784 | 16.5% | 532 | 669 |
+| CN | 1165 | 24.5% | 560 | 993 |
+| HK | 785 | 16.5% | 533 | 669 |
 | CA | 295 | 6.2% | 269 | 67 |
 | LT | 121 | 2.5% | 114 | 27 |
 | DE | 107 | 2.3% | 67 | 90 |
 | SG | 105 | 2.2% | 67 | 86 |
 | IT | 82 | 1.7% | 82 | 2 |
-| GB | 65 | 1.4% | 40 | 44 |
+| GB | 67 | 1.4% | 42 | 44 |
 | FR | 60 | 1.3% | 25 | 52 |
 | MY | 53 | 1.1% | 34 | 44 |
 | ?? | 45 | 0.9% | 0 | 0 |
@@ -156,24 +156,24 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 ## Ports and services (host rows)
 
-3701 hosts have port data from Shodan, Censys or Shodan host lookups.
+3704 hosts have port data from Shodan, Censys or Shodan host lookups.
 
 | Port | Hosts | % |
 |---|---|---|
-| 8787 | 2352 | 63.6% |
-| 443 | 935 | 25.3% |
+| 8787 | 2352 | 63.5% |
+| 443 | 936 | 25.3% |
 | 8790 | 296 | 8.0% |
-| 80 | 273 | 7.4% |
+| 80 | 275 | 7.4% |
 | 8443 | 64 | 1.7% |
-| 8080 | 49 | 1.3% |
-| 22 | 37 | 1.0% |
+| 8080 | 50 | 1.3% |
+| 22 | 39 | 1.1% |
 | 8789 | 20 | 0.5% |
 | 18800 | 19 | 0.5% |
 | 19000 | 19 | 0.5% |
 | 8081 | 17 | 0.5% |
 | 8090 | 16 | 0.4% |
 | 3000 | 15 | 0.4% |
-| 9443 | 14 | 0.4% |
+| 9443 | 15 | 0.4% |
 | 8888 | 13 | 0.4% |
 
 Most common port sets:
@@ -210,10 +210,10 @@ Brand = the part of the HTML title before the separator. There are 64 distinct b
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
 | TGSEC 社区专属版 | 4 | 0 | AS51167 |
-| LMTex | 3 | 0 | AS136188 |
+| LMTex | 3 | 0 | AS62468 |
 | ARTP | 2 | 2 | AS932 |
-| 鲲鹏渗透 | 2 | 1 | AS36352 |
-| Artex 远端实例 | 2 | 0 | AS42960 |
+| 鲲鹏渗透 | 2 | 1 | AS136907 |
+| Artex 远端实例 | 2 | 0 | AS22439 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
 | 888 | 2 | 0 | AS979 |
 | SHRIKE | 2 | 0 | AS4907 |
@@ -239,7 +239,7 @@ Pivot types:
 
 | Sources naming the IP | IPs |
 |---|---|
-| 1 | 551 |
+| 1 | 556 |
 | 2 | 2527 |
 | 3 | 61 |
 | 4 | 3 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-345 of 3654 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 62, 2026-11: 259
+363 of 3672 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 62, 2026-11: 259, 2026-12: 18
 
 | Busiest dates | Indicators |
 |---|---|
@@ -270,7 +270,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | 2026-11-29 | 46 |
 | 2026-11-25 | 32 |
 | 2026-11-21 | 23 |
-| 2026-10-31 | 17 |
+| 2026-12-01 | 18 |
 
 ## Hashes, files, domains, user agents, CVEs, emails
 
@@ -291,7 +291,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 **File paths:** 46 in total. Style: bare 38, unix_abs 6, windows 2. Extensions: .sh 13, (none) 10, .txt 6, .py 5, .php 4, .jar 3, .class 1, .dll 1. 11 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
-**Domains:** 23 in total. TLDs: .com 10, .cn 3, .lol 2, .pro 2, .site 1, .cc 1, .top 1, .cloud 1, .xyz 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (2), trycloudflare.com (1).
+**Domains:** 24 in total. TLDs: .com 10, .cn 4, .lol 2, .pro 2, .site 1, .cc 1, .top 1, .cloud 1, .xyz 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (3), trycloudflare.com (1).
 
 | Domain | TLD | Registrar (RDAP) | Created (RDAP) |
 |---|---|---|---|
@@ -313,13 +313,14 @@ Pairwise overlap of the top sources (IPs named by both):
 | roomsranked[.]com | com | NameCheap, Inc. | 2026-09-14 |
 | sqlserver-sqlite[.]com | com | GoDaddy.com, LLC | 2026-09-10 |
 | staging[.]artex[.]lol | lol | Porkbun LLC | 2026-10-13 |
+| t4u64s[.]dnslog[.]cn | cn | — | — |
 | u6ud2s[.]dnslog[.]cn | cn | — | — |
 | vip[.]aipro[.]love | love | Alibaba Cloud Computing Ltd. | 2025-10-17 |
 | www[.]ddduuuppp[.]com | com | GoDaddy.com, LLC | 2026-03-02 |
 | xcai[.]pro | pro | — | — |
 | zeofast[.]cn | cn | — | — |
 
-**User agents (35):** self-identifying ARTEX/ARTX 26, other 3, pentest/probe-themed 3, norma/* (agent web-fetch) 2, browser-like 1. 27 of 33 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
+**User agents (38):** self-identifying ARTEX/ARTX 28, other 4, pentest/probe-themed 3, norma/* (agent web-fetch) 2, browser-like 1. 30 of 41 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
 
 **Exploited CVEs (20) by year:** 2017: 4, 2019: 1, 2020: 2, 2021: 2, 2022: 1, 2024: 1, 2025: 2, 2026: 7.
 
@@ -327,9 +328,9 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Reuse between confirmed infrastructure and console hosts
 
-- 18 of 98 confirmed/high reported IPs were themselves seen serving an ARTEX console.
+- 18 of 103 confirmed/high reported IPs were themselves seen serving an ARTEX console.
 - 20 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
-- 39 of 59 ASNs carrying confirmed/high IPs also host ARTEX consoles.
+- 40 of 64 ASNs carrying confirmed/high IPs also host ARTEX consoles.
 
 | IP | ASN | Org | Sources |
 |---|---|---|---|

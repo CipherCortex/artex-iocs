@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-01",
- "count": 7361,
+ "count": 7382,
  "iocs": [
   {
    "type": "account",
@@ -60,6 +60,16 @@
    "source_name": "NYDFS alert",
    "confidence": "confirmed",
    "notes": "NYDFS ARTEX industry alert (2026-11-21)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "container_image",
+   "indicator": "artex-nosuch-image:probe",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -270,6 +280,16 @@
    "source_name": "Eye Security",
    "confidence": "confirmed",
    "notes": "Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "domain",
+   "indicator": "t4u64s.dnslog.cn",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -6810,6 +6830,16 @@
    "source_name": "Cisco Talos IOCs | ReversingLabs IOC CSV",
    "confidence": "medium",
    "notes": "ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "ipv4",
+   "indicator": "144.31.221.127",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -15844,6 +15874,16 @@
   },
   {
    "type": "ipv4",
+   "indicator": "203.198.122.67",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "ipv4",
    "indicator": "203.88.112.17",
    "first_reported": "",
    "source_url": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt | https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv",
@@ -17210,6 +17250,16 @@
    "source_name": "Cisco Talos IOCs | ReversingLabs IOC CSV",
    "confidence": "medium",
    "notes": "ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "ipv4",
+   "indicator": "27.19.200.219",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -24624,6 +24674,16 @@
   },
   {
    "type": "ipv4",
+   "indicator": "45.155.69.220",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "ipv4",
    "indicator": "45.156.87.185",
    "first_reported": "",
    "source_url": "https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt | https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv",
@@ -26570,6 +26630,16 @@
    "source_name": "Cisco Talos IOCs | ReversingLabs IOC CSV",
    "confidence": "medium",
    "notes": "ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "ipv4",
+   "indicator": "49.36.49.252",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -35834,6 +35904,26 @@
   },
   {
    "type": "string_marker",
+   "indicator": "AR718B",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "string_marker",
+   "indicator": "AR718OK",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "string_marker",
    "indicator": "artex-i1086",
    "first_reported": "2026-11-29",
    "source_url": "https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/",
@@ -35914,12 +36004,32 @@
   },
   {
    "type": "string_marker",
+   "indicator": "artex_ar72050fa",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "string_marker",
    "indicator": "artex_backdoor",
    "first_reported": "2026-11-27",
    "source_url": "https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/",
    "source_name": "Terrace Networks",
    "confidence": "confirmed",
    "notes": "Terrace Networks sensor telemetry (Nov 3-23) - MongoDB backdoor admin user",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "string_marker",
+   "indicator": "artex_bv72853fj",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -35980,6 +36090,16 @@
    "source_name": "Eye Security",
    "confidence": "confirmed",
    "notes": "Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "string_marker",
+   "indicator": "artexprobe62803",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -36064,12 +36184,42 @@
   },
   {
    "type": "string_marker",
+   "indicator": "HELLO123",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "string_marker",
    "indicator": "k=x9f3c2b7e",
    "first_reported": "2026-11-29",
    "source_url": "https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/",
    "source_name": "Eye Security",
    "confidence": "confirmed",
    "notes": "Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "string_marker",
+   "indicator": "MARK51-",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "string_marker",
+   "indicator": "NONCE51A",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -36170,6 +36320,16 @@
    "source_name": "Dragos",
    "confidence": "confirmed",
    "notes": "Dragos AI-provider canary study - stolen AWS key validation (CloudTrail)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "user_agent",
+   "indicator": "ARTEX-Assessment/1.0",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -36404,6 +36564,16 @@
   },
   {
    "type": "user_agent",
+   "indicator": "Mozilla/5.0 (compatible; artx-probe)",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "user_agent",
    "indicator": "Mozilla/5.0 (compatible; authorized-pentest/bitrise-readonly)",
    "first_reported": "2026-10-25",
    "source_url": "https://bitrise.io/artex-incident-report",
@@ -36500,6 +36670,16 @@
    "source_name": "Bitrise incident report",
    "confidence": "confirmed",
    "notes": "Bitrise Intrusion",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "user_agent",
+   "indicator": "Python/3.14 aiohttp/3.14.3",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild",
+   "source_name": "cypho.io",
+   "confidence": "confirmed",
+   "notes": "Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29)",
    "added": "2026-12-01"
   },
   {
@@ -49714,6 +49894,16 @@
   },
   {
    "type": "host",
+   "indicator": "45.155.69.220",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild | https://www.shodan.io/host/45.155.69.220 | https://search.censys.io/hosts/45.155.69.220",
+   "source_name": "cypho.io | Shodan (pivot) | Censys (pivot)",
+   "confidence": "reported-confirmed",
+   "notes": "reported; ports=22,80,9100,9443; org=PSB HOSTING LTD; asn=AS214927; cc=SG; pivot=Reported by cypho.io",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "host",
    "indicator": "45.156.87.111",
    "first_reported": "2026-11-17",
    "source_url": "https://www.shodan.io/host/45.156.87.111 | https://search.censys.io/hosts/45.156.87.111",
@@ -61684,6 +61874,16 @@
   },
   {
    "type": "host",
+   "indicator": "144.31.221.127",
+   "first_reported": "2026-12-01",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild | https://www.shodan.io/host/144.31.221.127 | https://search.censys.io/hosts/144.31.221.127",
+   "source_name": "cypho.io | Shodan (pivot) | Censys (pivot)",
+   "confidence": "reported-confirmed",
+   "notes": "reported; ports=22,80,443,8080,22222; org=VPSPay Networks LTD; asn=AS210457; cc=US; pivot=Reported by cypho.io; title=Welcome to nginx!",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "host",
    "indicator": "144.31.237.60",
    "first_reported": "2026-12-01",
    "source_url": "https://www.shodan.io/host/144.31.237.60 | https://search.censys.io/hosts/144.31.237.60",
@@ -72410,6 +72610,16 @@
    "source_name": "Censys | Cisco Talos IOCs | ReversingLabs IOC CSV | Shodan (pivot) | Censys (pivot)",
    "confidence": "reported-medium+pivot",
    "notes": "reported; ports=8081; org=Tencent cloud computing (Beijing) Co., Ltd.; asn=AS45090; cc=CN; pivot=Reported by Censys | Cisco Talos IOCs | ReversingLabs IOC CSV; Shodan http.title:\"自主渗透测试控制台\"; title=ARTEX — 自主渗透测试控制台",
+   "added": "2026-12-01"
+  },
+  {
+   "type": "host",
+   "indicator": "203.198.122.67",
+   "first_reported": "2026-11-30",
+   "source_url": "https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild | https://www.shodan.io/host/203.198.122.67 | https://search.censys.io/hosts/203.198.122.67",
+   "source_name": "cypho.io | Shodan (pivot) | Censys (pivot)",
+   "confidence": "reported-confirmed",
+   "notes": "reported; ports=777,10010; org=Hong Kong Telecommunications (HKT) Limited Mass Internet; asn=AS4760; cc=HK; pivot=Reported by cypho.io",
    "added": "2026-12-01"
   },
   {

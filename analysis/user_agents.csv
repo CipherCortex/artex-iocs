@@ -1,5 +1,6 @@
 user_agent,family
 artex-agent,self-identifying ARTEX/ARTX
+ARTEX-Assessment/1.0,self-identifying ARTEX/ARTX
 artex-audit/1.0,self-identifying ARTEX/ARTX
 ARTEX-CVE2026-133968,self-identifying ARTEX/ARTX
 artex-doris,self-identifying ARTEX/ARTX
@@ -23,6 +24,7 @@ Mozilla/5.0 (compatible; ARTEX-F5-FP),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; artex-probe/1.0),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; ARTEX-Recon),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; ArtExVerify/1.0),self-identifying ARTEX/ARTX
+Mozilla/5.0 (compatible; artx-probe),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; authorized-pentest/bitrise-readonly),pentest/probe-themed
 Mozilla/5.0 (Windows NT 10.0; Win64; x64) ARTeX-authorized-pentest,self-identifying ARTEX/ARTX
 Mozilla/5.0 (X11; Linux x86_64) artex-verify/1.0,self-identifying ARTEX/ARTX
@@ -33,4 +35,5 @@ norma/*,norma/* (agent web-fetch)
 norma/0.4,norma/* (agent web-fetch)
 pentest-probe-i5938/1.0,pentest/probe-themed
 pentest-probe-readonly/1.0 (authorized read-only baseline),pentest/probe-themed
+Python/3.14 aiohttp/3.14.3,other
 rce,other
