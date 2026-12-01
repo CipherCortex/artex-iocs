@@ -1,0 +1,353 @@
+# ARTEX IOC analysis
+
+Generated 2026-12-01 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+
+## Method and caveats
+
+- **IP universe:** every `ipv4` row (reported, including unconfirmed leads) plus every IPv4 `host` row (Shodan/Censys console pivots). IPv6 hosts are excluded from the block maths.
+- **ASN and country** come from the free [iptoasn.com](https://iptoasn.com) dataset, so country is the BGP/registry country, not geolocation. Domain registrar and creation dates come from public RDAP, where the registry offers it.
+- **"Reported"** means a public source names the IP in an ARTEX context. **"Console pivot"** means Shodan or Censys saw the host serving an ARTEX (or fork) console, matched by favicon or title. **An exposed console is not proof of malicious use**: red teams and researchers run ARTEX too. Pivot-derived rows are leads.
+- Vendor bulk lists (Talos, ReversingLabs) were themselves partly built from console scanning, so console/vendor overlap is expected and is not independent confirmation.
+- First-reported dates are only filled where the source gives a date. Most bulk-list rows have none, so the timeline covers a subset.
+- Hosting concentration shows where operators rent infrastructure. It does not by itself make a provider malicious.
+
+## Overview
+
+| Metric | Value |
+|---|---|
+| Unique IPv4 addresses | 4748 |
+| Reported in public sources (not leads) | 3145 |
+| Seen serving an ARTEX/fork console (pivot) | 3657 |
+| Both reported and console | 2130 (67.7% of reported) |
+| Leads only (source says suspected) | 78 |
+| Reported with confirmed/high confidence | 98 |
+
+Indicator rows by type: host 3707, ipv4 3223, sha256 244, file_path 46, user_agent 35, string_marker 28, domain 23, exploited_cve 20, email 7, account 3, md5 3, sha1 3, url 3, url_path 3, yara_rule 3, cidr 2, container_image 2, scheduled_task 2, asn 1, detection_name 1, http_header 1, ipv6 1
+
+## Network blocks
+
+- 2803 distinct /24s. 438 hold 2 or more IPs, covering 2383 IPs (50.2%).
+- 29 /24s hold 10 or more IPs, 1262 IPs in total. No /24 is fully populated; the densest holds 245 of 256 addresses.
+- 83 contiguous runs of 3 or more consecutive IPs cover 1237 IPs. The longest is 92.255.57.17–92.255.57.254 (238 addresses, SERVER-MANIA - B2 Net Solutions Inc.).
+
+### Run-length pattern
+
+Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×7, 125 IPs ×2, 238 IPs ×1, 13 IPs ×1, 10 IPs ×1. 16 runs are exactly 29 consecutive addresses (PEG-SV - PEG TECH INC 8, YANCYLIMITED-AS-HK - Yancy Limited 8), and 8 of them start at offset 1 of a /27. That pattern fits whole /27 allocations (32 addresses, less network, gateway and broadcast) filled with ARTEX consoles.
+
+### Densest /24 blocks
+
+| /24 | IPs | Reported | Console | Conf/high | ASN | Org | CC |
+|---|---|---|---|---|---|---|---|
+| 92.255.57.0/24 | 245 | 245 | 30 | 0 | AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | CA |
+| 38.11.173.0/24 | 125 | 125 | 125 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 38.11.221.0/24 | 125 | 125 | 125 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 91.224.92.0/24 | 111 | 110 | 19 | 1 | AS209605 | hostbaltic UAB Host Baltic | LT |
+| 152.89.170.0/24 | 82 | 82 | 2 | 0 | AS212271 | C1V Cinzia Tocci trading as Lumanex Srl | IT |
+| 103.48.132.0/24 | 29 | 29 | 29 | 0 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.15.0/24 | 29 | 29 | 29 | 0 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.18.0/24 | 29 | 29 | 29 | 0 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.22.0/24 | 29 | 29 | 29 | 0 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.27.0/24 | 29 | 29 | 29 | 0 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.34.0/24 | 29 | 29 | 29 | 0 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.57.0/24 | 29 | 29 | 29 | 0 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.85.0/24 | 29 | 29 | 29 | 0 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 38.11.56.0/24 | 29 | 29 | 29 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 38.11.63.0/24 | 29 | 29 | 29 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 38.12.72.0/24 | 29 | 29 | 29 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 38.12.90.0/24 | 29 | 29 | 29 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 38.38.166.0/24 | 29 | 29 | 29 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 38.38.174.0/24 | 29 | 29 | 29 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 38.38.175.0/24 | 29 | 29 | 29 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 38.38.190.0/24 | 29 | 29 | 29 | 0 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 62.50.145.0/24 | 27 | 1 | 27 | 0 | AS50049 | RSL-AS-AP - RedSwitches | NL |
+| 104.168.63.0/24 | 15 | 15 | 5 | 0 | AS36352 | AS-COLOCROSSING - HostPapa | US |
+| 5.39.13.0/24 | 15 | 0 | 15 | 0 | AS16276 | OVH OVH SAS | FR |
+| 103.122.245.0/24 | 11 | 11 | 4 | 10 | AS152918 | LNL-AS-AP - Liberally Network LLC | HK |
+
+### Densest /16 blocks
+
+| /16 | IPs | Reported | Console | ASN | Org | CC |
+|---|---|---|---|---|---|---|
+| 38.11.0.0/16 | 308 | 308 | 308 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 92.255.0.0/16 | 245 | 245 | 30 | AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | CA |
+| 156.234.0.0/16 | 206 | 203 | 206 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 38.38.0.0/16 | 116 | 116 | 116 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 91.224.0.0/16 | 111 | 110 | 19 | AS209605 | hostbaltic UAB Host Baltic | LT |
+| 152.89.0.0/16 | 82 | 82 | 2 | AS212271 | C1V Cinzia Tocci trading as Lumanex Srl | IT |
+| 43.166.0.0/16 | 78 | 1 | 78 | AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | CN |
+| 38.12.0.0/16 | 58 | 58 | 58 | AS54600 | PEG-SV - PEG TECH INC | US |
+| 156.253.0.0/16 | 53 | 0 | 53 | AS142286 | HKIDC-AS-AP - LUOGELANG (FRANCE) LIMITED | HK |
+| 43.157.0.0/16 | 52 | 0 | 52 | AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | CN |
+| 38.76.0.0/16 | 42 | 30 | 34 | AS401701 | NETLAB-SDN - NetLab Global | US |
+| 43.167.0.0/16 | 42 | 3 | 41 | AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | CN |
+| 47.79.0.0/16 | 37 | 35 | 21 | AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd. | CN |
+| 142.86.0.0/16 | 33 | 0 | 33 | AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | CN |
+| 43.133.0.0/16 | 30 | 6 | 29 | AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | CN |
+
+### Longest contiguous ranges
+
+| Start | End | Length | ASN | Org |
+|---|---|---|---|---|
+| 92.255.57.17 | 92.255.57.254 | 238 | AS55286 | SERVER-MANIA - B2 Net Solutions Inc. |
+| 38.11.173.1 | 38.11.173.125 | 125 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.11.221.1 | 38.11.221.125 | 125 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.11.56.65 | 38.11.56.93 | 29 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.11.63.129 | 38.11.63.157 | 29 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.12.72.65 | 38.12.72.93 | 29 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.12.90.65 | 38.12.90.93 | 29 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.38.166.97 | 38.38.166.125 | 29 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.38.174.129 | 38.38.174.157 | 29 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.38.175.193 | 38.38.175.221 | 29 | AS54600 | PEG-SV - PEG TECH INC |
+| 38.38.190.1 | 38.38.190.29 | 29 | AS54600 | PEG-SV - PEG TECH INC |
+| 103.48.132.2 | 103.48.132.30 | 29 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited |
+| 156.234.15.34 | 156.234.15.62 | 29 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited |
+| 156.234.18.34 | 156.234.18.62 | 29 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited |
+| 156.234.22.2 | 156.234.22.30 | 29 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited |
+
+## Hosting: ASNs and countries
+
+430 ASNs in total. The top 10 hold 2378 IPs (50.1%).
+
+| ASN | Org | IPs | % of all | Reported | Console | Top CC |
+|---|---|---|---|---|---|---|
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 504 | 10.6% | 60 | 489 | CN |
+| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.5% | 495 | 498 | US |
+| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.3% | 246 | 33 | CA |
+| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.2% | 174 | 213 | CN |
+| AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.2% | 243 | 240 | HK |
+| AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd. | 191 | 4.0% | 166 | 116 | CN |
+| AS209605 | hostbaltic UAB Host Baltic | 116 | 2.4% | 110 | 24 | LT |
+| AS36352 | AS-COLOCROSSING - HostPapa | 114 | 2.4% | 84 | 85 | US |
+| AS401701 | COGNETCLOUD-2 - cognetcloud INC | 109 | 2.3% | 71 | 89 | US |
+| AS979 | NETLAB-SDN - NetLab Global | 101 | 2.1% | 73 | 82 | US |
+| AS152194 | CTGSERVERLIMITED-AS-AP - CTG Server Limited | 96 | 2.0% | 63 | 72 | HK |
+| AS212271 | C1V Cinzia Tocci trading as Lumanex Srl | 82 | 1.7% | 82 | 2 | IT |
+| AS37963 | ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd. | 74 | 1.6% | 61 | 64 | CN |
+| AS142286 | HKIDC-AS-AP - LUOGELANG (FRANCE) LIMITED | 64 | 1.3% | 0 | 64 | HK |
+| AS20473 | AS-VULTR - The Constant Company, LLC | 58 | 1.2% | 36 | 48 | US |
+| AS31898 | ORACLE-BMC-31898 - Oracle Corporation | 56 | 1.2% | 38 | 44 | US |
+| AS402506 | ZENIX - Zenixcloud | 53 | 1.1% | 40 | 43 | US |
+| AS138995 | ANTBOX1-AS-AP - Antbox Networks Limited | 46 | 1.0% | 31 | 36 | HK |
+| AS16276 | OVH OVH SAS | 42 | 0.9% | 14 | 37 | FR |
+| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | 40 | 0.8% | 21 | 27 | HK |
+| AS139659 | LUCID-AS-AP - LUCIDACLOUD LIMITED | 38 | 0.8% | 29 | 29 | HK |
+| AS401696 | COGNETCLOUD - cognetcloud INC | 36 | 0.8% | 28 | 29 | US |
+| AS45753 | NETSEC-HK - Netsec Limited | 35 | 0.7% | 21 | 31 | HK |
+| AS55933 | CLOUDIE-AS-AP - Cloudie Limited | 33 | 0.7% | 17 | 31 | HK |
+| AS42960 | VH-GLOBAL - VH Global Limited | 33 | 0.7% | 23 | 25 | HK |
+
+| Country | IPs | % of all | Reported | Console |
+|---|---|---|---|---|
+| US | 1590 | 33.5% | 1211 | 1328 |
+| CN | 1164 | 24.5% | 559 | 993 |
+| HK | 784 | 16.5% | 532 | 669 |
+| CA | 295 | 6.2% | 269 | 67 |
+| LT | 121 | 2.5% | 114 | 27 |
+| DE | 107 | 2.3% | 67 | 90 |
+| SG | 105 | 2.2% | 67 | 86 |
+| IT | 82 | 1.7% | 82 | 2 |
+| GB | 65 | 1.4% | 40 | 44 |
+| FR | 60 | 1.3% | 25 | 52 |
+| MY | 53 | 1.1% | 34 | 44 |
+| ?? | 45 | 0.9% | 0 | 0 |
+| NL | 43 | 0.9% | 8 | 41 |
+| NZ | 24 | 0.5% | 15 | 21 |
+| SC | 21 | 0.4% | 11 | 16 |
+
+## Ports and services (host rows)
+
+3701 hosts have port data from Shodan, Censys or Shodan host lookups.
+
+| Port | Hosts | % |
+|---|---|---|
+| 8787 | 2352 | 63.6% |
+| 443 | 935 | 25.3% |
+| 8790 | 296 | 8.0% |
+| 80 | 273 | 7.4% |
+| 8443 | 64 | 1.7% |
+| 8080 | 49 | 1.3% |
+| 22 | 37 | 1.0% |
+| 8789 | 20 | 0.5% |
+| 18800 | 19 | 0.5% |
+| 19000 | 19 | 0.5% |
+| 8081 | 17 | 0.5% |
+| 8090 | 16 | 0.4% |
+| 3000 | 15 | 0.4% |
+| 9443 | 14 | 0.4% |
+| 8888 | 13 | 0.4% |
+
+Most common port sets:
+
+| Ports | Hosts |
+|---|---|
+| 8787 | 1915 |
+| 443 | 813 |
+| 8787,8790 | 265 |
+| 80 | 152 |
+| 80,8787 | 50 |
+| 443,8787 | 40 |
+| 8443 | 33 |
+| 80,443 | 28 |
+| 8790 | 24 |
+| 8080 | 18 |
+| 8789 | 12 |
+| 19000 | 11 |
+
+## Console brands (ARTEX and forks)
+
+Brand = the part of the HTML title before the separator. There are 64 distinct brands.
+
+| Title brand | Hosts | Also in vendor lists | Top ASN |
+|---|---|---|---|
+| ARTEX | 2898 | 1910 | AS54600 |
+| AntiFox | 544 | 107 | AS132203 |
+| ScopeWeaver | 71 | 57 | AS55286 |
+| Autonomous Pentest Agent | 12 | 10 | AS31898 |
+| artex-mx | 11 | 1 | AS53755 |
+| 渗透工作台 | 11 | 11 | AS152194 |
+| TQSecVS | 9 | 0 | AS7040 |
+| 观澜SEC | 6 | 4 | AS45753 |
+| 月落 | 6 | 0 | AS45090 |
+| BoomInner | 5 | 0 | AS154376 |
+| TGSEC 社区专属版 | 4 | 0 | AS51167 |
+| LMTex | 3 | 0 | AS136188 |
+| ARTP | 2 | 2 | AS932 |
+| 鲲鹏渗透 | 2 | 1 | AS36352 |
+| Artex 远端实例 | 2 | 0 | AS42960 |
+| ARTEX-Pro | 2 | 0 | AS20473 |
+| 888 | 2 | 0 | AS979 |
+| SHRIKE | 2 | 0 | AS4907 |
+| DARKIN | 2 | 0 | AS138995 |
+| Raidlex | 1 | 1 | AS138968 |
+| ARTEX MX | 1 | 1 | AS53850 |
+| 数安攻防智能体 | 1 | 1 | AS45090 |
+| Autumn | 1 | 1 | AS45090 |
+| ARTEX Autonomous Penetration Testing Console | 1 | 1 | AS45090 |
+| ARTEX Security Reports | 1 | 1 | AS197170 |
+
+Pivot types:
+
+| Pivot | Hosts |
+|---|---|
+| Shodan http.title:"自主渗透测试控制台" | 2765 |
+| Censys export 2026-11-26: ARTEX console title | 1715 |
+| Shodan http.title:"ARTEX" | 304 |
+| Shodan http.favicon.hash:-576220750 | 115 |
+| Censys export 2026-11-26: Censys software label "artex" | 5 |
+
+## Source agreement (reported IPv4)
+
+| Sources naming the IP | IPs |
+|---|---|
+| 1 | 551 |
+| 2 | 2527 |
+| 3 | 61 |
+| 4 | 3 |
+| 5 | 3 |
+
+67 IPs are named by 3 or more sources (see `analysis/multi_source_ips.csv`).
+
+Pairwise overlap of the top sources (IPs named by both):
+
+| Source | ReversingLabs | Cisco Talos | FBI FLASH-20261113-001 | Censys | NYDFS alert | Microsoft Threat Intelligence | Check Point Research | Wiz Research |
+|---|---|---|---|---|---|---|---|---|
+| ReversingLabs | 3096 | 2546 | 24 | 20 | 6 | 15 | 12 | 11 |
+| Cisco Talos | 2546 | 2546 | 0 | 20 | 3 | 0 | 12 | 2 |
+| FBI FLASH-20261113-001 | 24 | 0 | 24 | 0 | 1 | 14 | 0 | 3 |
+| Censys | 20 | 20 | 0 | 20 | 0 | 0 | 0 | 0 |
+| NYDFS alert | 6 | 3 | 1 | 0 | 20 | 1 | 0 | 1 |
+| Microsoft Threat Intelligence | 15 | 0 | 14 | 0 | 1 | 17 | 0 | 5 |
+| Check Point Research | 12 | 12 | 0 | 0 | 0 | 0 | 14 | 0 |
+| Wiz Research | 11 | 2 | 3 | 0 | 1 | 5 | 0 | 14 |
+
+## Timeline (rows with a first-reported date)
+
+345 of 3654 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 62, 2026-11: 259
+
+| Busiest dates | Indicators |
+|---|---|
+| 2026-11-26 | 72 |
+| 2026-11-29 | 46 |
+| 2026-11-25 | 32 |
+| 2026-11-21 | 23 |
+| 2026-10-31 | 17 |
+
+## Hashes, files, domains, user agents, CVEs, emails
+
+| Hash type | Cluster | Count |
+|---|---|---|
+| sha256 | ARTEX & Forks Operator Binary | 183 |
+| sha256 | DIVD/Merlon forensic report: DIVD breach | 24 |
+| sha256 | huntback: ARTEX console intrusion of South Korean university | 10 |
+| sha256 | ARTEX & Forks Console Favicon | 9 |
+| sha256 | JFrog: ARTEX agent Hugging Face credential-stealer models | 7 |
+| md5 | FOG0003 ZQAgent backdoor via ARTEX | 3 |
+| sha1 | FOG0003 ZQAgent backdoor via ARTEX | 3 |
+| sha256 | FOG0003 ZQAgent backdoor via ARTEX | 3 |
+| sha256 | VAPOR PANDA | 3 |
+| sha256 | Brandefense Operation LedgerSwarm | 2 |
+| sha256 | ARTEX TLS Certificate | 1 |
+| sha256 | Trojanized ARTEX Docker Index | 1 |
+
+**File paths:** 46 in total. Style: bare 38, unix_abs 6, windows 2. Extensions: .sh 13, (none) 10, .txt 6, .py 5, .php 4, .jar 3, .class 1, .dll 1. 11 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
+
+**Domains:** 23 in total. TLDs: .com 10, .cn 3, .lol 2, .pro 2, .site 1, .cc 1, .top 1, .cloud 1, .xyz 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (2), trycloudflare.com (1).
+
+| Domain | TLD | Registrar (RDAP) | Created (RDAP) |
+|---|---|---|---|
+| artex[.]lol | lol | Porkbun LLC | 2026-10-13 |
+| artex[.]noog2infra[.]site | site | NameCheap, Inc. | 2026-08-04 |
+| artex[.]ok7777[.]eu[.]cc | cc | — | — |
+| artex[.]tokena2b[.]top | top | NameSilo,LLC | 2026-08-10 |
+| artxdiag20261106artx[.]3vd1og[.]dnslog[.]cn | cn | — | — |
+| bloonspace[.]com | com | Porkbun LLC | 2026-01-16 |
+| cldbase[.]us-west-1[.]rumble[.]cloud | cloud | Tucows Domains Inc. | 2021-08-28 |
+| direct[.]xcai[.]pro | pro | — | — |
+| euploading[.]com | com | NameSilo, LLC | 2006-06-25 |
+| fldubai[.]com | com | NameSilo, LLC | 2008-06-25 |
+| fofoapi[.]com | com | NameCheap, Inc. | 2025-03-05 |
+| lanmao666[.]com | com | Cloudflare, Inc. | 2026-01-19 |
+| lanmao666[.]xyz | xyz | — | — |
+| nginxmysql[.]com | com | GoDaddy.com, LLC | 2026-10-20 |
+| plains-roof-anybody-seasons[.]trycloudflare[.]com | com | Cloudflare, Inc. | 2018-07-07 |
+| roomsranked[.]com | com | NameCheap, Inc. | 2026-09-14 |
+| sqlserver-sqlite[.]com | com | GoDaddy.com, LLC | 2026-09-10 |
+| staging[.]artex[.]lol | lol | Porkbun LLC | 2026-10-13 |
+| u6ud2s[.]dnslog[.]cn | cn | — | — |
+| vip[.]aipro[.]love | love | Alibaba Cloud Computing Ltd. | 2025-10-17 |
+| www[.]ddduuuppp[.]com | com | GoDaddy.com, LLC | 2026-03-02 |
+| xcai[.]pro | pro | — | — |
+| zeofast[.]cn | cn | — | — |
+
+**User agents (35):** self-identifying ARTEX/ARTX 26, other 3, pentest/probe-themed 3, norma/* (agent web-fetch) 2, browser-like 1. 27 of 33 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
+
+**Exploited CVEs (20) by year:** 2017: 4, 2019: 1, 2020: 2, 2021: 2, 2022: 1, 2024: 1, 2025: 2, 2026: 7.
+
+**Email addresses (7) by domain:** divd.nl 1, example.com 1, example.local 1, nonexistent.tld 1, 127.0.0.1 1, gmail.com 1, upload.bit.nl 1. Most are probe or sign-up values, not operator identities.
+
+## Reuse between confirmed infrastructure and console hosts
+
+- 18 of 98 confirmed/high reported IPs were themselves seen serving an ARTEX console.
+- 20 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
+- 39 of 59 ASNs carrying confirmed/high IPs also host ARTEX consoles.
+
+| IP | ASN | Org | Sources |
+|---|---|---|---|
+| 102[.]220[.]162[.]119 | AS197769 | VPSDEDICATED-AS VPS Dedicated LLC | Cisco Talos, NYDFS alert, ReversingLabs |
+| 103[.]122[.]245[.]194 | AS152918 | LNL-AS-AP - Liberally Network LLC | Check Point Research, Cisco Talos, ReversingLabs |
+| 103[.]122[.]245[.]199 | AS152918 | LNL-AS-AP - Liberally Network LLC | Check Point Research, Cisco Talos, ReversingLabs |
+| 103[.]122[.]245[.]215 | AS152918 | LNL-AS-AP - Liberally Network LLC | Check Point Research, Cisco Talos, ReversingLabs |
+| 103[.]122[.]245[.]218 | AS152918 | LNL-AS-AP - Liberally Network LLC | Check Point Research, Cisco Talos, ReversingLabs |
+| 104[.]168[.]112[.]237 | AS36352 | AS-COLOCROSSING - HostPapa | Check Point Research, Cisco Talos, ReversingLabs |
+| 108[.]61[.]192[.]36 | AS20473 | AS-VULTR - The Constant Company, LLC | NYDFS alert, ReversingLabs |
+| 130[.]94[.]31[.]86 | AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | SentinelOne |
+| 15[.]235[.]160[.]67 | AS16276 | OVH OVH SAS | Cisco Talos, NYDFS alert, ReversingLabs |
+| 192[.]236[.]172[.]197 | AS36352 | AS-COLOCROSSING - HostPapa | Check Point Research |
+| 192[.]238[.]246[.]157 | AS138995 | ANTBOX1-AS-AP - Antbox Networks Limited | Wiz Research |
+| 204[.]44[.]66[.]81 | AS36352 | AS-COLOCROSSING - HostPapa | Check Point Research, Cisco Talos, ReversingLabs |
+| 211[.]154[.]22[.]69 | AS146817 | FXNET - Hubei Feixun Network Co., Ltd | Cisco Talos, NYDFS alert, ReversingLabs |
+| 212[.]129[.]221[.]26 | AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | Cisco Talos, ReversingLabs, SentinelOne |
+| 38[.]60[.]157[.]51 | AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | huntback |
+| 45[.]145[.]228[.]25 | AS139659 | LUCID-AS-AP - LUCIDACLOUD LIMITED | Cisco Talos, Datadog Security Labs, ReversingLabs |
+| 45[.]199[.]130[.]245 |  |  | NYDFS alert, ReversingLabs, Wiz Research |
+| 45[.]95[.]42[.]53 | AS60117 | HS Host Sailor Ltd | NYDFS alert |

@@ -34,6 +34,47 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | host (Shodan/Censys pinned) | 3707 | — |
 | **Total** | **7279** | **82** |
 
+## Analysis
+
+Computed by `analyze.py` on 2026-12-01 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+
+| Metric | Value |
+|---|---|
+| Unique IPv4 (reported + console hosts) | 4748 |
+| Reported / console / both | 3145 / 3657 / 2130 |
+| /24s with ≥2 IPs | 438 (2383 IPs, 50.2%) |
+| /24s with ≥10 IPs | 29 (1262 IPs) |
+| Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
+| Top 10 ASNs' share | 50.1% |
+| Reported IPs named by ≥2 sources | 2594 |
+| Confirmed/high IPs also serving a console | 18 of 98 |
+
+**Top hosting ASNs**
+
+| ASN | Org | IPs | % |
+|---|---|---|---|
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 504 | 10.6% |
+| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.5% |
+| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.3% |
+| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.2% |
+| AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.2% |
+
+**Densest /24s**
+
+| /24 | IPs | Org | CC |
+|---|---|---|---|
+| 92.255.57.0/24 | 245 | SERVER-MANIA - B2 Net Solutions Inc. | CA |
+| 38.11.173.0/24 | 125 | PEG-SV - PEG TECH INC | US |
+| 38.11.221.0/24 | 125 | PEG-SV - PEG TECH INC | US |
+| 91.224.92.0/24 | 111 | hostbaltic UAB Host Baltic | LT |
+| 152.89.170.0/24 | 82 | C1V Cinzia Tocci trading as Lumanex Srl | IT |
+| 103.48.132.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.15.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+| 156.234.18.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
+
+**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (935), 8790 (296), 80 (273), 8443 (64).
+**User agents:** 26 of 35 self-identify as ARTEX/ARTX. **Exploited CVEs:** 20 spanning 2017–2026.
+
 ## Files
 
 - [`iocs.csv`](iocs.csv) and [`iocs.json`](iocs.json): every row, raw (not defanged). Columns: `type,indicator,first_reported,source_url,source_name,confidence,notes,added`.
