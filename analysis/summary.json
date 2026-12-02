@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-01",
- "unique_ipv4": 4753,
+ "generated": "2026-12-02",
+ "unique_ipv4": 4765,
  "reported": 3150,
  "console": 3657,
  "both": 2130,
  "b24_ge2": [
-  438,
-  2383
+  442,
+  2392
  ],
  "b24_ge10": [
   29,
@@ -20,8 +20,8 @@
   [
    "AS132203",
    "TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",
-   504,
-   "10.6%",
+   511,
+   "10.7%",
    60,
    489,
    "CN"
@@ -39,7 +39,7 @@
    "AS55286",
    "SERVER-MANIA - B2 Net Solutions Inc.",
    250,
-   "5.3%",
+   "5.2%",
    246,
    33,
    "CA"
@@ -111,15 +111,15 @@
  "top_countries": [
   [
    "US",
-   1590,
-   "33.5%",
+   1591,
+   "33.4%",
    1211,
    1328
   ],
   [
    "CN",
-   1165,
-   "24.5%",
+   1172,
+   "24.6%",
    560,
    993
   ],
@@ -146,7 +146,7 @@
   ],
   [
    "DE",
-   107,
+   108,
    "2.3%",
    67,
    90
@@ -167,14 +167,14 @@
   ],
   [
    "GB",
-   67,
+   69,
    "1.4%",
    42,
    44
   ],
   [
    "FR",
-   60,
+   61,
    "1.3%",
    25,
    52
@@ -299,10 +299,10 @@
   64
  ],
  "ua_families": {
-  "self-identifying ARTEX/ARTX": 28,
+  "self-identifying ARTEX/ARTX": 35,
   "other": 4,
+  "browser-like": 3,
   "pentest/probe-themed": 3,
-  "browser-like": 1,
   "norma/* (agent web-fetch)": 2
  },
  "cve_years": {
@@ -324,7 +324,7 @@
   "com": 10,
   "cloud": 1,
   "pro": 2,
-  "xyz": 1,
+  "xyz": 2,
   "love": 1
  }
 }

@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-01
+**Last updated:** 2026-12-02
 
 ## Counts
 
@@ -15,37 +15,37 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 24 | 0 |
+| domain | 24 | 1 |
 | email | 7 | 0 |
 | exploited_cve | 20 | 0 |
 | file_path | 45 | 1 |
 | http_header | 1 | 0 |
-| ipv4 | 3150 | 78 |
+| ipv4 | 3150 | 90 |
 | ipv6 | 1 | 0 |
 | md5 | 3 | 0 |
 | scheduled_task | 2 | 0 |
 | sha1 | 3 | 0 |
-| sha256 | 244 | 0 |
+| sha256 | 244 | 1 |
 | string_marker | 36 | 0 |
 | url | 3 | 0 |
 | url_path | 3 | 0 |
-| user_agent | 37 | 1 |
+| user_agent | 44 | 3 |
 | yara_rule | 3 | 0 |
 | host (Shodan/Censys pinned) | 3710 | — |
-| **Total** | **7300** | **82** |
+| **Total** | **7307** | **98** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-01 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-02 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4753 |
+| Unique IPv4 (reported + console hosts) | 4765 |
 | Reported / console / both | 3150 / 3657 / 2130 |
-| /24s with ≥2 IPs | 438 (2383 IPs, 50.1%) |
+| /24s with ≥2 IPs | 442 (2392 IPs, 50.2%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
-| Top 10 ASNs' share | 50.0% |
+| Top 10 ASNs' share | 50.1% |
 | Reported IPs named by ≥2 sources | 2594 |
 | Confirmed/high IPs also serving a console | 18 of 103 |
 
@@ -53,9 +53,9 @@ Computed by `analyze.py` on 2026-12-01 from this repo's data. ASN data comes fro
 
 | ASN | Org | IPs | % |
 |---|---|---|---|
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 504 | 10.6% |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.7% |
 | AS54600 | PEG-SV - PEG TECH INC | 498 | 10.5% |
-| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.3% |
+| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.2% |
 | AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.2% |
 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.2% |
 
@@ -73,7 +73,7 @@ Computed by `analyze.py` on 2026-12-01 from this repo's data. ASN data comes fro
 | 156.234.18.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 
 **Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (936), 8790 (296), 80 (275), 8443 (64).
-**User agents:** 28 of 38 self-identify as ARTEX/ARTX. **Exploited CVEs:** 20 spanning 2017–2026.
+**User agents:** 35 of 47 self-identify as ARTEX/ARTX. **Exploited CVEs:** 20 spanning 2017–2026.
 
 ## Files
 
@@ -121,7 +121,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 
 ## Key indicators (non-IP, non-hash)
 
-195 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+202 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -283,6 +283,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | user_agent | `artex-agent` | 2026-11-01 | [Dragos](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) | confirmed: Dragos AI-provider canary study - stolen AWS key validation (CloudTrail) |
 | user_agent | `ARTEX-Assessment/1.0` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `artex-audit/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
+| user_agent | `artex-ctrl-` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA substring] |
 | user_agent | `ARTEX-CVE2026-133968` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) |
 | user_agent | `artex-doris` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - Apache Doris :8030 probe |
 | user_agent | `artex-egress-probe/1.0` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - open-proxy egress test via IP-echo service |
@@ -291,9 +292,13 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | user_agent | `ARTEX-FastLane/1.0` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - Docker API probe |
 | user_agent | `artex-i21861-canary` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
 | user_agent | `artex-judge-r121` | 2026-11-01 | [Dragos](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) | confirmed: Dragos AI-provider canary study - stolen AWS key validation (CloudTrail) |
+| user_agent | `ARTEX-Nuclei-Fingerprint/1.0` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |
 | user_agent | `artex-pentest/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
+| user_agent | `artex-pt-` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA substring] |
 | user_agent | `artex-readonly/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
 | user_agent | `artex-recon/1.0` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) |
+| user_agent | `artex-ro-probe/1.0` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |
+| user_agent | `artex-security-test/1.0` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |
 | user_agent | `artex-spawn/1` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
 | user_agent | `artex-verify/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
 | user_agent | `ARTEX-worker/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
@@ -302,8 +307,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | user_agent | `MinIO (recon)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MinIO recon (malformed GET 9001) |
 | user_agent | `Mozilla/5.0 (ARTEX)` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | user_agent | `Mozilla/5.0 (compatible; ARTEX-F5-FP)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - F5 fingerprint probe |
+| user_agent | `Mozilla/5.0 (compatible; artex-fp/1.0)` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |
 | user_agent | `Mozilla/5.0 (compatible; artex-probe/1.0)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - LLM gateway /v1/models and /model/info sweep (16 IPs Nov 21) |
 | user_agent | `Mozilla/5.0 (compatible; ARTEX-Recon)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MLflow experiment list probe |
+| user_agent | `Mozilla/5.0 (compatible; ARTEX-Subfinder-MCP/1.0)` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |
 | user_agent | `Mozilla/5.0 (compatible; ArtExVerify/1.0)` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | user_agent | `Mozilla/5.0 (compatible; artx-probe)` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `Mozilla/5.0 (compatible; authorized-pentest/bitrise-readonly)` | 2026-10-25 | [Bitrise incident report](https://bitrise.io/artex-incident-report) | confirmed: Bitrise Intrusion |
