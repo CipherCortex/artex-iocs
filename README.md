@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-02
+**Last updated:** 2026-12-03
 
 ## Counts
 
@@ -15,46 +15,47 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 24 | 1 |
+| domain | 24 | 2 |
 | email | 7 | 0 |
 | exploited_cve | 20 | 0 |
-| file_path | 45 | 1 |
+| file_path | 46 | 4 |
 | http_header | 1 | 0 |
-| ipv4 | 3150 | 90 |
+| ip_port | 0 | 3 |
+| ipv4 | 3152 | 95 |
 | ipv6 | 1 | 0 |
-| md5 | 3 | 0 |
-| scheduled_task | 2 | 0 |
-| sha1 | 3 | 0 |
-| sha256 | 244 | 1 |
-| string_marker | 36 | 0 |
-| url | 3 | 0 |
+| md5 | 4 | 0 |
+| scheduled_task | 2 | 3 |
+| sha1 | 4 | 0 |
+| sha256 | 245 | 9 |
+| string_marker | 36 | 23 |
+| url | 3 | 2 |
 | url_path | 3 | 0 |
 | user_agent | 44 | 3 |
 | yara_rule | 3 | 0 |
-| host (Shodan/Censys pinned) | 3710 | — |
-| **Total** | **7307** | **98** |
+| host (Shodan/Censys pinned) | 3712 | — |
+| **Total** | **7315** | **146** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-02 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-03 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4765 |
-| Reported / console / both | 3150 / 3657 / 2130 |
-| /24s with ≥2 IPs | 442 (2392 IPs, 50.2%) |
+| Unique IPv4 (reported + console hosts) | 4772 |
+| Reported / console / both | 3152 / 3657 / 2130 |
+| /24s with ≥2 IPs | 443 (2395 IPs, 50.2%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
-| Top 10 ASNs' share | 50.1% |
+| Top 10 ASNs' share | 50.0% |
 | Reported IPs named by ≥2 sources | 2594 |
-| Confirmed/high IPs also serving a console | 18 of 103 |
+| Confirmed/high IPs also serving a console | 18 of 105 |
 
 **Top hosting ASNs**
 
 | ASN | Org | IPs | % |
 |---|---|---|---|
 | AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.7% |
-| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.5% |
+| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.4% |
 | AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.2% |
 | AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.2% |
 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.2% |
@@ -72,7 +73,7 @@ Computed by `analyze.py` on 2026-12-02 from this repo's data. ASN data comes fro
 | 156.234.15.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 | 156.234.18.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 
-**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (936), 8790 (296), 80 (275), 8443 (64).
+**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (936), 8790 (296), 80 (275), 8443 (65).
 **User agents:** 35 of 47 self-identify as ARTEX/ARTX. **Exploited CVEs:** 20 spanning 2017–2026.
 
 ## Files
@@ -121,7 +122,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 
 ## Key indicators (non-IP, non-hash)
 
-202 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+205 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -214,6 +215,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `i13940pwn.jar` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Second build of com.divd.pwn plugin beacon |
 | file_path | `i760sniff.txt` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Packet-capture JSONL (5.8 MB) |
 | file_path | `i95_root_payload.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Root payload on Zammad reload; SUID shell |
+| file_path | `msdtc.exe` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor name on operator host (randomized on victims) |
 | file_path | `nonexistent-i3185` | 2026-09-24 | [Palo Alto Unit 42](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt) | medium: Unit 42 Exposed APIs & IdP Probing (Canary S3 Keys) |
 | file_path | `Notexist-xyz` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
 | file_path | `relay.php` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - request relay |
@@ -230,6 +232,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `zzscan1b.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - store_provider_dbs credential grep; embeds DB |
 | file_path | `zzz_nonexistent_abc.txt` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
 | http_header | `X-ARTX-KEY` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header |
+| md5 | `46e6d7b5ed6f14b6d8d4de59d449e8d6` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor msdtc.exe (colocated) |
 | md5 | `8211127a7bc385bc784822d22f69c426` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | md5 | `97669d76529bc5efd4fa6506de13fb71` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | md5 | `e9a03f331f3d737a2dcf479a54b94fd7` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
@@ -237,6 +240,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | scheduled_task | `X9137Chisel` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - tunnel persistence as SYSTEM |
 | sha1 | `2cbeaed3a591219c0eca708b4cb9f4e249231b89` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | sha1 | `7e9fd6f02d35806af0b7447038322fdf0eed4318` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
+| sha1 | `ddffc01fd55a2139e3cf9820625f82d4070e586f` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor msdtc.exe (colocated) |
 | sha1 | `f585e980a16e52b8da2d2328dc5688cb0a1dc5cd` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | string_marker | `### ARTX-AGENT` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `AR718B` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |

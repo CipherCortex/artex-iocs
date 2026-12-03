@@ -1,6 +1,6 @@
 # ARTEX IOCs: full table
 
-Last updated: 2026-12-02. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
+Last updated: 2026-12-03. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
 
 ## account (3)
 
@@ -96,7 +96,7 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 | exploited_cve | `CVE-2026-28797` | 2026-10-03 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/) | medium: AWS MadPot Campaign 1 (RAGFlow) |
 | exploited_cve | `CVE-2026-33497` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) - attempted |
 
-## file_path (45)
+## file_path (46)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -130,6 +130,7 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 | file_path | `i13940pwn.jar` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Second build of com.divd.pwn plugin beacon |
 | file_path | `i760sniff.txt` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Packet-capture JSONL (5.8 MB) |
 | file_path | `i95_root_payload.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Root payload on Zammad reload; SUID shell |
+| file_path | `msdtc.exe` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor name on operator host (randomized on victims) |
 | file_path | `nonexistent-i3185` | 2026-09-24 | [Palo Alto Unit 42](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt) | medium: Unit 42 Exposed APIs & IdP Probing (Canary S3 Keys) |
 | file_path | `Notexist-xyz` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
 | file_path | `relay.php` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - request relay |
@@ -152,7 +153,7 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 |---|---|---|---|---|
 | http_header | `X-ARTX-KEY` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header |
 
-## ipv4 (3150)
+## ipv4 (3152)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -2488,6 +2489,7 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 | ipv4 | `45.207.228[.]48` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `45.207.231[.]19` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `45.207.231[.]22` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `45.249.89[.]172` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - second host: AI key proxy + C2 team server |
 | ipv4 | `45.32.110[.]17` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `45.32.220[.]58` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `45.32.29[.]86` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
@@ -2902,6 +2904,7 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 | ipv4 | `85.189.122[.]112` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `85.189.41[.]16` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `85.189.58[.]207` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `85.202.161[.]25` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - primary operator host (task DB, AI key proxy :8888) |
 | ipv4 | `85.239.144[.]84` | — | [Cisco Talos IOCs](https://raw.githubusercontent.com/Cisco-Talos/IOCs/main/2026/11/artex-and-beyond.txt), [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX Infrastructure (Talos) ; ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `87.76.204[.]203` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `87.83.106[.]29` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
@@ -3313,10 +3316,11 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 |---|---|---|---|---|
 | ipv6 | `2a09[:]bac1:76c0:118::4fa:67` | 2026-11-21 | [NYDFS alert](https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI) | confirmed: NYDFS ARTEX industry alert (2026-11-21) |
 
-## md5 (3)
+## md5 (4)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
+| md5 | `46e6d7b5ed6f14b6d8d4de59d449e8d6` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor msdtc.exe (colocated) |
 | md5 | `8211127a7bc385bc784822d22f69c426` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | md5 | `97669d76529bc5efd4fa6506de13fb71` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | md5 | `e9a03f331f3d737a2dcf479a54b94fd7` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
@@ -3328,15 +3332,16 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 | scheduled_task | `nc673` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - command execution |
 | scheduled_task | `X9137Chisel` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - tunnel persistence as SYSTEM |
 
-## sha1 (3)
+## sha1 (4)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
 | sha1 | `2cbeaed3a591219c0eca708b4cb9f4e249231b89` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | sha1 | `7e9fd6f02d35806af0b7447038322fdf0eed4318` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
+| sha1 | `ddffc01fd55a2139e3cf9820625f82d4070e586f` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor msdtc.exe (colocated) |
 | sha1 | `f585e980a16e52b8da2d2328dc5688cb0a1dc5cd` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 
-## sha256 (244)
+## sha256 (245)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -3413,6 +3418,7 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 | sha256 | `4d007e9971b6ffd2ed34350216a30e891fc6fa20a8ebb0e8b5552273a58df116` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `4f3799e957ec6e00f63c2718d137227f512a01cc6f93d0c1e4d49c3e45652085` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `507633e1304ea900f88ca7a6ee2461e1a7bb2718ad99f9b540418ce1516e3f60` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
+| sha256 | `527b66e91b4b7d382fadffc6127e07b0c0543ef1c2d18ac0f16dfde9da8934d5` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor msdtc.exe (colocated) |
 | sha256 | `54eee4274db92b85e7148d9581224b47f4badd283103661ae173034ae4eb07fd` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `55c17d6c96471d33e8abc0e3d9e0a6554b2eab482179df78c250a47be991b425` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `55efde710accb5b818af94a1c6c29f00a865e89f0719692b76585d44fce14168` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | medium: ARTEX & Forks Console Favicon |
@@ -3699,7 +3705,7 @@ Last updated: 2026-12-02. Network indicators are defanged; raw values are in [io
 | yara_rule | `FOG0003_ZQAgent_persistence_cron_root` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | yara_rule | `FOG0003_ZQAgent_persistence_service` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 
-## Unconfirmed leads (98)
+## Unconfirmed leads (146)
 
 Labelled as suspected by the reporting source. Do not block on these alone.
 
@@ -3708,7 +3714,14 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | asn | `AS197769` | 2026-08-27 | [Exaforce](https://www.exaforce.com/blogs/silent-claimant-artex-aws-data-exfiltration) | suspected: SILENT CLAIMANT (EXA-2026-001) |
 | cidr | `102.220.160[.]0/22` | 2026-08-27 | [Exaforce](https://www.exaforce.com/blogs/silent-claimant-artex-aws-data-exfiltration) | suspected: SILENT CLAIMANT (EXA-2026-001) |
 | domain | `internet-money[.]xyz` | 2026-12-02 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/) | suspected: Microsoft ISP Linux intrusion (CyberStrikeAI console, later swapped to modified ARTEX 'Hounded') - console domain |
+| domain | `silverbullet[.]icu` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - second-stage loader host |
+| file_path | `/etc/artx-ngx-node.sh` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
+| file_path | `/etc/cron.d/artx-ngx` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
+| file_path | `/usr/local/bin/artx-ngx-chisel` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | file_path | `wisp-agent` | 2026-11-05 | [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | suspected: Darktrace Financial-Sector Case (WISP C2) |
+| ip_port | `185.242.233.68:10800` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
+| ip_port | `185.242.233.68:39443` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
+| ip_port | `185.242.233.68:9331` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | ipv4 | `102.220.160[.]201` | 2026-09-02 | [Exaforce](https://www.exaforce.com/blogs/silent-claimant-artex-aws-data-exfiltration) | suspected: SILENT CLAIMANT (EXA-2026-001) |
 | ipv4 | `102.220.160[.]24` | 2026-09-25 | [Exaforce](https://www.exaforce.com/blogs/silent-claimant-artex-aws-data-exfiltration) | suspected: SILENT CLAIMANT (EXA-2026-001) |
 | ipv4 | `102.220.160[.]55` | 2026-08-27 | [Exaforce](https://www.exaforce.com/blogs/silent-claimant-artex-aws-data-exfiltration) | suspected: SILENT CLAIMANT (EXA-2026-001) |
@@ -3757,9 +3770,14 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | ipv4 | `172.86.82[.]164` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `172.86.82[.]178` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `172.86.82[.]179` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
+| ipv4 | `18.237.52[.]142` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | ipv4 | `180.178.51[.]150` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `185.177.72[.]50` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | suspected: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) - IP (multi-framework list) |
+| ipv4 | `185.242.233[.]68` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | ipv4 | `185.87.121[.]140` | 2026-10-31 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Stolen credentials + wide probing/spraying (match may be a failed attempt) |
+| ipv4 | `187.15.134[.]45` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
+| ipv4 | `187.15.134[.]77` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
+| ipv4 | `187.15.134[.]80` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | ipv4 | `187.77.250[.]192` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `192.236.187[.]90` | 2026-11-05 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `194.59.30[.]231` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
@@ -3799,7 +3817,43 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | ipv4 | `82.29.53[.]185` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `85.193.69[.]250` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `93.123.109[.]163` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | suspected: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) - IP (multi-framework list) |
+| scheduled_task | `artx-guard-gke` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - systemd unit |
+| scheduled_task | `artx-guard.service` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - systemd unit |
+| scheduled_task | `artx-guard.timer` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - systemd unit |
+| sha256 | `07691e5949a123e313e1d589288e3831ec8ac30b90c45ab99d3b6ad07f23789a` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - attacker-modified app file (loader carrier) |
+| sha256 | `455473033f7ecbeafaa70e38f41f924377d54013efedeb0996ee84d3422c10ce` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - attacker-modified app file (loader carrier) |
+| sha256 | `57b2479607e42d54c2705b747659a0ee2470ba10a8a7a12b1385723a21b251f8` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - attacker-modified app file (loader carrier) |
+| sha256 | `7c5925a3bc97983bfbfccdc514edb4dadbdb5b796a0747a764b0dcc4f103ea15` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - attacker-modified app file (loader carrier) |
 | sha256 | `9c70b61a4c0da2dd6d8c998a52c7b60c9d4005e2e36e658e94af9f18fb4f13f1` | 2026-12-02 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/) | suspected: Microsoft ISP Linux intrusion (CyberStrikeAI console, later swapped to modified ARTEX 'Hounded') - PHP web shell |
+| sha256 | `a5cd94ca9d819effde8c2362c21050981486752163854a502f350db6587757c5` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - attacker-modified app file (loader carrier) |
+| sha256 | `b4a701949a1489e81754637238ed3f8177520f9f950e655f9357900d9e30aea8` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - attacker-modified app file (loader carrier) |
+| sha256 | `caf6aa2e8bf5585687b0ed96a041f9c4ea1a17742118a57418c2b9dc027486ce` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - attacker-modified app file (loader carrier) |
+| sha256 | `dce9be91f9c5fb80ffa3461a4bdae90f933431c6d9df2042bddb81710fa2c517` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - attacker-modified app file (loader carrier) |
+| string_marker | `_artx-dnsproof` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `_artx-probe-` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artex-i<5 digits>-*` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artex-verify-*` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-check-*` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-cleanup` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-j` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-map` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-mq` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-mq2` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-node-01` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-nr2` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-observer` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-p2` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-relay` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-sa` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-sa-token` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-tbot-keepalive-*` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-vant` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `artx-vant-mb` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `rt-agent` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `rt-node-probe` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| string_marker | `window.__artx7f3a` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
+| url | `hxxp://185[.]242[.]233[.]68:8088/artx-beacon` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - artx-guard beacon |
+| url | `hxxps://silverbullet[.]icu/p/17fbad90-3094-4198-9b60-49fc852e331d/bootstrap[.]js` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - second-stage script |
 | user_agent | `Mozilla/5.0 (X11; Linux x86_64; rv:38.0) Gecko/20100101 Firefox/38.0` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | suspected: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - Neo-reGeorg default UA (generic) |
 | user_agent | `Mozilla/5.0 (compatible; a-verify-i4786)` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | suspected: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |
 | user_agent | `Mozilla/5.0 (compatible; pathscan/1.0)` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | suspected: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |

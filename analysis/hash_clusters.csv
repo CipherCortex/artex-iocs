@@ -3,12 +3,16 @@ sha256,ARTEX & Forks Operator Binary,183
 sha256,DIVD/Merlon forensic report: DIVD breach,24
 sha256,huntback: ARTEX console intrusion of South Korean university,10
 sha256,ARTEX & Forks Console Favicon,9
+sha256,Chainstack incident,8
 sha256,JFrog: ARTEX agent Hugging Face credential-stealer models,7
 md5,FOG0003 ZQAgent backdoor via ARTEX,3
 sha1,FOG0003 ZQAgent backdoor via ARTEX,3
 sha256,FOG0003 ZQAgent backdoor via ARTEX,3
 sha256,VAPOR PANDA,3
 sha256,Brandefense Operation LedgerSwarm,2
+md5,"Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign",1
+sha1,"Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign",1
+sha256,"Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign",1
 sha256,Microsoft ISP Linux intrusion,1
 sha256,ARTEX TLS Certificate,1
 sha256,Trojanized ARTEX Docker Index,1

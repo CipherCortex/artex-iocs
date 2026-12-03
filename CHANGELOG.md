@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-03 (daily sweep)
+- +6 confirmed indicators: 2 ipv4, 1 file_path, 1 md5, 1 sha1, 1 sha256 (all Sophos CTU). +2 hosts (free Shodan host lookups on the new IPs). +48 rows added to Unconfirmed leads only (Chainstack victim-attributed incident: 23 string_marker, 8 sha256, 5 ipv4, 3 ip_port, 3 file_path, 3 scheduled_task, 2 url, 1 domain), not counted as confirmed.
+- Sources: Sophos CTU, "Backstage at an ARTEX financial campaign", Dec 2 (https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign). Chainstack incident report (https://chainstack.com/security-incident-nov-2026/) is lead-only because the attribution comes from the victim alone.
+- Shodan credits spent: 0 (no pivot searches; free host lookups only).
+
 ## 2026-12-02 (daily sweep)
 - +7 confirmed indicators: 7 user_agent (5 exact, 2 substring). +0 hosts. +16 rows added to Unconfirmed leads only (12 ipv4, 1 domain, 1 sha256, 2 user_agent), not counted as confirmed. Last-seen dates were refreshed on existing ReversingLabs/Talos rows.
 - Sources: eSentire advisory, Dec 1 (https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage). Microsoft's Dec 1 CyberStrikeAI/"Hounded" intrusion indicators are leads only, because Microsoft does not tie them to earlier ARTEX activity.
