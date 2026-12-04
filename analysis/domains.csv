@@ -1,4 +1,5 @@
 domain,registrable,tld,artex_in_name,registrar_rdap,created_rdap,context
+213.111.150.229.nip.io,nip.io,io,False,,,Accenture APEX Labs: wildcard-DNS name with Let's Encrypt cert for the
 artex.lol,artex.lol,lol,True,Porkbun LLC,2026-10-13,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 artex.noog2infra.site,noog2infra.site,site,True,"NameCheap, Inc.",2026-08-04,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 artex.ok7777.eu.cc,ok7777.eu.cc,cc,True,,,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
@@ -6,10 +7,10 @@ artex.tokena2b.top,tokena2b.top,top,True,"NameSilo,LLC",2026-08-10,Eye Security:
 artxdiag20261106artx.3vd1og.dnslog.cn,dnslog.cn,cn,True,,,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 bloonspace.com,bloonspace.com,com,False,Porkbun LLC,2026-01-16,FOG0003 ZQAgent backdoor via ARTEX (NVISO)
 cldbase.us-west-1.rumble.cloud,rumble.cloud,cloud,False,Tucows Domains Inc.,2021-08-28,JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - o
-direct.xcai.pro,xcai.pro,pro,False,,,ARTEX Operator Shims / Recon / Exploit Callback
+direct.xcai.pro,xcai.pro,pro,False,,,ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot
 euploading.com,euploading.com,com,False,"NameSilo, LLC",2006-06-25,NYDFS ARTEX industry alert (2026-11-21)
 fldubai.com,fldubai.com,com,False,"NameSilo, LLC",2008-06-25,Dosu Production Intrusion
-fofoapi.com,fofoapi.com,com,False,"NameCheap, Inc.",2025-03-05,ARTEX Operator Shims / Recon / Exploit Callback
+fofoapi.com,fofoapi.com,com,False,"NameCheap, Inc.",2025-03-05,ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot
 internet-money.xyz,internet-money.xyz,xyz,False,Hosting Concepts B.V. d/b/a Registrar.eu,2026-10-17,"Microsoft ISP Linux intrusion (CyberStrikeAI console, later swapped to"
 lanmao666.com,lanmao666.com,com,False,"Cloudflare, Inc.",2026-01-19,Unit 42 Exposed APIs & IdP Probing (Sub2API/LLM Gateway)
 lanmao666.xyz,lanmao666.xyz,xyz,False,,,Unit 42 Exposed APIs & IdP Probing (Sub2API/LLM Gateway)
@@ -20,7 +21,7 @@ silverbullet.icu,silverbullet.icu,icu,False,Gname.com Pte. Ltd.,2026-10-12,Chain
 sqlserver-sqlite.com,sqlserver-sqlite.com,com,False,"GoDaddy.com, LLC",2026-09-10,VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations
 staging.artex.lol,artex.lol,lol,True,Porkbun LLC,2026-10-13,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 t4u64s.dnslog.cn,dnslog.cn,cn,False,,,Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API
-u6ud2s.dnslog.cn,dnslog.cn,cn,False,,,ARTEX Operator Shims / Recon / Exploit Callback
+u6ud2s.dnslog.cn,dnslog.cn,cn,False,,,ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot
 vip.aipro.love,aipro.love,love,False,Alibaba Cloud Computing Ltd.,2025-10-17,JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - o
 www.ddduuuppp.com,ddduuuppp.com,com,False,"GoDaddy.com, LLC",2026-03-02,VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations
 xcai.pro,xcai.pro,pro,False,,,South Korea Finance (Unattributed/TAG-217) ; FBI FLASH-20261113-001 Co

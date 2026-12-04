@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-04 (daily sweep)
+- +4 confirmed indicators: 3 ip_port, 1 string_marker (all Hunt.io). Existing rows (38.244.50.120, 23.248.226.250, 154.201.79.246, xcai.pro, direct.xcai.pro, fofoapi.com, u6ud2s.dnslog.cn, TLS cert c7a884af...0842) gained the Hunt.io source URL. +0 hosts. +2 rows added to Unconfirmed leads only (Accenture APEX Labs: 1 ipv4, 1 domain), not counted as confirmed.
+- Sources: Hunt.io, "ARTEX Exposed: Mapping the Infrastructure Behind the South Korean Bank Breaches" (https://hunt.io/blog/artex-south-korea-bank-infrastructure). Accenture APEX Labs (https://accenture.github.io/cyber-intelligence/artex-intrusion/) is lead-only because it assesses ARTEX-derived tooling with moderate confidence and saw no ARTEX-specific markers. Netskope's Dec 1 post and the Sophos Dec 2 post add nothing new.
+- Shodan credits spent: 0 (no pivot searches; no new IPs needing host lookups).
+
 ## 2026-12-03 (daily sweep)
 - +6 confirmed indicators: 2 ipv4, 1 file_path, 1 md5, 1 sha1, 1 sha256 (all Sophos CTU). +2 hosts (free Shodan host lookups on the new IPs). +48 rows added to Unconfirmed leads only (Chainstack victim-attributed incident: 23 string_marker, 8 sha256, 5 ipv4, 3 ip_port, 3 file_path, 3 scheduled_task, 2 url, 1 domain), not counted as confirmed.
 - Sources: Sophos CTU, "Backstage at an ARTEX financial campaign", Dec 2 (https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign). Chainstack incident report (https://chainstack.com/security-incident-nov-2026/) is lead-only because the attribution comes from the victim alone.
