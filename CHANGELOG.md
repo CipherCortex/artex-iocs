@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-05 (daily sweep)
+- +17 confirmed indicators: 1 ipv4 (130.94.40.86), 16 sha256 (operator scripts and tooling: db.py, mint.py, bulk.py, Inveigh.ps1, GodPotato, RunAsAdminConsole.exe, runsql, shell, sh2.py and others) (all Atos Threat Research Center). Existing rows 130.94.42.156 and 130.94.108.151 gained the Atos source URL. +1 host (130.94.40.86, free Shodan host lookup).
+- Sources: Atos TRC, LATAM multi-target ARTEX campaign (https://www.atos.ai/en/news-insights/blog/TRC-artex-operational-exposure-multi-target-campaign-across-latin-america; PDF https://atos.ai/sites/default/files/2026-12/atos-tirc-research-artex-intrusion.pdf, TLP:GREEN). NYT/Verge report on suspected China-linked ARTEX use against US agencies has no IOCs and is not added. X, web search and other vendor sources added nothing new.
+- Shodan credits spent: 0 (free host lookups only).
+
 ## 2026-12-04 (daily sweep)
 - +4 confirmed indicators: 3 ip_port, 1 string_marker (all Hunt.io). Existing rows (38.244.50.120, 23.248.226.250, 154.201.79.246, xcai.pro, direct.xcai.pro, fofoapi.com, u6ud2s.dnslog.cn, TLS cert c7a884af...0842) gained the Hunt.io source URL. +0 hosts. +2 rows added to Unconfirmed leads only (Accenture APEX Labs: 1 ipv4, 1 domain), not counted as confirmed.
 - Sources: Hunt.io, "ARTEX Exposed: Mapping the Infrastructure Behind the South Korean Bank Breaches" (https://hunt.io/blog/artex-south-korea-bank-infrastructure). Accenture APEX Labs (https://accenture.github.io/cyber-intelligence/artex-intrusion/) is lead-only because it assesses ARTEX-derived tooling with moderate confidence and saw no ARTEX-specific markers. Netskope's Dec 1 post and the Sophos Dec 2 post add nothing new.

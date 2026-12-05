@@ -34,6 +34,8 @@ ip,n_sources,sources,asn,org,console_pivot
 111.68.4.13,3,Censys ; Cisco Talos ; ReversingLabs,AS45753,NETSEC-HK - Netsec Limited,True
 118.107.47.11,3,Cisco Talos ; ReversingLabs ; SentinelOne,AS152194,CTGSERVERLIMITED-AS-AP - CTG Server Limited,False
 124.155.252.63,3,CrowdStrike ; FBI FLASH-20261113-001 ; ReversingLabs,AS9304,HUTCHISON-AS-AP - HGC Global Communications Limited,False
+130.94.108.151,3,ReversingLabs ; Wiz Research ; atos.ai,AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,True
+130.94.42.156,3,Cisco Talos ; ReversingLabs ; atos.ai,AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,False
 134.122.163.240,3,Cisco Talos ; ReversingLabs ; Wiz Research,AS152194,CTGSERVERLIMITED-AS-AP - CTG Server Limited,False
 15.235.160.67,3,Cisco Talos ; NYDFS alert ; ReversingLabs,AS16276,OVH OVH SAS,True
 154.12.86.207,3,Censys ; Cisco Talos ; ReversingLabs,AS401696,COGNETCLOUD - cognetcloud INC,True

@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-04 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-05 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -16,13 +16,13 @@ Generated 2026-12-04 by `analyze.py` from `iocs.csv`. Every figure here is compu
 | Metric | Value |
 |---|---|
 | Unique IPv4 addresses | 4773 |
-| Reported in public sources (not leads) | 3152 |
+| Reported in public sources (not leads) | 3153 |
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
-| Both reported and console | 2130 (67.6% of reported) |
+| Both reported and console | 2131 (67.6% of reported) |
 | Leads only (source says suspected) | 96 |
-| Reported with confirmed/high confidence | 105 |
+| Reported with confirmed/high confidence | 108 |
 
-Indicator rows by type: host 3712, ipv4 3248, sha256 254, string_marker 60, file_path 50, user_agent 47, domain 27, exploited_cve 20, email 7, ip_port 6, scheduled_task 5, url 5, md5 4, sha1 4, account 3, container_image 3, url_path 3, yara_rule 3, cidr 2, asn 1, detection_name 1, http_header 1, ipv6 1
+Indicator rows by type: host 3713, ipv4 3249, sha256 270, string_marker 60, file_path 50, user_agent 47, domain 27, exploited_cve 20, email 7, ip_port 6, scheduled_task 5, url 5, md5 4, sha1 4, account 3, container_image 3, url_path 3, yara_rule 3, cidr 2, asn 1, detection_name 1, http_header 1, ipv6 1
 
 ## Network blocks
 
@@ -129,7 +129,7 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 | AS402506 | ZENIX - Zenixcloud | 53 | 1.1% | 40 | 43 | US |
 | AS138995 | ANTBOX1-AS-AP - Antbox Networks Limited | 46 | 1.0% | 31 | 36 | HK |
 | AS16276 | OVH OVH SAS | 42 | 0.9% | 14 | 37 | FR |
-| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | 40 | 0.8% | 21 | 27 | HK |
+| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | 40 | 0.8% | 22 | 27 | HK |
 | AS139659 | LUCID-AS-AP - LUCIDACLOUD LIMITED | 38 | 0.8% | 29 | 29 | HK |
 | AS401696 | COGNETCLOUD - cognetcloud INC | 36 | 0.8% | 28 | 29 | US |
 | AS45753 | NETSEC-HK - Netsec Limited | 35 | 0.7% | 21 | 31 | HK |
@@ -140,7 +140,7 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 |---|---|---|---|---|
 | US | 1592 | 33.4% | 1211 | 1328 |
 | CN | 1172 | 24.6% | 560 | 993 |
-| HK | 786 | 16.5% | 533 | 669 |
+| HK | 786 | 16.5% | 534 | 669 |
 | CA | 295 | 6.2% | 269 | 67 |
 | LT | 121 | 2.5% | 114 | 27 |
 | DE | 108 | 2.3% | 67 | 90 |
@@ -156,31 +156,31 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 ## Ports and services (host rows)
 
-3706 hosts have port data from Shodan, Censys or Shodan host lookups.
+3707 hosts have port data from Shodan, Censys or Shodan host lookups.
 
 | Port | Hosts | % |
 |---|---|---|
-| 8787 | 2352 | 63.5% |
-| 443 | 936 | 25.3% |
+| 8787 | 2352 | 63.4% |
+| 443 | 938 | 25.3% |
 | 8790 | 296 | 8.0% |
-| 80 | 275 | 7.4% |
+| 80 | 277 | 7.5% |
 | 8443 | 65 | 1.8% |
 | 8080 | 50 | 1.3% |
-| 22 | 41 | 1.1% |
+| 22 | 43 | 1.2% |
 | 8789 | 20 | 0.5% |
 | 18800 | 19 | 0.5% |
 | 19000 | 19 | 0.5% |
 | 8081 | 17 | 0.5% |
+| 3000 | 16 | 0.4% |
 | 9443 | 16 | 0.4% |
 | 8090 | 16 | 0.4% |
 | 8888 | 15 | 0.4% |
-| 3000 | 15 | 0.4% |
 
 Most common port sets:
 
 | Ports | Hosts |
 |---|---|
-| 8787 | 1915 |
+| 8787 | 1913 |
 | 443 | 813 |
 | 8787,8790 | 265 |
 | 80 | 152 |
@@ -199,7 +199,7 @@ Brand = the part of the HTML title before the separator. There are 64 distinct b
 
 | Title brand | Hosts | Also in vendor lists | Top ASN |
 |---|---|---|---|
-| ARTEX | 2898 | 1910 | AS54600 |
+| ARTEX | 2898 | 1911 | AS54600 |
 | AntiFox | 544 | 107 | AS132203 |
 | ScopeWeaver | 71 | 57 | AS55286 |
 | Autonomous Pentest Agent | 12 | 10 | AS31898 |
@@ -209,11 +209,11 @@ Brand = the part of the HTML title before the separator. There are 64 distinct b
 | 观澜SEC | 6 | 4 | AS45753 |
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
-| TGSEC 社区专属版 | 4 | 0 | AS42960 |
+| TGSEC 社区专属版 | 4 | 0 | AS401701 |
 | LMTex | 3 | 0 | AS401701 |
 | ARTP | 2 | 2 | AS932 |
-| 鲲鹏渗透 | 2 | 1 | AS136907 |
-| Artex 远端实例 | 2 | 0 | AS22439 |
+| 鲲鹏渗透 | 2 | 1 | AS36352 |
+| Artex 远端实例 | 2 | 0 | AS42960 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
 | 888 | 2 | 0 | AS62904 |
 | SHRIKE | 2 | 0 | AS4907 |
@@ -239,13 +239,13 @@ Pivot types:
 
 | Sources naming the IP | IPs |
 |---|---|
-| 1 | 558 |
-| 2 | 2526 |
-| 3 | 60 |
+| 1 | 559 |
+| 2 | 2524 |
+| 3 | 62 |
 | 4 | 5 |
 | 5 | 3 |
 
-68 IPs are named by 3 or more sources (see `analysis/multi_source_ips.csv`).
+70 IPs are named by 3 or more sources (see `analysis/multi_source_ips.csv`).
 
 Pairwise overlap of the top sources (IPs named by both):
 
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-446 of 3755 non-host rows carry a date. By month: 2026-07: 1, 2026-08: 3, 2026-09: 21, 2026-10: 63, 2026-11: 259, 2026-12: 99
+463 of 3772 non-host rows carry a date. By month: 2026-07: 1, 2026-08: 3, 2026-09: 21, 2026-10: 63, 2026-11: 259, 2026-12: 116
 
 | Busiest dates | Indicators |
 |---|---|
@@ -278,6 +278,7 @@ Pairwise overlap of the top sources (IPs named by both):
 |---|---|---|
 | sha256 | ARTEX & Forks Operator Binary | 183 |
 | sha256 | DIVD/Merlon forensic report: DIVD breach | 24 |
+| sha256 | Atos TRC LATAM cluster | 16 |
 | sha256 | huntback: ARTEX console intrusion of South Korean university | 10 |
 | sha256 | ARTEX & Forks Console Favicon | 9 |
 | sha256 | Chainstack incident | 8 |
@@ -287,7 +288,6 @@ Pairwise overlap of the top sources (IPs named by both):
 | sha256 | FOG0003 ZQAgent backdoor via ARTEX | 3 |
 | sha256 | VAPOR PANDA | 3 |
 | sha256 | Brandefense Operation LedgerSwarm | 2 |
-| md5 | Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign | 1 |
 
 **File paths:** 50 in total. Style: bare 39, unix_abs 9, windows 2. Extensions: .sh 14, (none) 12, .txt 6, .py 5, .php 4, .jar 3, .class 1, .dll 1. 11 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
@@ -331,8 +331,8 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Reuse between confirmed infrastructure and console hosts
 
-- 18 of 105 confirmed/high reported IPs were themselves seen serving an ARTEX console.
-- 20 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
+- 20 of 108 confirmed/high reported IPs were themselves seen serving an ARTEX console.
+- 23 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
 - 40 of 65 ASNs carrying confirmed/high IPs also host ARTEX consoles.
 
 | IP | ASN | Org | Sources |
@@ -344,7 +344,9 @@ Pairwise overlap of the top sources (IPs named by both):
 | 103[.]122[.]245[.]218 | AS152918 | LNL-AS-AP - Liberally Network LLC | Check Point Research, Cisco Talos, ReversingLabs |
 | 104[.]168[.]112[.]237 | AS36352 | AS-COLOCROSSING - HostPapa | Check Point Research, Cisco Talos, ReversingLabs |
 | 108[.]61[.]192[.]36 | AS20473 | AS-VULTR - The Constant Company, LLC | NYDFS alert, ReversingLabs |
+| 130[.]94[.]108[.]151 | AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | ReversingLabs, Wiz Research, atos.ai |
 | 130[.]94[.]31[.]86 | AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | SentinelOne |
+| 130[.]94[.]40[.]86 | AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | atos.ai |
 | 15[.]235[.]160[.]67 | AS16276 | OVH OVH SAS | Cisco Talos, NYDFS alert, ReversingLabs |
 | 192[.]236[.]172[.]197 | AS36352 | AS-COLOCROSSING - HostPapa | Check Point Research |
 | 192[.]238[.]246[.]157 | AS138995 | ANTBOX1-AS-AP - Antbox Networks Limited | Wiz Research |

@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-04
+**Last updated:** 2026-12-05
 
 ## Counts
 
@@ -21,34 +21,34 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | file_path | 46 | 4 |
 | http_header | 1 | 0 |
 | ip_port | 3 | 3 |
-| ipv4 | 3152 | 96 |
+| ipv4 | 3153 | 96 |
 | ipv6 | 1 | 0 |
 | md5 | 4 | 0 |
 | scheduled_task | 2 | 3 |
 | sha1 | 4 | 0 |
-| sha256 | 245 | 9 |
+| sha256 | 261 | 9 |
 | string_marker | 37 | 23 |
 | url | 3 | 2 |
 | url_path | 3 | 0 |
 | user_agent | 44 | 3 |
 | yara_rule | 3 | 0 |
-| host (Shodan/Censys pinned) | 3712 | — |
-| **Total** | **7319** | **148** |
+| host (Shodan/Censys pinned) | 3713 | — |
+| **Total** | **7337** | **148** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-04 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-05 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
 | Unique IPv4 (reported + console hosts) | 4773 |
-| Reported / console / both | 3152 / 3657 / 2130 |
+| Reported / console / both | 3153 / 3657 / 2131 |
 | /24s with ≥2 IPs | 444 (2397 IPs, 50.2%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
 | Top 10 ASNs' share | 50.0% |
 | Reported IPs named by ≥2 sources | 2594 |
-| Confirmed/high IPs also serving a console | 18 of 105 |
+| Confirmed/high IPs also serving a console | 20 of 108 |
 
 **Top hosting ASNs**
 
@@ -73,7 +73,7 @@ Computed by `analyze.py` on 2026-12-04 from this repo's data. ASN data comes fro
 | 156.234.15.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 | 156.234.18.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 
-**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (936), 8790 (296), 80 (275), 8443 (65).
+**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (938), 8790 (296), 80 (277), 8443 (65).
 **User agents:** 35 of 47 self-identify as ARTEX/ARTX. **Exploited CVEs:** 20 spanning 2017–2026.
 
 ## Files
@@ -116,9 +116,9 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - NYDFS alert: 24
 - Datadog Security Labs: 23
 - Censys: 21
+- atos.ai: 19
 - Microsoft Threat Intelligence: 19
 - cypho.io: 18
-- huntback: 17
 
 ## Key indicators (non-IP, non-hash)
 

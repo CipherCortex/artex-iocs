@@ -6,7 +6,9 @@ ip_or_block,kind,asn,org,sources
 103.122.245.218,confirmed/high reported IP that also serves an ARTEX console,AS152918,LNL-AS-AP - Liberally Network LLC,Check Point Research ; Cisco Talos ; ReversingLabs
 104.168.112.237,confirmed/high reported IP that also serves an ARTEX console,AS36352,AS-COLOCROSSING - HostPapa,Check Point Research ; Cisco Talos ; ReversingLabs
 108.61.192.36,confirmed/high reported IP that also serves an ARTEX console,AS20473,"AS-VULTR - The Constant Company, LLC",NYDFS alert ; ReversingLabs
+130.94.108.151,confirmed/high reported IP that also serves an ARTEX console,AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,ReversingLabs ; Wiz Research ; atos.ai
 130.94.31.86,confirmed/high reported IP that also serves an ARTEX console,AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,SentinelOne
+130.94.40.86,confirmed/high reported IP that also serves an ARTEX console,AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,atos.ai
 15.235.160.67,confirmed/high reported IP that also serves an ARTEX console,AS16276,OVH OVH SAS,Cisco Talos ; NYDFS alert ; ReversingLabs
 192.236.172.197,confirmed/high reported IP that also serves an ARTEX console,AS36352,AS-COLOCROSSING - HostPapa,Check Point Research
 192.238.246.157,confirmed/high reported IP that also serves an ARTEX console,AS138995,ANTBOX1-AS-AP - Antbox Networks Limited,Wiz Research
@@ -22,7 +24,10 @@ ip_or_block,kind,asn,org,sources
 104.168.112.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS36352,AS-COLOCROSSING - HostPapa,
 104.207.73.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS22612,"NAMECHEAP-NET - Namecheap, Inc.",
 108.61.192.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS20473,"AS-VULTR - The Constant Company, LLC",
+130.94.108.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,
 130.94.31.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,
+130.94.40.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,
+130.94.42.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,
 15.235.160.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS16276,OVH OVH SAS,
 192.236.172.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS36352,AS-COLOCROSSING - HostPapa,
 192.238.246.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS138995,ANTBOX1-AS-AP - Antbox Networks Limited,
