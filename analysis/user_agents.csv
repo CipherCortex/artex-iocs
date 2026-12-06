@@ -2,6 +2,7 @@ user_agent,family
 artex-agent,self-identifying ARTEX/ARTX
 ARTEX-Assessment/1.0,self-identifying ARTEX/ARTX
 artex-audit/1.0,self-identifying ARTEX/ARTX
+artex-auth-pentest,self-identifying ARTEX/ARTX
 artex-ctrl-,self-identifying ARTEX/ARTX
 ARTEX-CVE2026-133968,self-identifying ARTEX/ARTX
 artex-doris,self-identifying ARTEX/ARTX

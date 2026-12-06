@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-05
+**Last updated:** 2026-12-06
 
 ## Counts
 
@@ -15,13 +15,13 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 24 | 3 |
+| domain | 24 | 4 |
 | email | 7 | 0 |
 | exploited_cve | 20 | 0 |
-| file_path | 46 | 4 |
+| file_path | 46 | 7 |
 | http_header | 1 | 0 |
 | ip_port | 3 | 3 |
-| ipv4 | 3153 | 96 |
+| ipv4 | 3255 | 96 |
 | ipv6 | 1 | 0 |
 | md5 | 4 | 0 |
 | scheduled_task | 2 | 3 |
@@ -30,35 +30,35 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | string_marker | 37 | 23 |
 | url | 3 | 2 |
 | url_path | 3 | 0 |
-| user_agent | 44 | 3 |
+| user_agent | 45 | 3 |
 | yara_rule | 3 | 0 |
-| host (Shodan/Censys pinned) | 3713 | — |
-| **Total** | **7337** | **148** |
+| host (Shodan/Censys pinned) | 3786 | — |
+| **Total** | **7513** | **152** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-05 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-06 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4773 |
-| Reported / console / both | 3153 / 3657 / 2131 |
-| /24s with ≥2 IPs | 444 (2397 IPs, 50.2%) |
+| Unique IPv4 (reported + console hosts) | 4875 |
+| Reported / console / both | 3255 / 3657 / 2131 |
+| /24s with ≥2 IPs | 451 (2413 IPs, 49.5%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
-| Top 10 ASNs' share | 50.0% |
+| Top 10 ASNs' share | 48.9% |
 | Reported IPs named by ≥2 sources | 2594 |
-| Confirmed/high IPs also serving a console | 20 of 108 |
+| Confirmed/high IPs also serving a console | 20 of 210 |
 
 **Top hosting ASNs**
 
 | ASN | Org | IPs | % |
 |---|---|---|---|
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.7% |
-| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.4% |
-| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.2% |
-| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.2% |
-| AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.2% |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.5% |
+| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.2% |
+| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.1% |
+| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.1% |
+| AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.0% |
 
 **Densest /24s**
 
@@ -73,8 +73,8 @@ Computed by `analyze.py` on 2026-12-05 from this repo's data. ASN data comes fro
 | 156.234.15.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 | 156.234.18.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 
-**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (938), 8790 (296), 80 (277), 8443 (65).
-**User agents:** 35 of 47 self-identify as ARTEX/ARTX. **Exploited CVEs:** 20 spanning 2017–2026.
+**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (941), 80 (320), 8790 (296), 8080 (72).
+**User agents:** 36 of 48 self-identify as ARTEX/ARTX. **Exploited CVEs:** 20 spanning 2017–2026.
 
 ## Files
 
@@ -107,10 +107,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - ReversingLabs IOC CSV: 3096
 - Cisco Talos IOCs: 2546
 - ReversingLabs: 193
+- FBI FLASH-20261113-001: 128
 - DIVD/Merlon forensic report: 59
 - Eye Security: 28
 - Previdian: 27
-- FBI FLASH-20261113-001: 25
 - FBI FLASH-20261113-001 (CSV): 25
 - CrowdStrike: 24
 - NYDFS alert: 24
@@ -122,7 +122,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 
 ## Key indicators (non-IP, non-hash)
 
-209 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+210 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -291,6 +291,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | user_agent | `artex-agent` | 2026-11-01 | [Dragos](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) | confirmed: Dragos AI-provider canary study - stolen AWS key validation (CloudTrail) |
 | user_agent | `ARTEX-Assessment/1.0` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `artex-audit/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
+| user_agent | `artex-auth-pentest` | 2026-12-06 | [FBI FLASH-20261113-001](https://www.ic3.gov/PSA/2026/PSA261205) | confirmed: FBI PSA I-120526-PSA - ARTEX UA fingerprint example |
 | user_agent | `artex-ctrl-` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA substring] |
 | user_agent | `ARTEX-CVE2026-133968` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) |
 | user_agent | `artex-doris` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - Apache Doris :8030 probe |

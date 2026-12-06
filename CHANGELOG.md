@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-06 (daily sweep)
+- +103 confirmed indicators: 102 ipv4 (historical IPs, FBI says to vet before blocking), 1 user_agent (artex-auth-pentest) (all FBI PSA I-120526-PSA). +73 hosts (free Shodan host lookups on the new IPs). +4 rows added to Unconfirmed leads only (1 domain, 3 file_path from @akaclandestine's Banco do Brasil open-directory post), not counted as confirmed.
+- Sources: FBI IC3 PSA I-120526-PSA, Dec 5 (https://www.ic3.gov/PSA/2026/PSA261205). Lead-only: @akaclandestine X post (https://x.com/akaclandestine/status/2129304301818593506), single researcher, no vendor confirmation. SpyCloud Labs (Dec 3) published no IOCs.
+- Shodan credits spent: 0 (free host lookups only).
+
 ## 2026-12-05 (daily sweep)
 - +17 confirmed indicators: 1 ipv4 (130.94.40.86), 16 sha256 (operator scripts and tooling: db.py, mint.py, bulk.py, Inveigh.ps1, GodPotato, RunAsAdminConsole.exe, runsql, shell, sh2.py and others) (all Atos Threat Research Center). Existing rows 130.94.42.156 and 130.94.108.151 gained the Atos source URL. +1 host (130.94.40.86, free Shodan host lookup).
 - Sources: Atos TRC, LATAM multi-target ARTEX campaign (https://www.atos.ai/en/news-insights/blog/TRC-artex-operational-exposure-multi-target-campaign-across-latin-america; PDF https://atos.ai/sites/default/files/2026-12/atos-tirc-research-artex-intrusion.pdf, TLP:GREEN). NYT/Verge report on suspected China-linked ARTEX use against US agencies has no IOCs and is not added. X, web search and other vendor sources added nothing new.

@@ -1,7 +1,7 @@
 source,ReversingLabs,Cisco Talos,FBI FLASH-20261113-001,Censys,NYDFS alert,Microsoft Threat Intelligence,Check Point Research,Wiz Research
 ReversingLabs,3096,2546,24,20,6,15,12,11
 Cisco Talos,2546,2546,0,20,3,0,12,2
-FBI FLASH-20261113-001,24,0,24,0,1,14,0,3
+FBI FLASH-20261113-001,24,0,126,0,1,14,0,3
 Censys,20,20,0,20,0,0,0,0
 NYDFS alert,6,3,1,0,20,1,0,1
 Microsoft Threat Intelligence,15,0,14,0,1,17,0,5

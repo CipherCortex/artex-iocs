@@ -8,12 +8,14 @@ indicator,ext,style,canary_like
 /tmp/zqa/systemd-timesyncd,,unix,False
 /usr/local/bin/artx-ngx-chisel,,unix,False
 /var/tmp/i95/i95rootsh,,unix,False
+ajuda_login_evidence.py,.py,bare,False
 artex_shell.py,.py,bare,False
 artx_s5.php,.php,bare,False
 C:\i1027_add.txt,.txt,windows,False
 C:\ProgramData\artx5v\,,windows,False
 dbx.php,.php,bare,False
 Exploit.class,.class,bare,False
+focus2.sh,.sh,bare,False
 graphics-hook-filter64.dll,.dll,bare,False
 graphics-hook_config.bin,.bin,bare,False
 i12920_pg_hunt.py,.py,bare,False
@@ -32,6 +34,7 @@ i13929m/evil.jar,.jar,bare,False
 i13940pwn.jar,.jar,bare,False
 i760sniff.txt,.txt,bare,False
 i95_root_payload.sh,.sh,bare,False
+laravel_probe.sh,.sh,bare,False
 msdtc.exe,.exe,bare,False
 nonexistent-i3185,,bare,True
 Notexist-xyz,,bare,True
