@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-06 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-08 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -15,18 +15,18 @@ Generated 2026-12-06 by `analyze.py` from `iocs.csv`. Every figure here is compu
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 addresses | 4875 |
+| Unique IPv4 addresses | 4877 |
 | Reported in public sources (not leads) | 3255 |
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
 | Both reported and console | 2131 (65.5% of reported) |
-| Leads only (source says suspected) | 96 |
+| Leads only (source says suspected) | 98 |
 | Reported with confirmed/high confidence | 210 |
 
-Indicator rows by type: host 3786, ipv4 3351, sha256 270, string_marker 60, file_path 53, user_agent 48, domain 28, exploited_cve 20, email 7, ip_port 6, scheduled_task 5, url 5, md5 4, sha1 4, account 3, container_image 3, url_path 3, yara_rule 3, cidr 2, asn 1, detection_name 1, http_header 1, ipv6 1
+Indicator rows by type: host 3786, ipv4 3353, sha256 270, string_marker 60, file_path 56, user_agent 48, domain 28, exploited_cve 20, email 7, ip_port 6, scheduled_task 5, url 5, md5 4, sha1 4, account 3, container_image 3, url_path 3, yara_rule 3, cidr 2, asn 1, detection_name 1, http_header 1, ipv6 1
 
 ## Network blocks
 
-- 2913 distinct /24s. 451 hold 2 or more IPs, covering 2413 IPs (49.5%).
+- 2915 distinct /24s. 451 hold 2 or more IPs, covering 2413 IPs (49.5%).
 - 29 /24s hold 10 or more IPs, 1262 IPs in total. No /24 is fully populated; the densest holds 245 of 256 addresses.
 - 83 contiguous runs of 3 or more consecutive IPs cover 1237 IPs. The longest is 92.255.57.17–92.255.57.254 (238 addresses, SERVER-MANIA - B2 Net Solutions Inc.).
 
@@ -138,11 +138,11 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 | Country | IPs | % of all | Reported | Console |
 |---|---|---|---|---|
-| US | 1596 | 32.7% | 1216 | 1328 |
+| US | 1597 | 32.7% | 1216 | 1328 |
 | CN | 1173 | 24.1% | 561 | 993 |
 | HK | 787 | 16.1% | 535 | 669 |
-| CA | 295 | 6.1% | 269 | 67 |
-| LT | 121 | 2.5% | 114 | 27 |
+| CA | 295 | 6.0% | 269 | 67 |
+| LT | 122 | 2.5% | 114 | 27 |
 | DE | 108 | 2.2% | 67 | 90 |
 | SG | 105 | 2.2% | 67 | 86 |
 | IT | 82 | 1.7% | 82 | 2 |
@@ -209,10 +209,10 @@ Brand = the part of the HTML title before the separator. There are 64 distinct b
 | 观澜SEC | 6 | 4 | AS45753 |
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
-| TGSEC 社区专属版 | 4 | 0 | AS51167 |
-| LMTex | 3 | 0 | AS401701 |
+| TGSEC 社区专属版 | 4 | 0 | AS401701 |
+| LMTex | 3 | 0 | AS62468 |
 | ARTP | 2 | 2 | AS932 |
-| 鲲鹏渗透 | 2 | 1 | AS36352 |
+| 鲲鹏渗透 | 2 | 1 | AS136907 |
 | Artex 远端实例 | 2 | 0 | AS22439 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
 | 888 | 2 | 0 | AS979 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-570 of 3879 non-host rows carry a date. By month: 2026-07: 1, 2026-08: 3, 2026-09: 21, 2026-10: 63, 2026-11: 259, 2026-12: 223
+575 of 3884 non-host rows carry a date. By month: 2026-07: 1, 2026-08: 3, 2026-09: 21, 2026-10: 63, 2026-11: 259, 2026-12: 228
 
 | Busiest dates | Indicators |
 |---|---|
@@ -289,7 +289,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | sha256 | VAPOR PANDA | 3 |
 | sha256 | Brandefense Operation LedgerSwarm | 2 |
 
-**File paths:** 53 in total. Style: bare 42, unix_abs 9, windows 2. Extensions: .sh 16, (none) 12, .py 6, .txt 6, .php 4, .jar 3, .class 1, .dll 1. 11 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
+**File paths:** 56 in total. Style: bare 42, unix_abs 10, windows 4. Extensions: .sh 16, (none) 13, .py 6, .txt 6, .php 4, .jar 3, .jsp 1, .ps1 1. 12 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
 **Domains:** 28 in total. TLDs: .com 10, .cn 4, .lol 2, .pro 2, .xyz 2, .io 1, .site 1, .cc 1, .top 1, .cloud 1, .link 1, .icu 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (3), trycloudflare.com (1).
 

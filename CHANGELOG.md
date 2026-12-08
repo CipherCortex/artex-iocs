@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-08 (daily sweep)
+- +0 confirmed indicators. +5 rows added to Unconfirmed leads only (2 ipv4, 3 file_path), not counted as confirmed. Covers Dec 7 and Dec 8 reporting (no sweep was committed on Dec 7). +0 hosts.
+- Lead-only: Digital Daily, Dec 7 (https://www.ddaily.co.kr/page/view/2026120716545980669): 84.32.70.155 and 66.165.226.43, external IPs NHN Cloud named after its Gwangju National AI Data Center intrusion; security-industry sources say ARTEX consoles ran on them (console on 84.32.70.155:8814), but NHN Cloud and KISA have not attributed the intrusion to ARTEX. Today's free Shodan host lookups show no ARTEX console on either IP (84.32.70.155: ports 22/80/888, nginx; 66.165.226.43: cPanel/WHM hosting). Huntress, Dec 7 (https://www.huntress.com/blog/detecting-artex-intrusions): C:\Windows\Temp\artx_*, C:\Users\Public\artx*.ps1, /tmp/zz*.jsp, from incidents Huntress "assesses" are linked to ARTEX.
+- Not added: CrowdStrike's Dec 7 Apereo CAS report (https://www.crowdstrike.com/en-us/blog/crowdstrike-observed-llm-assisted-campaign-against-apereo-cas/) lists 84.75.40.95 and one SHA256, but CrowdStrike does not tie the campaign to ARTEX (it assesses a custom GLM-class model, moderate confidence). Unit 42 Dec 8 blog, AhnLab ASEC Dec 8 briefing and Cypho Dec 7 workspace study published no IOCs. Cisco Talos and Unit 42 GitHub IOC repos have no new ARTEX files.
+- Shodan credits spent: 0 (free count-only pivots: favicon 117, title_cn 3200, title_artex 890, cert 0, endpoints 2254; free host lookups on the two NHN IPs). 64 query credits left.
+
 ## 2026-12-06 (daily sweep)
 - +103 confirmed indicators: 102 ipv4 (historical IPs, FBI says to vet before blocking), 1 user_agent (artex-auth-pentest) (all FBI PSA I-120526-PSA). +73 hosts (free Shodan host lookups on the new IPs). +4 rows added to Unconfirmed leads only (1 domain, 3 file_path from @akaclandestine's Banco do Brasil open-directory post), not counted as confirmed.
 - Sources: FBI IC3 PSA I-120526-PSA, Dec 5 (https://www.ic3.gov/PSA/2026/PSA261205). Lead-only: @akaclandestine X post (https://x.com/akaclandestine/status/2129304301818593506), single researcher, no vendor confirmation. SpyCloud Labs (Dec 3) published no IOCs.

@@ -1,6 +1,6 @@
 # ARTEX IOCs: full table
 
-Last updated: 2026-12-06. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
+Last updated: 2026-12-08. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
 
 ## account (3)
 
@@ -3834,7 +3834,7 @@ Last updated: 2026-12-06. Network indicators are defanged; raw values are in [io
 | yara_rule | `FOG0003_ZQAgent_persistence_cron_root` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | yara_rule | `FOG0003_ZQAgent_persistence_service` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 
-## Unconfirmed leads (152)
+## Unconfirmed leads (157)
 
 Labelled as suspected by the reporting source. Do not block on these alone.
 
@@ -3848,7 +3848,10 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | domain | `silverbullet[.]icu` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - second-stage loader host |
 | file_path | `/etc/artx-ngx-node.sh` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | file_path | `/etc/cron.d/artx-ngx` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
+| file_path | `/tmp/zz*.jsp` | 2026-12-07 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | suspected: Huntress SOC (Dec 7): incidents Huntress assesses as linked to ARTEX / likely ARTEX-assisted - zz-prefixed JSP files (Nov 26 Tomcat intrusion) |
 | file_path | `/usr/local/bin/artx-ngx-chisel` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
+| file_path | `C:\Users\Public\artx*.ps1` | 2026-12-07 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | suspected: Huntress SOC (Dec 7): incidents Huntress assesses as linked to ARTEX / likely ARTEX-assisted - PowerShell scripts with the artx prefix (Nov 15 incident) |
+| file_path | `C:\Windows\Temp\artx_*` | 2026-12-07 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | suspected: Huntress SOC (Dec 7): incidents Huntress assesses as linked to ARTEX / likely ARTEX-assisted - files with the artx_ prefix (Nov 15 incident) |
 | file_path | `ajuda_login_evidence.py` | 2026-12-06 | [x.com](https://x.com/akaclandestine/status/2129304301818593506) | suspected: Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.20.248 (researcher @akaclandestine, Hunt.io AttackCapture) - operator script |
 | file_path | `focus2.sh` | 2026-12-06 | [x.com](https://x.com/akaclandestine/status/2129304301818593506) | suspected: Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.20.248 (researcher @akaclandestine, Hunt.io AttackCapture) - operator script |
 | file_path | `laravel_probe.sh` | 2026-12-06 | [x.com](https://x.com/akaclandestine/status/2129304301818593506) | suspected: Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.20.248 (researcher @akaclandestine, Hunt.io AttackCapture) - operator script |
@@ -3940,6 +3943,7 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | ipv4 | `47.84.82[.]39` | 2026-09-30 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `5.181.181[.]168` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `58.243.42[.]153` | 2026-10-31 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
+| ipv4 | `66.165.226[.]43` | 2026-12-07 | [ddaily.co.kr](https://www.ddaily.co.kr/page/view/2026120716545980669) | suspected: NHN Cloud Gwangju National AI Data Center intrusion (Nov 29; NHN Cloud notice Dec 6) - external IP named by NHN Cloud; ARTEX console reported on IP by security industry/TEAM_D4rkn3ttz, ARTEX use unconfirmed |
 | ipv4 | `66.179.31[.]32` | 2026-11-14 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `68.166.169[.]20` | 2026-11-12 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `72.57.131[.]24` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
@@ -3950,6 +3954,7 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | ipv4 | `8.222.148[.]117` | 2026-09-30 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `82.29.131[.]60` | 2026-10-31 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Stolen credentials + wide probing/spraying (match may be a failed attempt) |
 | ipv4 | `82.29.53[.]185` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
+| ipv4 | `84.32.70[.]155` | 2026-12-07 | [ddaily.co.kr](https://www.ddaily.co.kr/page/view/2026120716545980669) | suspected: NHN Cloud Gwangju National AI Data Center intrusion (Nov 29; NHN Cloud notice Dec 6) - external IP named by NHN Cloud; ARTEX console reported on IP by security industry/TEAM_D4rkn3ttz, ARTEX use unconfirmed |
 | ipv4 | `85.193.69[.]250` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `93.123.109[.]163` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | suspected: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) - IP (multi-framework list) |
 | scheduled_task | `artx-guard-gke` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - systemd unit |

@@ -6,6 +6,7 @@ indicator,ext,style,canary_like
 /opt/zammad/.i95r,,unix,False
 /tmp/EXECUTED_NOEXFIL,,unix,False
 /tmp/zqa/systemd-timesyncd,,unix,False
+/tmp/zz*.jsp,.jsp,unix,True
 /usr/local/bin/artx-ngx-chisel,,unix,False
 /var/tmp/i95/i95rootsh,,unix,False
 ajuda_login_evidence.py,.py,bare,False
@@ -13,6 +14,8 @@ artex_shell.py,.py,bare,False
 artx_s5.php,.php,bare,False
 C:\i1027_add.txt,.txt,windows,False
 C:\ProgramData\artx5v\,,windows,False
+C:\Users\Public\artx*.ps1,.ps1,windows,False
+C:\Windows\Temp\artx_*,,windows,False
 dbx.php,.php,bare,False
 Exploit.class,.class,bare,False
 focus2.sh,.sh,bare,False

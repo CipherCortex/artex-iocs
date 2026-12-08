@@ -1,6 +1,6 @@
 # ARTEX hosts pinned on Shodan and Censys
 
-Last updated: 2026-12-06. 3786 hosts (1334 pivot-high, 196 pivot-medium, 93 reported-confirmed, 10 reported-confirmed+pivot, 30 reported-high, 10 reported-high+pivot, 2111 reported-medium+pivot, 2 reported-suspected+pivot).
+Last updated: 2026-12-08. 3786 hosts (1334 pivot-high, 196 pivot-medium, 93 reported-confirmed, 10 reported-confirmed+pivot, 30 reported-high, 10 reported-high+pivot, 2111 reported-medium+pivot, 2 reported-suspected+pivot).
 
 - **reported-\***: IPs named in public ARTEX reporting (confidence from that source), enriched with Shodan host data. `+pivot` means the host was also seen serving an ARTEX console.
 - **pivot-high**: host serves the ARTEX operator console, matched by the ReversingLabs-published ARTEX console favicon (Shodan `http.favicon.hash:-576220750`), the ARTEX console HTML title (`... — 自主渗透测试控制台`, including rebranded forks such as AntiFox), or Censys ARTEX title/software labels.

@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-06
+**Last updated:** 2026-12-08
 
 ## Counts
 
@@ -18,10 +18,10 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | domain | 24 | 4 |
 | email | 7 | 0 |
 | exploited_cve | 20 | 0 |
-| file_path | 46 | 7 |
+| file_path | 46 | 10 |
 | http_header | 1 | 0 |
 | ip_port | 3 | 3 |
-| ipv4 | 3255 | 96 |
+| ipv4 | 3255 | 98 |
 | ipv6 | 1 | 0 |
 | md5 | 4 | 0 |
 | scheduled_task | 2 | 3 |
@@ -33,15 +33,15 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | user_agent | 45 | 3 |
 | yara_rule | 3 | 0 |
 | host (Shodan/Censys pinned) | 3786 | — |
-| **Total** | **7513** | **152** |
+| **Total** | **7513** | **157** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-06 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-08 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4875 |
+| Unique IPv4 (reported + console hosts) | 4877 |
 | Reported / console / both | 3255 / 3657 / 2131 |
 | /24s with ≥2 IPs | 451 (2413 IPs, 49.5%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
