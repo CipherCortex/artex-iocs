@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-10 (daily sweep)
+- +127 confirmed indicators: 111 sha256, 16 ipv4 (all Group-IB, CyberSuperMan). Existing rows (156.238.235.191 and 2 hashes) gained the Group-IB source URL. +10 hosts (free Shodan host lookups on the new IPs). +23 rows added to Unconfirmed leads only (suspected NemesIIS ARTEX-FLEET / FleetAgent V8: sha256, ipv4, domain, url, file_path, string_marker, scheduled_task, mutex, registry_run, CVE), not counted as confirmed.
+- Sources: Group-IB, "CyberSuperMan" (https://www.group-ib.com/blog/cybersuperman-ai-agent/), Dec 10. Lead-only: Blackpoint APG (https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) and Cynet (https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/), both hedge on the ARTEX link. Australia breach wave and the @1ZRR4H central-bank post have no IOCs and are not added. No sweep was committed on Dec 9.
+- Shodan credits spent: 0 (free host lookups only). 64 query credits left.
+
 ## 2026-12-08 (daily sweep)
 - +0 confirmed indicators. +5 rows added to Unconfirmed leads only (2 ipv4, 3 file_path), not counted as confirmed. Covers Dec 7 and Dec 8 reporting (no sweep was committed on Dec 7). +0 hosts.
 - Lead-only: Digital Daily, Dec 7 (https://www.ddaily.co.kr/page/view/2026120716545980669): 84.32.70.155 and 66.165.226.43, external IPs NHN Cloud named after its Gwangju National AI Data Center intrusion; security-industry sources say ARTEX consoles ran on them (console on 84.32.70.155:8814), but NHN Cloud and KISA have not attributed the intrusion to ARTEX. Today's free Shodan host lookups show no ARTEX console on either IP (84.32.70.155: ports 22/80/888, nginx; 66.165.226.43: cPanel/WHM hosting). Huntress, Dec 7 (https://www.huntress.com/blog/detecting-artex-intrusions): C:\Windows\Temp\artx_*, C:\Users\Public\artx*.ps1, /tmp/zz*.jsp, from incidents Huntress "assesses" are linked to ARTEX.

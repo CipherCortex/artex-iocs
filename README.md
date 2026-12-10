@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-08
+**Last updated:** 2026-12-10
 
 ## Counts
 
@@ -15,46 +15,48 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 24 | 4 |
+| domain | 24 | 5 |
 | email | 7 | 0 |
-| exploited_cve | 20 | 0 |
-| file_path | 46 | 10 |
+| exploited_cve | 20 | 1 |
+| file_path | 49 | 14 |
 | http_header | 1 | 0 |
 | ip_port | 3 | 3 |
-| ipv4 | 3255 | 98 |
+| ipv4 | 3271 | 99 |
 | ipv6 | 1 | 0 |
 | md5 | 4 | 0 |
-| scheduled_task | 2 | 3 |
+| mutex | 0 | 1 |
+| registry_run | 0 | 1 |
+| scheduled_task | 2 | 5 |
 | sha1 | 4 | 0 |
-| sha256 | 261 | 9 |
-| string_marker | 37 | 23 |
-| url | 3 | 2 |
+| sha256 | 372 | 13 |
+| string_marker | 37 | 26 |
+| url | 3 | 4 |
 | url_path | 3 | 0 |
 | user_agent | 45 | 3 |
 | yara_rule | 3 | 0 |
-| host (Shodan/Censys pinned) | 3786 | — |
-| **Total** | **7513** | **157** |
+| host (Shodan/Censys pinned) | 3796 | — |
+| **Total** | **7653** | **177** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-08 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-10 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4877 |
-| Reported / console / both | 3255 / 3657 / 2131 |
-| /24s with ≥2 IPs | 451 (2413 IPs, 49.5%) |
+| Unique IPv4 (reported + console hosts) | 4893 |
+| Reported / console / both | 3271 / 3657 / 2132 |
+| /24s with ≥2 IPs | 455 (2424 IPs, 49.5%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
-| Top 10 ASNs' share | 48.9% |
+| Top 10 ASNs' share | 48.8% |
 | Reported IPs named by ≥2 sources | 2594 |
-| Confirmed/high IPs also serving a console | 20 of 210 |
+| Confirmed/high IPs also serving a console | 21 of 226 |
 
 **Top hosting ASNs**
 
 | ASN | Org | IPs | % |
 |---|---|---|---|
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.5% |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.4% |
 | AS54600 | PEG-SV - PEG TECH INC | 498 | 10.2% |
 | AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.1% |
 | AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.1% |
@@ -73,8 +75,8 @@ Computed by `analyze.py` on 2026-12-08 from this repo's data. ASN data comes fro
 | 156.234.15.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 | 156.234.18.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 
-**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (941), 80 (320), 8790 (296), 8080 (72).
-**User agents:** 36 of 48 self-identify as ARTEX/ARTX. **Exploited CVEs:** 20 spanning 2017–2026.
+**Console brands:** ARTEX 2898, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2352), 443 (945), 80 (324), 8790 (296), 8080 (72).
+**User agents:** 36 of 48 self-identify as ARTEX/ARTX. **Exploited CVEs:** 21 spanning 2017–2026.
 
 ## Files
 
@@ -108,6 +110,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - Cisco Talos IOCs: 2546
 - ReversingLabs: 193
 - FBI FLASH-20261113-001: 128
+- group-ib.com: 127
 - DIVD/Merlon forensic report: 59
 - Eye Security: 28
 - Previdian: 27
@@ -118,11 +121,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - Censys: 21
 - atos.ai: 19
 - Microsoft Threat Intelligence: 19
-- cypho.io: 18
 
 ## Key indicators (non-IP, non-hash)
 
-210 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+213 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -190,11 +192,14 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `/opt/zammad/.i95r` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Second SUID-root shell used by loops and |
 | file_path | `/tmp/EXECUTED_NOEXFIL` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - host marker |
 | file_path | `/tmp/zqa/systemd-timesyncd` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
+| file_path | `/tmp/zz*.jsp` | 2026-11-26 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | confirmed: Huntress SOC: 4 ARTEX-assessed incidents since Nov 15 (unnamed victims; incl. e-commerce checkout skimmer) |
 | file_path | `/var/tmp/i95/i95rootsh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - SUID-root bash; primary root exec primitive |
 | file_path | `artex_shell.py` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - recovered staging artefact |
 | file_path | `artx_s5.php` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | file_path | `C:\i1027_add.txt` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - ARTEX intent-number artefact |
 | file_path | `C:\ProgramData\artx5v\` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/) | high: VAPOR PANDA |
+| file_path | `C:\Users\Public\artx*.ps1` | 2026-11-15 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | confirmed: Huntress SOC: 4 ARTEX-assessed incidents since Nov 15 (unnamed victims; incl. e-commerce checkout skimmer) |
+| file_path | `C:\Windows\Temp\artx_*` | 2026-11-15 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | confirmed: Huntress SOC: 4 ARTEX-assessed incidents since Nov 15 (unnamed victims; incl. e-commerce checkout skimmer) |
 | file_path | `dbx.php` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - web shell (SQL in q) |
 | file_path | `Exploit.class` | — | [SentinelOne](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/) | high: ARTEX Operator / Backdoor Artifact |
 | file_path | `graphics-hook-filter64.dll` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/), [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | high: VAPOR PANDA ; Darktrace three ARTEX investigations |
