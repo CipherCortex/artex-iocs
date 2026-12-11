@@ -1,4 +1,5 @@
 user_agent,family
+admin-probe/1.0,pentest/probe-themed
 artex-agent,self-identifying ARTEX/ARTX
 ARTEX-Assessment/1.0,self-identifying ARTEX/ARTX
 artex-audit/1.0,self-identifying ARTEX/ARTX
@@ -19,11 +20,18 @@ artex-readonly/1.0,self-identifying ARTEX/ARTX
 artex-recon/1.0,self-identifying ARTEX/ARTX
 artex-ro-probe/1.0,self-identifying ARTEX/ARTX
 artex-security-test/1.0,self-identifying ARTEX/ARTX
+artex-sni-scan,self-identifying ARTEX/ARTX
 artex-spawn/1,self-identifying ARTEX/ARTX
 artex-verify/1.0,self-identifying ARTEX/ARTX
 ARTEX-worker/1.0,self-identifying ARTEX/ARTX
 artex/0.3.16.1,self-identifying ARTEX/ARTX
+c211-gitprobe/1.0,pentest/probe-themed
+c211-readonly-fp,other
+c211-sweep,other
+cloud-bucket-osint/1.0,other
+EdgeFinger/1.0,other
 graph-worker/1.0,other
+HTTPS-Evidence-Collector/1.0,other
 MinIO (recon),other
 Mozilla/5.0 (ARTEX),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; a-verify-i4786),browser-like
@@ -36,14 +44,19 @@ Mozilla/5.0 (compatible; ArtExVerify/1.0),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; artx-probe),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; authorized-pentest/bitrise-readonly),pentest/probe-themed
 Mozilla/5.0 (compatible; pathscan/1.0),browser-like
+Mozilla/5.0 (spa-api-recon spider),browser-like
+Mozilla/5.0 (spa-api-recon),browser-like
 Mozilla/5.0 (Windows NT 10.0; Win64; x64) ARTeX-authorized-pentest,self-identifying ARTEX/ARTX
 Mozilla/5.0 (X11; Linux x86_64) artex-verify/1.0,self-identifying ARTEX/ARTX
 Mozilla/5.0 (X11; Linux x86_64; rv:38.0) Gecko/20100101 Firefox/38.0,browser-like
 Mozilla/5.0 ARTeX,self-identifying ARTEX/ARTX
 Mozilla/5.0 artex-bitbucket-probe,self-identifying ARTEX/ARTX
+nginx-ssl early hints,other
 norma/*,norma/* (agent web-fetch)
 norma/0.4,norma/* (agent web-fetch)
+origin-probe-80/2.0,pentest/probe-themed
 pentest-probe-i5938/1.0,pentest/probe-themed
 pentest-probe-readonly/1.0 (authorized read-only baseline),pentest/probe-themed
+PterodactylScan/2.0,other
 Python/3.14 aiohttp/3.14.3,other
 rce,other

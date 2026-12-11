@@ -24,9 +24,9 @@ block,ips,reported,console_pivot,asn,org,cc
 43.173.0.0/16,22,4,21,AS132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",CN
 64.83.0.0/16,21,13,15,AS979,NETLAB-SDN - NetLab Global,US
 104.168.0.0/16,19,18,9,AS36352,AS-COLOCROSSING - HostPapa,US
+154.12.0.0/16,19,15,14,AS401696,COGNETCLOUD-2 - cognetcloud INC,US
 5.39.0.0/16,19,0,19,AS16276,OVH OVH SAS,FR
 117.72.0.0/16,18,15,16,AS141679,CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch,CN
-154.12.0.0/16,18,14,14,AS401696,COGNETCLOUD-2 - cognetcloud INC,US
 186.244.0.0/16,18,13,16,AS154376,USCLOUD INC - Uscloud Inc,US
 43.153.0.0/16,18,3,17,AS132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",CN
 124.221.0.0/16,17,14,15,AS45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,CN
