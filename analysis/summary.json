@@ -1,12 +1,12 @@
 {
- "generated": "2026-12-11",
- "unique_ipv4": 4895,
- "reported": 3276,
+ "generated": "2026-12-12",
+ "unique_ipv4": 4896,
+ "reported": 3278,
  "console": 3657,
  "both": 2135,
  "b24_ge2": [
-  456,
-  2426
+  457,
+  2428
  ],
  "b24_ge10": [
   29,
@@ -187,11 +187,11 @@
   ],
   [
    443,
-   948
+   950
   ],
   [
    80,
-   326
+   327
   ],
   [
    8790,
@@ -207,7 +207,7 @@
   ],
   [
    22,
-   56
+   58
   ],
   [
    8888,
@@ -225,8 +225,8 @@
  "brands": [
   [
    "ARTEX",
-   2898,
-   1914,
+   2899,
+   1915,
    "AS54600"
   ],
   [
@@ -286,23 +286,23 @@
  ],
  "source_agreement": {
   "2": 2524,
-  "1": 682,
+  "1": 684,
   "3": 62,
   "5": 3,
   "4": 5
  },
  "reuse": [
-  231,
+  233,
   24,
-  29,
-  54,
-  142
+  30,
+  55,
+  143
  ],
  "ua_families": {
   "pentest/probe-themed": 6,
   "self-identifying ARTEX/ARTX": 37,
-  "other": 11,
-  "browser-like": 5,
+  "other": 12,
+  "browser-like": 6,
   "norma/* (agent web-fetch)": 2
  },
  "cve_years": {

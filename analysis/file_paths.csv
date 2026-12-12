@@ -1,7 +1,13 @@
 indicator,ext,style,canary_like
 %APPDATA%\Microsoft\EdgeUpdate\winsvc.exe,.exe,windows,False
 %TEMP%\artex_*.b64,.b64,windows,False
+%TEMP%\drv[0-9]{4}.log,.log,windows,False
+%TEMP%\mrsx.log,.log,windows,False
+%TEMP%\mrsx[0-9]{4}.logs,.logs,windows,False
 %TEMP%\svchost.exe / %TEMP%\svchost2.exe (v8agent masquerade),.exe (v8agent masquerade),windows,False
+%TEMP%\sysout4400.txt,.txt,windows,False
+%TEMP%\tdrv[0-9]{4}.log,.log,windows,False
+*.q7x (hidden web-shell),.q7x (hidden web-shell),bare,False
 /app/artex,,unix,False
 /etc/artx-ngx-node.sh,.sh,unix,False
 /etc/cron.d/artx-ngx,,unix,False
@@ -29,6 +35,7 @@ config_oegzvp.tmp,.tmp,bare,False
 dbx.php,.php,bare,False
 Exploit.class,.class,bare,False
 focus2.sh,.sh,bare,False
+g<10 hex>.aspx (hidden web-shell ~1.5 KB),.5 KB),bare,False
 graphics-hook-filter64.dll,.dll,bare,False
 graphics-hook_config.bin,.bin,bare,False
 i12920_pg_hunt.py,.py,bare,False
@@ -55,7 +62,10 @@ nonexistent-i3185,,bare,True
 Notexist-xyz,,bare,True
 relay.php,.php,bare,False
 rootrecon.sh,.sh,bare,False
+sh.aspx,.aspx,bare,False
+srv.exe,.exe,bare,False
 v8agent.exe,.exe,bare,False
+WINMM.dll side-loaded beside genuine zoom.exe in C:\Windows\Temp\W<digits>\,.exe in C:\Windows\Temp\W<digits>\,windows,False
 winsvc.exe,.exe,bare,False
 wisp-agent,,bare,False
 zloop.sh,.sh,bare,False

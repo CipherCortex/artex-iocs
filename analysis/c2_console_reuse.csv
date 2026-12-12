@@ -35,6 +35,7 @@ ip_or_block,kind,asn,org,sources
 15.235.160.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS16276,OVH OVH SAS,
 154.12.32.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS35251,ANTI-DDOS - NetLab Global,
 154.36.161.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS979,NETLAB-SDN - NetLab Global,
+179.43.140.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS51852,PLI-AS Private Layer INC,
 186.244.247.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS400619,AROSS-AS - AROSSCLOUD INC.,
 192.236.172.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS36352,AS-COLOCROSSING - HostPapa,
 192.238.246.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS138995,ANTBOX1-AS-AP - Antbox Networks Limited,

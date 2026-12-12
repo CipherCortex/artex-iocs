@@ -46,11 +46,13 @@ Mozilla/5.0 (compatible; authorized-pentest/bitrise-readonly),pentest/probe-them
 Mozilla/5.0 (compatible; pathscan/1.0),browser-like
 Mozilla/5.0 (spa-api-recon spider),browser-like
 Mozilla/5.0 (spa-api-recon),browser-like
+"Mozilla/5.0 (Windows NT 10.0; Win64; x64) [exact, nothing after; web-shell caller]",browser-like
 Mozilla/5.0 (Windows NT 10.0; Win64; x64) ARTeX-authorized-pentest,self-identifying ARTEX/ARTX
 Mozilla/5.0 (X11; Linux x86_64) artex-verify/1.0,self-identifying ARTEX/ARTX
 Mozilla/5.0 (X11; Linux x86_64; rv:38.0) Gecko/20100101 Firefox/38.0,browser-like
 Mozilla/5.0 ARTeX,self-identifying ARTEX/ARTX
 Mozilla/5.0 artex-bitbucket-probe,self-identifying ARTEX/ARTX
+nemesiis-cve-2026-142748-poc,other
 nginx-ssl early hints,other
 norma/*,norma/* (agent web-fetch)
 norma/0.4,norma/* (agent web-fetch)
