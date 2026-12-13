@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-12 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-13 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -15,18 +15,18 @@ Generated 2026-12-12 by `analyze.py` from `iocs.csv`. Every figure here is compu
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 addresses | 4896 |
+| Unique IPv4 addresses | 4897 |
 | Reported in public sources (not leads) | 3278 |
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
 | Both reported and console | 2135 (65.1% of reported) |
-| Leads only (source says suspected) | 98 |
+| Leads only (source says suspected) | 99 |
 | Reported with confirmed/high confidence | 233 |
 
-Indicator rows by type: host 3800, ipv4 3376, sha256 391, file_path 80, string_marker 70, user_agent 63, domain 30, exploited_cve 21, sha1 13, url 12, scheduled_task 10, email 7, ip_port 6, account 4, md5 4, container_image 3, url_path 3, yara_rule 3, cidr 2, http_header 2, asn 1, detection_name 1, ipv6 1, mutex 1, registry_run 1, tls_cert_cn 1
+Indicator rows by type: host 3800, ipv4 3377, sha256 401, file_path 96, string_marker 73, user_agent 63, domain 30, exploited_cve 21, sha1 13, url 12, scheduled_task 11, email 7, url_path 7, ip_port 6, http_header 5, account 4, md5 4, container_image 3, yara_rule 3, cidr 2, asn 1, detection_name 1, ipv6 1, mutex 1, registry_run 1, tls_cert_cn 1
 
 ## Network blocks
 
-- 2925 distinct /24s. 457 hold 2 or more IPs, covering 2428 IPs (49.6%).
+- 2926 distinct /24s. 457 hold 2 or more IPs, covering 2428 IPs (49.6%).
 - 29 /24s hold 10 or more IPs, 1262 IPs in total. No /24 is fully populated; the densest holds 245 of 256 addresses.
 - 83 contiguous runs of 3 or more consecutive IPs cover 1237 IPs. The longest is 92.255.57.17–92.255.57.254 (238 addresses, SERVER-MANIA - B2 Net Solutions Inc.).
 
@@ -138,7 +138,7 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 | Country | IPs | % of all | Reported | Console |
 |---|---|---|---|---|
-| US | 1607 | 32.8% | 1227 | 1328 |
+| US | 1608 | 32.8% | 1227 | 1328 |
 | CN | 1173 | 24.0% | 561 | 993 |
 | HK | 793 | 16.2% | 541 | 669 |
 | CA | 295 | 6.0% | 269 | 67 |
@@ -210,12 +210,12 @@ Brand = the part of the HTML title before the separator. There are 65 distinct b
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
 | TGSEC 社区专属版 | 4 | 0 | AS62468 |
-| LMTex | 3 | 0 | AS136188 |
+| LMTex | 3 | 0 | AS401701 |
 | ARTP | 2 | 2 | AS932 |
 | 鲲鹏渗透 | 2 | 1 | AS36352 |
-| Artex 远端实例 | 2 | 0 | AS22439 |
+| Artex 远端实例 | 2 | 0 | AS42960 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
-| 888 | 2 | 0 | AS62904 |
+| 888 | 2 | 0 | AS979 |
 | SHRIKE | 2 | 0 | AS4907 |
 | DARKIN | 2 | 0 | AS138995 |
 | Raidlex | 1 | 1 | AS138968 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-797 of 4106 non-host rows carry a date. By month: 2026-07: 1, 2026-08: 3, 2026-09: 21, 2026-10: 63, 2026-11: 262, 2026-12: 447
+835 of 4144 non-host rows carry a date. By month: 2026-07: 1, 2026-08: 3, 2026-09: 21, 2026-10: 63, 2026-11: 262, 2026-12: 485
 
 | Busiest dates | Indicators |
 |---|---|
@@ -280,6 +280,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | sha256 | CyberSuperMan | 111 |
 | sha256 | DIVD/Merlon forensic report: DIVD breach | 24 |
 | sha256 | Atos TRC LATAM cluster | 16 |
+| sha256 | NemesIIS Operator #2 | 10 |
 | sha256 | huntback: ARTEX console intrusion of South Korean university | 10 |
 | sha256 | ARTEX & Forks Console Favicon | 9 |
 | sha256 | Chainstack incident | 8 |
@@ -287,9 +288,8 @@ Pairwise overlap of the top sources (IPs named by both):
 | sha256 | JFrog: ARTEX agent Hugging Face credential-stealer models | 7 |
 | sha256 | NemesIIS US-gov web-shell campaign | 5 |
 | sha256 | NemesIIS ARTEX-FLEET / FleetAgent V8 | 5 |
-| md5 | FOG0003 ZQAgent backdoor via ARTEX | 3 |
 
-**File paths:** 80 in total. Style: bare 55, windows 15, unix_abs 10. Extensions: .sh 16, (none) 14, .exe 7, .txt 7, .py 6, .aspx 4, .php 4, .log 3. 12 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
+**File paths:** 96 in total. Style: bare 59, windows 27, unix_abs 10. Extensions: .sh 16, (none) 14, .exe 10, .txt 10, .py 8, .log 4, .aspx 4, .php 4. 12 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
 **Domains:** 30 in total. TLDs: .com 10, .cn 5, .io 2, .lol 2, .pro 2, .xyz 2, .site 1, .cc 1, .top 1, .cloud 1, .link 1, .icu 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (4), trycloudflare.com (1).
 
@@ -326,7 +326,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | xcai[.]pro | pro | — | — |
 | zeofast[.]cn | cn | — | — |
 
-**User agents (63):** self-identifying ARTEX/ARTX 37, other 12, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 61 of 83 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
+**User agents (63):** self-identifying ARTEX/ARTX 37, other 12, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 61 of 91 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
 
 **Exploited CVEs (21) by year:** 2017: 4, 2019: 1, 2020: 2, 2021: 2, 2022: 1, 2024: 1, 2025: 2, 2026: 8.
 

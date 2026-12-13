@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-12",
- "unique_ipv4": 4896,
+ "generated": "2026-12-13",
+ "unique_ipv4": 4897,
  "reported": 3278,
  "console": 3657,
  "both": 2135,
@@ -111,7 +111,7 @@
  "top_countries": [
   [
    "US",
-   1607,
+   1608,
    "32.8%",
    1227,
    1328

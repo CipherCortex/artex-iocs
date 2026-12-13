@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-12
+**Last updated:** 2026-12-13
 
 ## Counts
 
@@ -17,34 +17,34 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | detection_name | 1 | 0 |
 | domain | 25 | 5 |
 | email | 7 | 0 |
-| exploited_cve | 20 | 1 |
-| file_path | 65 | 15 |
-| http_header | 2 | 0 |
+| exploited_cve | 21 | 0 |
+| file_path | 76 | 20 |
+| http_header | 4 | 1 |
 | ip_port | 3 | 3 |
-| ipv4 | 3278 | 98 |
+| ipv4 | 3278 | 99 |
 | ipv6 | 1 | 0 |
 | md5 | 4 | 0 |
 | mutex | 0 | 1 |
 | registry_run | 0 | 1 |
-| scheduled_task | 2 | 8 |
+| scheduled_task | 3 | 8 |
 | sha1 | 4 | 9 |
-| sha256 | 379 | 12 |
-| string_marker | 43 | 27 |
+| sha256 | 389 | 12 |
+| string_marker | 45 | 28 |
 | tls_cert_cn | 1 | 0 |
 | url | 3 | 9 |
-| url_path | 3 | 0 |
+| url_path | 6 | 1 |
 | user_agent | 60 | 3 |
 | yara_rule | 3 | 0 |
 | host (Shodan/Censys pinned) | 3800 | — |
-| **Total** | **7712** | **194** |
+| **Total** | **7742** | **202** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-12 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-13 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4896 |
+| Unique IPv4 (reported + console hosts) | 4897 |
 | Reported / console / both | 3278 / 3657 / 2135 |
 | /24s with ≥2 IPs | 457 (2428 IPs, 49.6%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
@@ -113,6 +113,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - FBI FLASH-20261113-001: 128
 - group-ib.com: 127
 - DIVD/Merlon forensic report: 59
+- socradar.io: 29
 - Eye Security: 28
 - Previdian: 27
 - CrowdStrike: 25
@@ -121,11 +122,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - arcticwolf.com: 24
 - Datadog Security Labs: 23
 - Microsoft Threat Intelligence: 22
-- Censys: 21
 
 ## Key indicators (non-IP, non-hash)
 
-254 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+274 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -188,11 +188,12 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | exploited_cve | `CVE-2026-102490` | 2026-09-21 | [DIVD](https://www.divd.nl/hacked/), [DIVD (LinkedIn)](https://www.linkedin.com/posts/divd-nl_let-us-introduce-you-to-artex-now-that-our-activity-7521918922900754436-FSF-), [Sysdig](https://www.sysdig.com/blog/ai-agent-exploits-zammad-zero-days-in-divd-breach-what-we-know-and-how-to-detect-it) | confirmed: DIVD Breach (Zammad zero-day) |
 | exploited_cve | `CVE-2026-116779` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian staging server FreeSWITCH scripts - attempted, not successful |
 | exploited_cve | `CVE-2026-133968` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - exploited (root code exec) |
+| exploited_cve | `CVE-2026-142748` | 2026-12-10 | [cynet.com](https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/ ; https://infrawatch.com/blog/artex-us-government-servers-nemesiis ; https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | exploited_cve | `CVE-2026-28797` | 2026-10-03 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/) | medium: AWS MadPot Campaign 1 (RAGFlow) |
 | exploited_cve | `CVE-2026-33497` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) - attempted |
 | file_path | `%TEMP%\artex_*.b64` | 2026-12-11 | [arcticwolf.com](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | confirmed: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 23-Nov 24 2026; backfill) |
 | file_path | `%TEMP%\drv[0-9]{4}.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
-| file_path | `%TEMP%\mrsx.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
+| file_path | `%TEMP%\mrsx.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis ; https://x.com/Darkfibr3/status/2131868844017037565) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `%TEMP%\mrsx[0-9]{4}.logs` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `%TEMP%\sysout4400.txt` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `%TEMP%\tdrv[0-9]{4}.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
@@ -214,6 +215,17 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `C:\ProgramData\artx5v\` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/) | high: VAPOR PANDA |
 | file_path | `C:\Users\Public\artx*.ps1` | 2026-11-15 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | confirmed: Huntress SOC: 4 ARTEX-assessed incidents since Nov 15 (unnamed victims; incl. e-commerce checkout skimmer) |
 | file_path | `C:\Windows\Temp\artx_*` | 2026-11-15 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | confirmed: Huntress SOC: 4 ARTEX-assessed incidents since Nov 15 (unnamed victims; incl. e-commerce checkout skimmer) |
+| file_path | `C:\Windows\Temp\cs.err` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\cs.out` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\cs_sync.exe` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\deliver.out` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\px.txt` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\recon2.bat` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\srv.bin` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\zc*.txt` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\zcj_sam.hiv` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\zcj_sys.hiv` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\zcs.exe` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | file_path | `dbx.php` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - web shell (SQL in q) |
 | file_path | `Exploit.class` | — | [SentinelOne](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/) | high: ARTEX Operator / Backdoor Artifact |
 | file_path | `g<10 hex>.aspx (hidden web-shell ~1.5 KB)` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
@@ -256,6 +268,8 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `zzscan1b.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - store_provider_dbs credential grep; embeds DB |
 | file_path | `zzz_nonexistent_abc.txt` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
 | http_header | `X-ARTX-KEY` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header |
+| http_header | `X-K / X-Op / X-Exe / X-Args / X-Cmd / X-Sid / X-Dst (loader headers)` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| http_header | `X-Marker: zn[a-z0-9]{8} \| zc[a-z0-9]{8}` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | http_header | `X-NemesIIS (8-hex value; set on successful injection)` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | ip_port | `23.248.226.250:18099` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
 | ip_port | `23.248.226.250:8001` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
@@ -265,6 +279,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | md5 | `97669d76529bc5efd4fa6506de13fb71` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | md5 | `e9a03f331f3d737a2dcf479a54b94fd7` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | scheduled_task | `nc673` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - command execution |
+| scheduled_task | `SysSh2` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | scheduled_task | `X9137Chisel` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - tunnel persistence as SYSTEM |
 | sha1 | `2cbeaed3a591219c0eca708b4cb9f4e249231b89` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | sha1 | `7e9fd6f02d35806af0b7447038322fdf0eed4318` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
@@ -312,14 +327,19 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | string_marker | `NONCE51A` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `qa.audit29a` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `RCE43861` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
+| string_marker | `service name zc + 14 or more digits` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| string_marker | `SQL Agent job hwmjob` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | string_marker | `ZZZ_no_such_user_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control login username prefix (RDP) |
 | tls_cert_cn | `artex-panel (self-signed, issued 2026-12-02)` | 2026-12-12 | [esentire.com](https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity) | confirmed: NemesIIS ARTEX panel / FleetAgent V8 (eSentire confirmed) |
 | url | `hxxp://38[.]244[.]50[.]120:18899/[.]claude/CLAUDE[.]md` | — | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/) | high: South Korea Finance (Unattributed/TAG-217) |
 | url | `hxxps://github[.]com/trhhubsd/ARTEX` | — | [cyber-threat.net](https://cyber-threat.net/hunt-crafty-falcon-rs1-staging-artex/) | medium: Copycat ARTEX Repo (Deleted) |
 | url | `hxxps://webhook[.]site/42ecb092-44f0-4a9c-9b62-696d1405d911` | 2026-11-02 | [Dosu incident report](https://dosu.dev/security/incident-2026-11-02) | high: Dosu Production Intrusion |
+| url_path | `/a[.]aspx` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | url_path | `/artex-probe-` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control path prefix |
 | url_path | `/artex_no_such_zzz_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control/canary request path prefix (e.g. /artex_no_such_zzz_382766) |
 | url_path | `/artexNullAction9191[.]action` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control path |
+| url_path | `/cache_y3rso1[.]aspx` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| url_path | `/ui/resources/vcshell[.]jsp` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | user_agent | `admin-probe/1.0` | 2026-12-11 | [arcticwolf.com](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | confirmed: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 23-Nov 24 2026; backfill) |
 | user_agent | `artex-agent` | 2026-11-01 | [Dragos](https://www.dragos.com/blog/ai-supply-chain-security-canary-tokens) | confirmed: Dragos AI-provider canary study - stolen AWS key validation (CloudTrail) |
 | user_agent | `ARTEX-Assessment/1.0` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |

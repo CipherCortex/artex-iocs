@@ -1,6 +1,6 @@
 # ARTEX IOCs: full table
 
-Last updated: 2026-12-12. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
+Last updated: 2026-12-13. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
 
 ## account (4)
 
@@ -73,7 +73,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | email | `probe[@]gmail[.]com` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Fake e-mail address used by attacker |
 | email | `zz_probe[@]upload.bit[.]nl` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Fake e-mail address used by attacker |
 
-## exploited_cve (20)
+## exploited_cve (21)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -95,16 +95,17 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | exploited_cve | `CVE-2026-102490` | 2026-09-21 | [DIVD](https://www.divd.nl/hacked/), [DIVD (LinkedIn)](https://www.linkedin.com/posts/divd-nl_let-us-introduce-you-to-artex-now-that-our-activity-7521918922900754436-FSF-), [Sysdig](https://www.sysdig.com/blog/ai-agent-exploits-zammad-zero-days-in-divd-breach-what-we-know-and-how-to-detect-it) | confirmed: DIVD Breach (Zammad zero-day) |
 | exploited_cve | `CVE-2026-116779` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian staging server FreeSWITCH scripts - attempted, not successful |
 | exploited_cve | `CVE-2026-133968` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - exploited (root code exec) |
+| exploited_cve | `CVE-2026-142748` | 2026-12-10 | [cynet.com](https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/ ; https://infrawatch.com/blog/artex-us-government-servers-nemesiis ; https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | exploited_cve | `CVE-2026-28797` | 2026-10-03 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/) | medium: AWS MadPot Campaign 1 (RAGFlow) |
 | exploited_cve | `CVE-2026-33497` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) - attempted |
 
-## file_path (65)
+## file_path (76)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
 | file_path | `%TEMP%\artex_*.b64` | 2026-12-11 | [arcticwolf.com](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | confirmed: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 23-Nov 24 2026; backfill) |
 | file_path | `%TEMP%\drv[0-9]{4}.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
-| file_path | `%TEMP%\mrsx.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
+| file_path | `%TEMP%\mrsx.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis ; https://x.com/Darkfibr3/status/2131868844017037565) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `%TEMP%\mrsx[0-9]{4}.logs` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `%TEMP%\sysout4400.txt` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `%TEMP%\tdrv[0-9]{4}.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
@@ -126,6 +127,17 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | file_path | `C:\ProgramData\artx5v\` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/) | high: VAPOR PANDA |
 | file_path | `C:\Users\Public\artx*.ps1` | 2026-11-15 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | confirmed: Huntress SOC: 4 ARTEX-assessed incidents since Nov 15 (unnamed victims; incl. e-commerce checkout skimmer) |
 | file_path | `C:\Windows\Temp\artx_*` | 2026-11-15 | [Huntress](https://www.huntress.com/blog/detecting-artex-intrusions) | confirmed: Huntress SOC: 4 ARTEX-assessed incidents since Nov 15 (unnamed victims; incl. e-commerce checkout skimmer) |
+| file_path | `C:\Windows\Temp\cs.err` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\cs.out` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\cs_sync.exe` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\deliver.out` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\px.txt` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\recon2.bat` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\srv.bin` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\zc*.txt` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\zcj_sam.hiv` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\zcj_sys.hiv` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| file_path | `C:\Windows\Temp\zcs.exe` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | file_path | `dbx.php` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - web shell (SQL in q) |
 | file_path | `Exploit.class` | — | [SentinelOne](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/) | high: ARTEX Operator / Backdoor Artifact |
 | file_path | `g<10 hex>.aspx (hidden web-shell ~1.5 KB)` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
@@ -168,11 +180,13 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | file_path | `zzscan1b.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - store_provider_dbs credential grep; embeds DB |
 | file_path | `zzz_nonexistent_abc.txt` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
 
-## http_header (2)
+## http_header (4)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
 | http_header | `X-ARTX-KEY` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header |
+| http_header | `X-K / X-Op / X-Exe / X-Args / X-Cmd / X-Sid / X-Dst (loader headers)` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| http_header | `X-Marker: zn[a-z0-9]{8} \| zc[a-z0-9]{8}` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | http_header | `X-NemesIIS (8-hex value; set on successful injection)` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 
 ## ip_port (3)
@@ -3481,11 +3495,12 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | md5 | `97669d76529bc5efd4fa6506de13fb71` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | md5 | `e9a03f331f3d737a2dcf479a54b94fd7` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 
-## scheduled_task (2)
+## scheduled_task (3)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
 | scheduled_task | `nc673` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - command execution |
+| scheduled_task | `SysSh2` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | scheduled_task | `X9137Chisel` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - tunnel persistence as SYSTEM |
 
 ## sha1 (4)
@@ -3497,7 +3512,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha1 | `ddffc01fd55a2139e3cf9820625f82d4070e586f` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor msdtc.exe (colocated) |
 | sha1 | `f585e980a16e52b8da2d2328dc5688cb0a1dc5cd` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 
-## sha256 (379)
+## sha256 (389)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -3515,8 +3530,10 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `0708aeddbca4e30e3c9e501fe827185b4e6c5bf97195e6a4d28f399acff78192` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - i13245mitm.py |
 | sha256 | `080a0c302f4ed5499ad9cbedfd8dfd1e10d813351774b35884d8c088ba705410` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `08225f8b056c33444bb23e9d28d7f4030fc44f34ca3dc654b4934f1175d12dad` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
+| sha256 | `08647765735ed01360a42d314b5e322ce38be7ae93f3c6031d26349f1f764856` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) gost |
 | sha256 | `0a43907be0bec39e8e17da86eeb681eaee68e4d3d2dc527e58f4d7590833ecfd` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `0a76c28f5452dbbc146752d0b4e28b10779a337091f59650b94f5e938545572c` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
+| sha256 | `0b197845e99680fea65f703410a63b44dfee66341ca3ee240127f6d6ce27c2dc` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) s5b.dll/nso_s5b.dll |
 | sha256 | `0b28845544d5d72789bbd538b2c61b1d866a95374aa934248c89db4527382566` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `0b577536b1ccaa5dc3130ca4f585808658fc8d182e5eb93805c1ef3db9de6f64` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `0b8ee2ec3e95a0d519b0c6ae412989a081f3d0c11c9391cc9470ea4caee95b41` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
@@ -3673,6 +3690,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `7334945ba09f88394ae7fc528a8ff9d065871d87da77d5c12db678c5da02372c` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `75d31da701fc318378c865d16f95c93c4e009d477d0fd87c80387aa0f6842cfe` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `7673fe0e1ca652f71047b461645cee198497184ba22fb9c3c3ea4a4cd5a7f98d` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
+| sha256 | `768c0cdbdeb30c0a261eabee8286fc673a6852d18ac920bc77b0eba2c54e5075` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) s.dll |
 | sha256 | `76dcdd82b00a6baad819f0167d93d32e5dc007865529134fc49ad9da2bb2bb41` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `779c8e219b439918eb6c1baad364a36a7fc2ce66385feff4cd0b51dbfc6bd236` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `7836c216bebc774fa86de522a00b78c8b80f8e2da3141fe79d1d454289f98a84` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | medium: ARTEX & Forks Console Favicon |
@@ -3708,6 +3726,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `8cb632aa6573d5db720ad0ac59410dcd880f9492b70e15e64149bd20c2c4280b` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `8df39b7a366662c28666c756ae1279478ae6c0339e509bdaa2186d35e82fb0ad` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `8f143ab4da11cdd19a3586022cda67fb39aa4f3995375290f5109b7f33114e1b` | 2026-12-05 | [atos.ai](https://atos.ai/sites/default/files/2026-12/atos-tirc-research-artex-intrusion.pdf) | confirmed: Atos TRC LATAM cluster (AS154177, PY/BR/AR) - sh2.py |
+| sha256 | `8f5017d7ef7275b104eb17feb92a83b93ca3fb2288541e4489fa8e03211c12e7` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) nso_s5.dll |
 | sha256 | `908dd308eb40ee9eac89ea5f6eaf6ab6d54622cf493a346186b0c6ae0612863f` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `90e20973d4fbdc7b30b700d05777e233d44958eec8cfaa4759872b351f6f8907` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | medium: ARTEX & Forks Console Favicon |
 | sha256 | `91213edc0a550c45eb3b31bf6cbaeabf7ea8e7a9faf0030c0d79038dc0fb3946` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
@@ -3717,6 +3736,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `932173c486c3b7d75604b96d7de11d9f94b23d01f281aacf1f94a447d947e5e8` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `9339dcd2bd3c9d895d623207bde439aa7c6a147cf71c952735c114f21c50ef33` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `93adc0bb37209fcfce9c6a256ae0891fd6b45296d99bf3349a049772109a2d87` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
+| sha256 | `9448ecdf33ee8eec45a7f9b77419d33fc26bede73a0e91202767f4968584e6dd` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) nso_s4.dll |
 | sha256 | `947c2a0c363667f110e9d1c6a87ef6d8cddd30962a6d9baf832c17165351bb32` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `94e11934292238add948ea7b3aaa94d24b42b05137f7ddfc3351a70cbf48a51a` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `94faea0373d30035c2e77503cbcd7c7badc962ea49eb113a3b63c448a12de39e` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
@@ -3728,12 +3748,14 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `99fca9aba57e6650e619405e8c3b600c1227ff1a7170a6383094a65faf0edf93` | 2026-12-05 | [atos.ai](https://atos.ai/sites/default/files/2026-12/atos-tirc-research-artex-intrusion.pdf) | confirmed: Atos TRC LATAM cluster (AS154177, PY/BR/AR) - scanfile.py |
 | sha256 | `9a150e662ce706ba4841abc75b73575c669bb527c2a5f549aded0eb07675e4fa` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `9a8e9d587b570d4074f1c8317b163aa8d0c566efd88f294d9d85bc7776352a28` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin ; https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - GodPotato-NET4.exe (public tool) |
+| sha256 | `9bbe13477917de0d3dcc1df205f8b0e02dc718c352535782ab0eff4e4cad5364` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) nso_s2.dll |
 | sha256 | `9c05e1166c78e1ccd135e7d6e46dd552670245998302fa66939f708898418647` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `9c21e5b396bf63a559dd7edb898364d313426520239272c7aa1d438047a315d2` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - i13929m/evil.jar |
 | sha256 | `9c3bfef4d3bf1b4406bdffba710a28420fbef59d88b96ae1fca8068fd7fb8e65` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `9c74f5935dc2ece9e3e52c21d9e243bb6bbd6f6f8f519e6343df2c5a9d88ebbc` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `9d24eab373c521969a9373ac0b87e75dc38e95951fca32c698ed917549193819` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `9e59b455ca368761f6d07a2c53761b6d39b99472391ad59c3445b1c704f75b8c` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
+| sha256 | `9e684735a1345c850383abfafd7856d76ae00b0cc115b54e0e6a712a39bc41ab` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) vcshell.jsp |
 | sha256 | `9efab1c2ef4b8ac63dcd282679424b33b647aefe5b81c1df73e0528e01221276` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `a0e245e278d1f6452fe15cb3a389a3c4a8284b2e8846e7dee6c14557861b82d0` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `a2d03840a8f673c11cee82cdefdc515e90fc68d27e0093b508220b39342d9f9a` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
@@ -3779,6 +3801,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `b91759a6a15bf537217aabb5eb20b7b9d5aeb6688943a9548f5d3816ca58b59a` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `b97d11377aa8b393e1662d259c7de2594e2e39612bec26b3788b1b906e6b8097` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `ba18e240ce9ac17d31b4d3dd13da1090564f6917248e5434a87815a1a9a1b2a4` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
+| sha256 | `bc732ce1f66a627dc1f8c65e31e5bb032986694938a312171de3a1594af3246c` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) cs26.exe |
 | sha256 | `bc9b1bc95fa8c9b111c2bb95e5e35fbb6b75b4fb6d9d12900f3e4ab7190b36f6` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `bcd392ac89843201427f1404bc006da2947c2c0b400d654f0b73771926b254be` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `bd690c6064307b51c6643ad2c4e2ccc59c577c55af2b6cbbd72bfc26a751715b` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
@@ -3849,6 +3872,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `e3dc87053670ebb34ed3c47c583977acf61dd8a2f6ce849dfac26fc4d3395836` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `e505530efb5ad991aa2ad337683702dc591deee3434d36145f62ab6c2829ca98` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `e66be63f914e9314027821f3295fab94469f53edc9fa2c92757553132ea43cf6` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
+| sha256 | `e6c868b117119c29beb7d369093f8ee9690efacba12a8f666cdc139ca757ef9c` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) gh/x.bin |
 | sha256 | `e72001f93c1a0f7ee99dc324ff55cca77c72f7a3c6d90aa1ba58057142b4ca84` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `e788f829b1a0141a488afb5f82b94f13035623609ca3b83f0c6985919cd9e83b` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - chisel.exe (public tool) |
 | sha256 | `e8373decf467e1fe2535372f69fde6b706b131dda67da986b9a7b4f0b9290450` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
@@ -3868,6 +3892,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `ef24d6219151dc807c45ecff01af7e586ac60c12ed846806bd7dc4aaeeb3c52f` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - i13129_bytea_scan.sh |
 | sha256 | `f09eabc25f4b902803a2e13a05182eaa5b174bf85c30abc89999832b238af7a3` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - zzproof12517_13b45db9.txt |
 | sha256 | `f1bce44caff928a9cc29d773e757f1f8cf74461b8597d64e3bcd2a129babcd1f` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
+| sha256 | `f55da5a1644f748d0fe6b7ee101a81df3f6c061a6e45d887a31f0a33b3b2cb79` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) sync_status.exe |
 | sha256 | `f5ba4ba600d13508bff42c692c8928e15a56f5d64d0217b123ecd1c7d7992e3c` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `f5c7d692f6d88fdc0c88516cb0e408451cc5e878b3c13646bd82ff19c2769124` | 2026-12-10 | [group-ib.com](https://www.group-ib.com/blog/cybersuperman-ai-agent/) | confirmed: CyberSuperMan (Group-IB): ARTEX/CyberStrikeAI operator vs fintech/micro-lenders |
 | sha256 | `f800cd76f1989cefb186bf5adabd77446e18afd91ce106c9cea69b70c0ceff13` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
@@ -3881,7 +3906,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | sha256 | `feffac4f40d717e8e70174b0199edeca9741ff30046bd737db5840c0c703272a` | — | [ReversingLabs](https://www.reversinglabs.com/blog/threat-researchers-notebook-detection-strategies-for-artex-and-related-forks) | high: ARTEX & Forks Operator Binary |
 | sha256 | `ff8e50436785427fef9aff7c348a7293cbc820a13714d901e057bd7398b555af` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) tdrv2.exe |
 
-## string_marker (43)
+## string_marker (45)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -3927,6 +3952,8 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | string_marker | `NONCE51A` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `qa.audit29a` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `RCE43861` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
+| string_marker | `service name zc + 14 or more digits` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| string_marker | `SQL Agent job hwmjob` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | string_marker | `ZZZ_no_such_user_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control login username prefix (RDP) |
 
 ## tls_cert_cn (1)
@@ -3943,13 +3970,16 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | url | `hxxps://github[.]com/trhhubsd/ARTEX` | — | [cyber-threat.net](https://cyber-threat.net/hunt-crafty-falcon-rs1-staging-artex/) | medium: Copycat ARTEX Repo (Deleted) |
 | url | `hxxps://webhook[.]site/42ecb092-44f0-4a9c-9b62-696d1405d911` | 2026-11-02 | [Dosu incident report](https://dosu.dev/security/incident-2026-11-02) | high: Dosu Production Intrusion |
 
-## url_path (3)
+## url_path (6)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
+| url_path | `/a[.]aspx` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | url_path | `/artex-probe-` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control path prefix |
 | url_path | `/artex_no_such_zzz_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control/canary request path prefix (e.g. /artex_no_such_zzz_382766) |
 | url_path | `/artexNullAction9191[.]action` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control path |
+| url_path | `/cache_y3rso1[.]aspx` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| url_path | `/ui/resources/vcshell[.]jsp` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 
 ## user_agent (60)
 
@@ -4024,7 +4054,7 @@ Last updated: 2026-12-12. Network indicators are defanged; raw values are in [io
 | yara_rule | `FOG0003_ZQAgent_persistence_cron_root` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | yara_rule | `FOG0003_ZQAgent_persistence_service` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 
-## Unconfirmed leads (194)
+## Unconfirmed leads (202)
 
 Labelled as suspected by the reporting source. Do not block on these alone.
 
@@ -4037,22 +4067,27 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | domain | `internet-money[.]xyz` | 2026-12-02 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/) | suspected: Microsoft ISP Linux intrusion (CyberStrikeAI console, later swapped to modified ARTEX 'Hounded') - console domain |
 | domain | `ns1.api-msft[.]link` | 2026-12-06 | [x.com](https://x.com/akaclandestine/status/2129304301818593506) | suspected: Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.20.248 (researcher @akaclandestine, Hunt.io AttackCapture) - C2 domain |
 | domain | `silverbullet[.]icu` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - second-stage loader host |
-| exploited_cve | `CVE-2026-142748` | 2026-12-10 | [cynet.com](https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/ ; https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | file_path | `%APPDATA%\Microsoft\EdgeUpdate\winsvc.exe` | 2026-12-10 | [blackpointcyber.com](https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | file_path | `%TEMP%\svchost.exe / %TEMP%\svchost2.exe (v8agent masquerade)` | 2026-12-10 | [cynet.com](https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | file_path | `/etc/artx-ngx-node.sh` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | file_path | `/etc/cron.d/artx-ngx` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | file_path | `/usr/local/bin/artx-ngx-chisel` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | file_path | `C:\ProgramData\winsvc.exe` | 2026-12-11 | [fieldeffect.com](https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved ; https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
+| file_path | `C:\Windows\TEMP\tdrv5038.log` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
 | file_path | `Microsoft\EdgeUpdate\ewzio2zs\ths75esvc.exe` | 2026-12-10 | [blackpointcyber.com](https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | file_path | `ajuda_login_evidence.py` | 2026-12-06 | [x.com](https://x.com/akaclandestine/status/2129304301818593506) | suspected: Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.20.248 (researcher @akaclandestine, Hunt.io AttackCapture) - operator script |
 | file_path | `avkiller_2d.zip` | 2026-12-10 | [blackpointcyber.com](https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | file_path | `config_oegzvp.tmp` | 2026-12-10 | [blackpointcyber.com](https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
+| file_path | `d.exe` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
 | file_path | `focus2.sh` | 2026-12-06 | [x.com](https://x.com/akaclandestine/status/2129304301818593506) | suspected: Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.20.248 (researcher @akaclandestine, Hunt.io AttackCapture) - operator script |
 | file_path | `laravel_probe.sh` | 2026-12-06 | [x.com](https://x.com/akaclandestine/status/2129304301818593506) | suspected: Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.20.248 (researcher @akaclandestine, Hunt.io AttackCapture) - operator script |
+| file_path | `poc_v3.py` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
+| file_path | `poc_waf.py` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
+| file_path | `sysout4400.txt` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
 | file_path | `v8agent.exe` | 2026-12-10 | [cynet.com](https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/ ; https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | file_path | `winsvc.exe` | 2026-12-10 | [blackpointcyber.com](https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | file_path | `wisp-agent` | 2026-11-05 | [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | suspected: Darktrace Financial-Sector Case (WISP C2) |
+| http_header | `X-NemesIIS` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
 | ip_port | `185.242.233.68:10800` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | ip_port | `185.242.233.68:39443` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
 | ip_port | `185.242.233.68:9331` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider |
@@ -4114,6 +4149,7 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | ipv4 | `187.77.250[.]192` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `192.236.187[.]90` | 2026-11-05 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
 | ipv4 | `194.59.30[.]231` | 2026-10-late | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Used with stolen credentials |
+| ipv4 | `198.211.100[.]122` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
 | ipv4 | `199.19.77[.]18` | 2026-10-28 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/11/05/threat-actors-use-agentic-ai-tooling-to-find-and-abuse-exposed-secrets/) | suspected: GitHub Exposed Secrets / Entra SP Abuse (Tor Exit) |
 | ipv4 | `2.26.225[.]135` | 2026-10-31 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Stolen credentials + wide probing/spraying (match may be a failed attempt) |
 | ipv4 | `2.26.225[.]235` | 2026-10-31 | [Wiz Research](https://www.wiz.io/blog/agentic-attacks-artex-offensive-ai-frameworks) | suspected: Wiz: agentic offensive framework attacks (ARTEX & related) - Stolen credentials + wide probing/spraying (match may be a failed attempt) |
@@ -4188,6 +4224,7 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | string_marker | `ARTEX-AVK-` | 2026-12-10 | [blackpointcyber.com](https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | string_marker | `ARTEX-FLEET-` | 2026-12-10 | [cynet.com](https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | string_marker | `ARTEX-P5-` | 2026-12-11 | [fieldeffect.com](https://fieldeffect.com/blog/nemesiis-how-the-campaign-evolved) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) - Field Effect: user-controlled marker, not attribution |
+| string_marker | `NEMESIIS-RCE` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
 | string_marker | `_artx-dnsproof` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
 | string_marker | `_artx-probe-` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
 | string_marker | `artex-i<5 digits>-*` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - k8s/host/app marker (weak alone) |
@@ -4221,6 +4258,7 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | url | `hxxps://84[.]32[.]70[.]155:9443/t/p[.]aspx?t=831bcdcabba934563d11fb95303c28a8570404ca5c05dec222faf663fcd6dd2f` | 2026-12-11 | [github.com](https://github.com/sophoslabs/IoCs/blob/master/NemesIIS_IOCs_Dec2026.csv) | suspected: Sophos NemesIIS IOC list - payload URLs on 84.32.70.155 (IP previously reported hosting ARTEX console, NHN cluster); overlap only, ARTEX use unconfirmed |
 | url | `hxxps://silverbullet[.]icu/p/17fbad90-3094-4198-9b60-49fc852e331d/bootstrap[.]js` | 2026-12-03 | [chainstack.com](https://chainstack.com/security-incident-nov-2026/) | suspected: Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion of blockchain infra provider - second-stage script |
 | url | `wss://179[.]43[.]175[.]22[.]nip[.]io/agent` | 2026-12-10 | [blackpointcyber.com](https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
+| url_path | `/testzz123[.]aspx` | 2026-12-13 | [x.com](https://x.com/Darkfibr3/status/2131868844017037565) | suspected: NemesIIS "Operator #3" (DarkFibre Dec 12; DO 198.211.100.122, ARTEX task #5 link; overlaps Infrawatch mrsx/tdrv2) |
 | user_agent | `Mozilla/5.0 (X11; Linux x86_64; rv:38.0) Gecko/20100101 Firefox/38.0` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | suspected: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - Neo-reGeorg default UA (generic) |
 | user_agent | `Mozilla/5.0 (compatible; a-verify-i4786)` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | suspected: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |
 | user_agent | `Mozilla/5.0 (compatible; pathscan/1.0)` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | suspected: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |

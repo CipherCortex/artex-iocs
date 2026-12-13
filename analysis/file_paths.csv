@@ -31,7 +31,20 @@ C:\ProgramData\artx5v\,,windows,False
 C:\ProgramData\winsvc.exe,.exe,windows,False
 C:\Users\Public\artx*.ps1,.ps1,windows,False
 C:\Windows\Temp\artx_*,,windows,False
+C:\Windows\Temp\cs.err,.err,windows,False
+C:\Windows\Temp\cs.out,.out,windows,False
+C:\Windows\Temp\cs_sync.exe,.exe,windows,False
+C:\Windows\Temp\deliver.out,.out,windows,False
+C:\Windows\Temp\px.txt,.txt,windows,False
+C:\Windows\Temp\recon2.bat,.bat,windows,False
+C:\Windows\Temp\srv.bin,.bin,windows,False
+C:\Windows\TEMP\tdrv5038.log,.log,windows,False
+C:\Windows\Temp\zc*.txt,.txt,windows,False
+C:\Windows\Temp\zcj_sam.hiv,.hiv,windows,False
+C:\Windows\Temp\zcj_sys.hiv,.hiv,windows,False
+C:\Windows\Temp\zcs.exe,.exe,windows,False
 config_oegzvp.tmp,.tmp,bare,False
+d.exe,.exe,bare,False
 dbx.php,.php,bare,False
 Exploit.class,.class,bare,False
 focus2.sh,.sh,bare,False
@@ -60,10 +73,13 @@ Microsoft\EdgeUpdate\ewzio2zs\ths75esvc.exe,.exe,windows,False
 msdtc.exe,.exe,bare,False
 nonexistent-i3185,,bare,True
 Notexist-xyz,,bare,True
+poc_v3.py,.py,bare,False
+poc_waf.py,.py,bare,False
 relay.php,.php,bare,False
 rootrecon.sh,.sh,bare,False
 sh.aspx,.aspx,bare,False
 srv.exe,.exe,bare,False
+sysout4400.txt,.txt,bare,False
 v8agent.exe,.exe,bare,False
 WINMM.dll side-loaded beside genuine zoom.exe in C:\Windows\Temp\W<digits>\,.exe in C:\Windows\Temp\W<digits>\,windows,False
 winsvc.exe,.exe,bare,False
