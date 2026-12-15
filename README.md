@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-13
+**Last updated:** 2026-12-15
 
 ## Counts
 
@@ -15,50 +15,50 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 25 | 5 |
+| domain | 26 | 8 |
 | email | 7 | 0 |
 | exploited_cve | 21 | 0 |
-| file_path | 76 | 20 |
+| file_path | 76 | 48 |
 | http_header | 4 | 1 |
-| ip_port | 3 | 3 |
-| ipv4 | 3278 | 99 |
-| ipv6 | 1 | 0 |
+| ip_port | 4 | 4 |
+| ipv4 | 3280 | 112 |
+| ipv6 | 1 | 1 |
 | md5 | 4 | 0 |
 | mutex | 0 | 1 |
 | registry_run | 0 | 1 |
 | scheduled_task | 3 | 8 |
 | sha1 | 4 | 9 |
-| sha256 | 389 | 12 |
-| string_marker | 45 | 28 |
+| sha256 | 389 | 31 |
+| string_marker | 49 | 29 |
 | tls_cert_cn | 1 | 0 |
-| url | 3 | 9 |
+| url | 3 | 14 |
 | url_path | 6 | 1 |
 | user_agent | 60 | 3 |
 | yara_rule | 3 | 0 |
 | host (Shodan/Censys pinned) | 3800 | — |
-| **Total** | **7742** | **202** |
+| **Total** | **7750** | **273** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-13 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-15 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4897 |
-| Reported / console / both | 3278 / 3657 / 2135 |
-| /24s with ≥2 IPs | 457 (2428 IPs, 49.6%) |
+| Unique IPv4 (reported + console hosts) | 4912 |
+| Reported / console / both | 3280 / 3657 / 2135 |
+| /24s with ≥2 IPs | 458 (2431 IPs, 49.5%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
-| Top 10 ASNs' share | 48.7% |
+| Top 10 ASNs' share | 48.6% |
 | Reported IPs named by ≥2 sources | 2594 |
-| Confirmed/high IPs also serving a console | 24 of 233 |
+| Confirmed/high IPs also serving a console | 24 of 235 |
 
 **Top hosting ASNs**
 
 | ASN | Org | IPs | % |
 |---|---|---|---|
 | AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.4% |
-| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.2% |
+| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.1% |
 | AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.1% |
 | AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.1% |
 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.0% |
@@ -116,16 +116,16 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - socradar.io: 29
 - Eye Security: 28
 - Previdian: 27
+- Microsoft Threat Intelligence: 26
 - CrowdStrike: 25
 - FBI FLASH-20261113-001 (CSV): 25
 - NYDFS alert: 24
 - arcticwolf.com: 24
 - Datadog Security Labs: 23
-- Microsoft Threat Intelligence: 22
 
 ## Key indicators (non-IP, non-hash)
 
-274 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+280 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -153,6 +153,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | domain | `lanmao666[.]com` | 2026-09-24 | [Palo Alto Unit 42](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt) | medium: Unit 42 Exposed APIs & IdP Probing (Sub2API/LLM Gateway) |
 | domain | `lanmao666[.]xyz` | 2026-09-24 | [Palo Alto Unit 42](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt) | medium: Unit 42 Exposed APIs & IdP Probing (Sub2API/LLM Gateway) |
 | domain | `nginxmysql[.]com` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/), [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | high: VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations |
+| domain | `panel.daruonmarket[.]com` | 2026-12-15 | [norforge.com](https://norforge.com/blog/camouflaged-artex) | confirmed: NorForge camouflaged ARTEX (Chinese-speaking financially motivated; gift cards + LLM access) [ARTEX front] |
 | domain | `plains-roof-anybody-seasons.trycloudflare[.]com` | 2026-11-02 | [Dosu incident report](https://dosu.dev/security/incident-2026-11-02) | high: Dosu Production Intrusion |
 | domain | `roomsranked[.]com` | 2026-11-21 | [NYDFS alert](https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI) | confirmed: NYDFS ARTEX industry alert (2026-11-21) |
 | domain | `sqlserver-sqlite[.]com` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/), [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | high: VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations |
@@ -271,6 +272,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | http_header | `X-K / X-Op / X-Exe / X-Args / X-Cmd / X-Sid / X-Dst (loader headers)` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | http_header | `X-Marker: zn[a-z0-9]{8} \| zc[a-z0-9]{8}` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | http_header | `X-NemesIIS (8-hex value; set on successful injection)` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
+| ip_port | `108.181.48.111:8000` | 2026-12-15 | [norforge.com](https://norforge.com/blog/camouflaged-artex) | confirmed: NorForge camouflaged ARTEX (Chinese-speaking financially motivated; gift cards + LLM access) [backup location] |
 | ip_port | `23.248.226.250:18099` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
 | ip_port | `23.248.226.250:8001` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
 | ip_port | `38.244.50.120:8000` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
@@ -329,6 +331,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | string_marker | `RCE43861` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
 | string_marker | `service name zc + 14 or more digits` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | string_marker | `SQL Agent job hwmjob` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| string_marker | `zz11694probe` | 2026-12-15 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | confirmed: Microsoft: zz##### intent-ID naming seen in other ARTEX-confirmed breaches (unnamed) |
+| string_marker | `zz11965_cfg` | 2026-12-15 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | confirmed: Microsoft: zz##### intent-ID naming seen in other ARTEX-confirmed breaches (unnamed) |
+| string_marker | `zz11965_perm` | 2026-12-15 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | confirmed: Microsoft: zz##### intent-ID naming seen in other ARTEX-confirmed breaches (unnamed) |
+| string_marker | `zz11965_probe` | 2026-12-15 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | confirmed: Microsoft: zz##### intent-ID naming seen in other ARTEX-confirmed breaches (unnamed) |
 | string_marker | `ZZZ_no_such_user_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - control login username prefix (RDP) |
 | tls_cert_cn | `artex-panel (self-signed, issued 2026-12-02)` | 2026-12-12 | [esentire.com](https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity) | confirmed: NemesIIS ARTEX panel / FleetAgent V8 (eSentire confirmed) |
 | url | `hxxp://38[.]244[.]50[.]120:18899/[.]claude/CLAUDE[.]md` | — | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/) | high: South Korea Finance (Unattributed/TAG-217) |

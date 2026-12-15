@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-15 (daily sweep)
+- +8 confirmed indicators: 4 string_marker, 2 ipv4, 1 domain, 1 ip_port. +0 hosts (no new Shodan lookups). +71 rows added to Unconfirmed leads only (suspected; 28 file_path, 19 sha256, 13 ipv4, 5 url, 3 domain, 1 ip_port, 1 ipv6, 1 string_marker), not counted as confirmed.
+- Sources: NorForge, "Camouflaged ARTEX" (https://norforge.com/blog/camouflaged-artex); Microsoft Threat Intelligence, Dec 14, AOF supply-chain attack (https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/), which calls the AOF only potentially ARTEX-derived, so its indicators are mostly leads; Accenture ARTEX intrusion write-up (https://accenture.github.io/cyber-intelligence/artex-intrusion), lead-only.
+- Shodan credits spent: 0. 64 query credits left.
+
 ## 2026-12-13 (daily sweep)
 - +30 confirmed indicators: 11 file_path, 10 sha256, 3 url_path, 2 http_header, 2 string_marker, 1 scheduled_task, 1 exploited_cve (CVE-2026-142748, moved up from Unconfirmed leads now that SOCRadar ties the campaign to ARTEX). All from SOCRadar's NemesIIS operator #2 report (ARTEX on the operator's Singapore server). +0 hosts (SOCRadar published no IP addresses). Existing rows gained source URLs (CVE-2026-142748, %TEMP%\mrsx.log). +9 rows added to Unconfirmed leads only (1 ipv4, 5 file_path, 1 url_path, 1 http_header, 1 string_marker), not counted as confirmed.
 - Sources: SOCRadar, "Global NemesIIS Pandemic," Dec 12 (https://socradar.io/blog/global-nemesiis-pandemic/). Lead-only: DarkFibre (@Darkfibr3) "Operator #3" X post, Dec 12 (https://x.com/Darkfibr3/status/2131868844017037565), single researcher, hedged tie to ARTEX, tooling overlaps Infrawatch. Not added: Binary Defense @HackingDave and StealthMole posts (no IOCs), Sorry ransomware reports (no ARTEX tie).

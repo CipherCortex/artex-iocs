@@ -44,6 +44,7 @@ ip_or_block,kind,asn,org,sources
 204.44.66.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS36352,AS-COLOCROSSING - HostPapa,
 211.154.22.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS146817,"FXNET - Hubei Feixun Network Co., Ltd",
 212.129.221.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,
+217.217.97.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS214961,STELLARGROUPSAS Stellar Group SAS,
 23.132.132.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS402169,USCLOUD INC - Uscloud Inc,
 38.60.157.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS154177,LIGHT4-AS-AP - LIGHT NODE LIMITED,
 45.145.228.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,

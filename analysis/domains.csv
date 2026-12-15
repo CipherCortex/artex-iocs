@@ -1,7 +1,7 @@
 domain,registrable,tld,artex_in_name,registrar_rdap,created_rdap,context
 *.dnslog.cn,dnslog.cn,cn,False,,,Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 2
 179.43.175.22.nip.io,nip.io,io,False,,,"NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTE"
-213.111.150.229.nip.io,nip.io,io,False,,,Accenture APEX Labs: wildcard-DNS name with Let's Encrypt cert for the
+213.111.150.229.nip.io,nip.io,io,False,,,Accenture APEX US financial-sector intrusion (ScopeWeaver/Wartex ARTEX
 artex.lol,artex.lol,lol,True,Porkbun LLC,2026-10-13,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 artex.noog2infra.site,noog2infra.site,site,True,"NameCheap, Inc.",2026-08-04,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 artex.ok7777.eu.cc,ok7777.eu.cc,cc,True,,,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
@@ -9,6 +9,7 @@ artex.tokena2b.top,tokena2b.top,top,True,"NameSilo,LLC",2026-08-10,Eye Security:
 artxdiag20261106artx.3vd1og.dnslog.cn,dnslog.cn,cn,True,,,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 bloonspace.com,bloonspace.com,com,False,Porkbun LLC,2026-01-16,FOG0003 ZQAgent backdoor via ARTEX (NVISO)
 cldbase.us-west-1.rumble.cloud,rumble.cloud,cloud,False,Tucows Domains Inc.,2021-08-28,JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - o
+deutz-diagnose.de,deutz-diagnose.de,de,False,,,DEUTZ SerDia updater supply chain (Microsoft: AOF potentially ARTEX-de
 direct.xcai.pro,xcai.pro,pro,False,,,ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot
 euploading.com,euploading.com,com,False,"NameSilo, LLC",2006-06-25,NYDFS ARTEX industry alert (2026-11-21)
 fldubai.com,fldubai.com,com,False,"NameSilo, LLC",2008-06-25,Dosu Production Intrusion
@@ -18,6 +19,9 @@ lanmao666.com,lanmao666.com,com,False,"Cloudflare, Inc.",2026-01-19,Unit 42 Expo
 lanmao666.xyz,lanmao666.xyz,xyz,False,,,Unit 42 Exposed APIs & IdP Probing (Sub2API/LLM Gateway)
 nginxmysql.com,nginxmysql.com,com,False,"GoDaddy.com, LLC",2026-10-20,VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations
 ns1.api-msft.link,api-msft.link,link,False,"NameSilo, LLC",2026-11-05,Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.
+panel.daruonmarket.com,daruonmarket.com,com,False,Gname.com Pte. Ltd.,2026-09-28,NorForge camouflaged ARTEX (Chinese-speaking financially motivated; gi
+panel.effulgentgoods.shop,effulgentgoods.shop,shop,False,GNAME.COM PTE. LTD.,2026-06-11,NorForge camouflaged ARTEX (Chinese-speaking financially motivated; gi
+panel.iouuhkcc.com,iouuhkcc.com,com,False,"Gransy, s.r.o.",2026-06-21,NorForge camouflaged ARTEX (Chinese-speaking financially motivated; gi
 plains-roof-anybody-seasons.trycloudflare.com,trycloudflare.com,com,False,"Cloudflare, Inc.",2018-07-07,Dosu Production Intrusion
 roomsranked.com,roomsranked.com,com,False,"NameCheap, Inc.",2026-09-14,NYDFS ARTEX industry alert (2026-11-21)
 silverbullet.icu,silverbullet.icu,icu,False,Gname.com Pte. Ltd.,2026-10-12,Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion 

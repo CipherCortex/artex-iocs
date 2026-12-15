@@ -1,10 +1,10 @@
 asn,org,ips,pct_of_all,reported,console_pivot,top_cc
 AS132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",511,10.4%,60,489,CN
-AS54600,PEG-SV - PEG TECH INC,498,10.2%,495,498,US
+AS54600,PEG-SV - PEG TECH INC,498,10.1%,495,498,US
 AS55286,SERVER-MANIA - B2 Net Solutions Inc.,250,5.1%,246,33,CA
 AS45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,249,5.1%,174,213,CN
 AS138415,YANCYLIMITED-AS-HK - Yancy Limited,246,5.0%,243,240,HK
-AS45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",191,3.9%,166,116,CN
+AS45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",192,3.9%,166,116,CN
 AS209605,hostbaltic UAB Host Baltic,116,2.4%,110,24,LT
 AS36352,AS-COLOCROSSING - HostPapa,114,2.3%,84,85,US
 AS401701,COGNETCLOUD-2 - cognetcloud INC,109,2.2%,71,89,US
@@ -35,8 +35,8 @@ AS140869,TGL-AS-AP - Turing Group Limited,24,0.5%,15,21,NZ
 AS16509,"AMAZON-02 - Amazon.com, Inc.",24,0.5%,16,13,US
 AS141679,CHINATELECOM-IDC-BTHBD-AP - China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch,23,0.5%,19,20,CN
 AS62468,HKCLOUDX - VpsQuan L.L.C.,22,0.4%,14,19,US
+AS8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,22,0.4%,14,14,US
 AS396982,GOOGLE-CLOUD-PLATFORM - Google LLC,22,0.4%,16,18,US
-AS8075,MICROSOFT-CORP-MSN-AS-BLOCK - Microsoft Corporation,20,0.4%,14,14,US
 AS19318,"IS-AS-1 - Interserver, Inc",18,0.4%,9,16,US
 AS402169,USCLOUD INC - Uscloud Inc,18,0.4%,14,12,US
 AS22427,GNET-AS - GNET INC.,18,0.4%,5,18,US
@@ -75,16 +75,18 @@ AS38365,"Baidu - Beijing Baidu Netcom Science and Technology Co., Ltd.",9,0.2%,6
 AS135377,UCLOUD-HK-AS-AP - UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED,9,0.2%,4,9,HK
 AS8796,FD-298-8796 - FASTNET DATA INC,9,0.2%,8,8,US
 AS174,"COGENT-174 - Cogent Communications, LLC",9,0.2%,7,8,US
+AS6698,virtualsystems Virtual Systems LLC,9,0.2%,4,3,UA
+AS214961,STELLARGROUPSAS Stellar Group SAS,9,0.2%,6,7,FR
 AS4837,CHINA169-Backbone - CHINA UNICOM China169 Backbone,8,0.2%,4,6,CN
 AS932,XNNET - XNNET LLC,8,0.2%,6,6,US
 AS13335,"CLOUDFLARENET - Cloudflare, Inc.",8,0.2%,8,0,US
 AS399486,VIRTUO - 12651980 CANADA INC.,8,0.2%,5,6,CA
 AS3462,HINET - Data Communication Business Group,8,0.2%,8,0,TW
 AS139646,"HONG7-AS-AP - HONG KONG LIGHTLAYER TECHNOLOGY CO., LIMITED",8,0.2%,1,7,HK
+AS20278,"NEXEON - Nexeon Technologies, Inc.",8,0.2%,8,4,US
 AS62240,Clouvider Clouvider Limited,8,0.2%,8,4,GB
 AS40021,CONTABO-40021 - Contabo Inc.,8,0.2%,3,8,US
 AS32097,"WII - WholeSale Internet, Inc.",8,0.2%,6,7,US
-AS214961,STELLARGROUPSAS Stellar Group SAS,8,0.2%,5,7,FR
 AS22612,"NAMECHEAP-NET - Namecheap, Inc.",7,0.1%,6,6,US
 AS402799,WAWANODE-AI - WawaCloud,7,0.1%,5,6,CA
 AS136907,HWCLOUDS-AS-AP - HUAWEI CLOUDS,7,0.1%,7,5,HK
@@ -92,8 +94,6 @@ AS25820,IT7NET - IT7 Networks Inc,7,0.1%,4,4,CA
 AS9009,M247 M247 Europe SRL,7,0.1%,5,2,RO
 AS212238,CDNEXT Datacamp Limited,7,0.1%,5,2,GB
 AS57043,HOSTKEY-AS HOSTKEY B.V.,7,0.1%,3,5,NL
-AS20278,"NEXEON - Nexeon Technologies, Inc.",7,0.1%,7,4,US
-AS6698,virtualsystems Virtual Systems LLC,7,0.1%,4,3,UA
 AS140227,"HKCICL-AS-AP - Hong Kong Communications International Co., Limited",7,0.1%,4,5,HK
 AS3258,XTOM-JAPAN xTom Japan Corporation,7,0.1%,5,5,JP
 AS12876,AS12876 Scaleway SAS,7,0.1%,3,6,FR
@@ -174,6 +174,7 @@ AS135581,"ONL-HK-AS - 19 Chun Wang Street, Tseung Kwan O Industrial Estate, N.T.
 AS135542,LIGHTCLOUD-AS-AP - LIGHT CLOUD TECHNOLOGY,3,0.1%,0,3,MY
 AS395793,ARISK-COMMUNICATIONS-INC - Arisk Communications inc.,2,0.0%,2,0,US
 AS45903,CMCTELECOM-VN - CMC Telecom Infrastructure Company,2,0.0%,1,2,VN
+AS133800,IDNIC-BIZNETGIO-AS-ID - PT Biznet Gio Nusantara,2,0.0%,0,0,ID
 AS200823,MHost-AS MHost LLC,2,0.0%,1,1,GE
 AS41378,KirinoNET Kirino LLC,2,0.0%,2,0,US
 AS10111,ZEONET-AS-AP - Zeofast Network,2,0.0%,2,0,CN
@@ -195,6 +196,7 @@ AS212171,Local-as Local NCC Ltd.,2,0.0%,2,1,GB
 AS211590,BUCKLOG Bucklog SARL,2,0.0%,1,0,FR
 AS204666,TLAPNET-CZ Jiri Tlapak,2,0.0%,2,0,CZ
 AS48314,IP-PROJECTS Michael Sebastian Schinzel trading as IP-Projects GmbH & Co. KG,2,0.0%,1,2,DE
+AS39351,ESAB-AS 31173 Services AB,2,0.0%,0,0,SE
 AS215089,FASTPANDA Fast Panda Limited,2,0.0%,2,2,GB
 AS35493,"Belnet Belnet Snina, s.r.o.",2,0.0%,2,0,SK
 AS147049,PACKETHUBSA-AS-AP - PacketHub S.A.,2,0.0%,2,0,AU
@@ -309,6 +311,7 @@ AS51661,ALLSTARNET UVT Internet s.r.o.,1,0.0%,1,0,CZ
 AS396356,LATITUDE-SH - Latitude.sh,1,0.0%,1,0,US
 AS202269,BitCommand BitCommand LLC,1,0.0%,1,0,AM
 AS60791,HGDATA HGdata s.r.o.,1,0.0%,1,0,SK
+AS30860,YURTEH-AS Virtual Systems LLC,1,0.0%,0,0,UA
 AS47674,"NETSOLUTIONS Net Solutions - Consultoria Em Tecnologias De Informacao, Sociedade Unipessoal LDA",1,0.0%,1,1,MO
 AS202131,Wave-net ISP Alliance a.s.,1,0.0%,1,0,CZ
 AS62104,CSISP Computer Service Internet Service Provider S.L.,1,0.0%,1,0,ES
@@ -324,6 +327,7 @@ AS28573,AS28573 - Claro NXT Telecomunicacoes Ltda,1,0.0%,1,0,BR
 AS58658,DXTL-AS-AP - DXTL,1,0.0%,1,1,HK
 AS394760,SAUCESERVERSCORP-01 - Sauce Servers LLC,1,0.0%,1,1,US
 AS210699,WEDEPLOY-SAS WEDEPLOY SAS,1,0.0%,1,1,FR
+AS43357,OWL Owl Limited,1,0.0%,0,0,VU
 AS8308,NASK-COMMERCIAL NAUKOWA I AKADEMICKA SIEC KOMPUTEROWA - PANSTWOWY INSTYTUT BADAWCZY,1,0.0%,1,0,PL
 AS48753,AVAHOHST AVA HOST SRL,1,0.0%,1,0,MD
 AS37061,Safaricom Limited - Safaricom Limited,1,0.0%,1,0,KE
@@ -381,6 +385,7 @@ AS211673,Mynymbox Mynymbox Hosting LLC,1,0.0%,0,0,KN
 AS213250,ITP-SOLUTIONS Dominic Scholz trading as ITP-Solutions GmbH & Co. KG,1,0.0%,1,1,DE
 AS60404,Liteserver The Infrastructure Group B.V.,1,0.0%,1,1,NL
 AS140726,UNICOM-HEFEI-MAN - UNICOM AnHui province network,1,0.0%,0,0,CN
+AS203020,HostRoyale HostRoyale Technologies Pvt Ltd,1,0.0%,0,0,IN
 AS214640,HOSTUP Hostup AB,1,0.0%,1,1,SE
 AS35908,VPLSNET - Krypt Technologies,1,0.0%,1,0,US
 AS395904,SERVURY - Servury,1,0.0%,1,0,CA
@@ -410,6 +415,7 @@ AS218731,Andris-Jakovlevs Andris Jakovlevs,1,0.0%,1,1,LV
 AS25512,CDT-AS CD-Telematika a.s.,1,0.0%,1,0,CZ
 AS41302,MART-AS KVS Ltd,1,0.0%,1,0,RU
 AS201884,am-ispsupport ISP SUPPORT LLC,1,0.0%,1,0,AM
+AS45045,GOODNET-AS FOP Kazakov Oleksandr Oleksandrovich,1,0.0%,0,0,UA
 AS203488,DALUNET DaLuNET s.r.o.,1,0.0%,1,0,CZ
 AS56322,ServerAstra-AS ServerAstra Kft.,1,0.0%,1,0,HU
 AS21430,WIA-AS WIA spol. s.r.o.,1,0.0%,1,0,CZ
