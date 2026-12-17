@@ -1,6 +1,6 @@
 # ARTEX IOCs: full table
 
-Last updated: 2026-12-15. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
+Last updated: 2026-12-17. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
 
 ## account (4)
 
@@ -62,15 +62,17 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | domain | `xcai[.]pro` | 2026-11-13 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/unknown-threat-actor-uses-artex-to-target-south-korean-finance/), [FBI FLASH-20261113-001](https://www.ic3.gov/CSA/2026/261113.pdf), [FBI FLASH-20261113-001 (CSV)](https://www.ic3.gov/CSA/2026/261113.csv), [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | high: South Korea Finance (Unattributed/TAG-217) ; FBI FLASH-20261113-001 Consolidated ; Hunt.io infra pivot |
 | domain | `zeofast[.]cn` | 2026-10-20 | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS IAM Key Abuse |
 
-## email (7)
+## email (9)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
 | email | `artex.ops[@]divd[.]nl` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Attacker-created Zammad admin+agent |
 | email | `artx[@]example[.]com` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - Git author |
 | email | `artx[@]example[.]local` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - Git author |
+| email | `forjulieb[@]gmail[.]com` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | email | `nobody_zz9[@]nonexistent[.]tld` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Fake e-mail address used by attacker |
 | email | `nosuchuser_zz[@]127.0.0[.]1` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Fake e-mail address used by attacker |
+| email | `novacline602[@]gmail[.]com` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | email | `probe[@]gmail[.]com` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Fake e-mail address used by attacker |
 | email | `zz_probe[@]upload.bit[.]nl` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Fake e-mail address used by attacker |
 
@@ -100,7 +102,7 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | exploited_cve | `CVE-2026-28797` | 2026-10-03 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/) | medium: AWS MadPot Campaign 1 (RAGFlow) |
 | exploited_cve | `CVE-2026-33497` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) - attempted |
 
-## file_path (76)
+## file_path (87)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -112,6 +114,7 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | file_path | `%TEMP%\tdrv[0-9]{4}.log` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `*.q7x (hidden web-shell)` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `/app/artex` | — | [SentinelOne](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/) | high: ARTEX Operator / Backdoor Artifact |
+| file_path | `/app/data/tasks/<task>/i<intent>/raw/` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | file_path | `/etc/zammad/conf.d/contrib95` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Root-owned Zammad config; runs payload on |
 | file_path | `/opt/zammad/.i95r` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Second SUID-root shell used by loops and |
 | file_path | `/tmp/EXECUTED_NOEXFIL` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - host marker |
@@ -144,6 +147,12 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | file_path | `g<10 hex>.aspx (hidden web-shell ~1.5 KB)` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | file_path | `graphics-hook-filter64.dll` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/), [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | high: VAPOR PANDA ; Darktrace three ARTEX investigations |
 | file_path | `graphics-hook_config.bin` | 2026-10-17 | [CrowdStrike](https://www.crowdstrike.com/en-us/blog/vapor-panda-uses-artex-to-scale-global-campaign/), [Darktrace](https://www.darktrace.com/blog/agentic-attacks-in-the-wild-inside-three-artex-investigations) | high: VAPOR PANDA ; Darktrace three ARTEX investigations |
+| file_path | `grw120044.yml` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| file_path | `grw_entry_pku.yml` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| file_path | `grw_entry_sakura.yml` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| file_path | `grw_pku3_done.txt` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| file_path | `grw_reuse_pku.yml` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| file_path | `grw_reuse_sakura.yml` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | file_path | `i12920_pg_hunt.py` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Credential hunt across all Zammad PG text |
 | file_path | `i13129_bytea_scan.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Blob credential scanner; embeds hardcoded |
 | file_path | `i13129_pgdump.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Full Zammad DB exporter; embeds hardcoded |
@@ -166,6 +175,10 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | file_path | `Notexist-xyz` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
 | file_path | `relay.php` | 2026-11-25 | [huntback](https://huntback.io/blog/ai-pentest-console-south-korean-university-global-admin) | confirmed: huntback: ARTEX console intrusion of South Korean university (Nov 16-18) - request relay |
 | file_path | `rootrecon.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Root recon; SSH keys; mounts; DIVD-secret |
+| file_path | `secrets_pku_all.json` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| file_path | `secrets_pku_s1.json` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| file_path | `secrets_pku_safe-rlhf.json` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| file_path | `secrets_sakura_all.json` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | file_path | `sh.aspx` | 2026-12-12 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) | confirmed: NemesIIS ARTEX post-exploitation (Microsoft) |
 | file_path | `srv.exe` | 2026-12-12 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) | confirmed: NemesIIS ARTEX post-exploitation (Microsoft) |
 | file_path | `WINMM.dll side-loaded beside genuine zoom.exe in C:\Windows\Temp\W<digits>\` | 2026-12-12 | [esentire.com](https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity) | confirmed: NemesIIS ARTEX panel / FleetAgent V8 (eSentire confirmed) |
@@ -180,6 +193,29 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | file_path | `zzrstat.txt` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Persistence status proof; root euid via SUID |
 | file_path | `zzscan1b.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - store_provider_dbs credential grep; embeds DB |
 | file_path | `zzz_nonexistent_abc.txt` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
+
+## git_commit (8)
+
+| Type | Indicator | First Seen/Reported | Source | Notes |
+|---|---|---|---|---|
+| git_commit | `3868d7e207a4113d74c760cb6e1bbb0935bd5516` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| git_commit | `580eec936f76e2b3b01f7db220f140c21b40b4e0` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| git_commit | `82ace12c17073e1d23842ab838112b6c44214dbf` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| git_commit | `82df572dbf498d5686a0a32b4386a97757b9f457` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| git_commit | `bbed0529d3c77e2f32991376f9a810bd08b69246` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| git_commit | `d04fbf185059d985a365c16a1ecef0155248d481` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| git_commit | `de9e155f4362d5cefde55bd10923fc50ce4e0c05` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| git_commit | `f9728eb49b4c4b62241e7c36f3728254a1af5995` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+
+## github_repo (5)
+
+| Type | Indicator | First Seen/Reported | Source | Notes |
+|---|---|---|---|---|
+| github_repo | `adaptnova/ac-ci-probe` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| github_repo | `adaptnova/ci-verify-1796812476` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| github_repo | `adaptnova/ci-verify-1796825221` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| github_repo | `adaptnova/jcode` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| github_repo | `labc3/ci-verify-20261210` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 
 ## http_header (4)
 
@@ -3499,6 +3535,15 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | md5 | `97669d76529bc5efd4fa6506de13fb71` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | md5 | `e9a03f331f3d737a2dcf479a54b94fd7` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 
+## runner_label (4)
+
+| Type | Indicator | First Seen/Reported | Source | Notes |
+|---|---|---|---|---|
+| runner_label | `ghenv` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| runner_label | `grw120044` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| runner_label | `ul322904` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| runner_label | `ulazo` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+
 ## scheduled_task (3)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
@@ -3989,7 +4034,7 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | url_path | `/cache_y3rso1[.]aspx` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | url_path | `/ui/resources/vcshell[.]jsp` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 
-## user_agent (60)
+## user_agent (62)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -4028,6 +4073,7 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | user_agent | `HTTPS-Evidence-Collector/1.0` | 2026-12-11 | [arcticwolf.com](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | confirmed: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 23-Nov 24 2026; backfill) |
 | user_agent | `MinIO (recon)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MinIO recon (malformed GET 9001) |
 | user_agent | `Mozilla/5.0 (ARTEX)` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
+| user_agent | `Mozilla/5.0 (artex-recon)` | 2026-12-15 | [Palo Alto Unit 42](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt) | confirmed: Unit 42: ARTEX use tied to CL-CRI-1331 (Inception extortion brand), Dec 15 |
 | user_agent | `Mozilla/5.0 (compatible; ARTEX-F5-FP)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - F5 fingerprint probe |
 | user_agent | `Mozilla/5.0 (compatible; artex-fp/1.0)` | 2026-12-02 | [esentire.com](https://www.esentire.com/security-advisories/increase-in-artex-and-other-autonomous-penetration-testing-framework-usage) | confirmed: eSentire advisory: ARTEX & autonomous pentest framework activity (eSentire own observations) [UA exact] |
 | user_agent | `Mozilla/5.0 (compatible; artex-probe/1.0)` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - LLM gateway /v1/models and /model/info sweep (16 IPs Nov 21) |
@@ -4051,6 +4097,7 @@ Last updated: 2026-12-15. Network indicators are defanged; raw values are in [io
 | user_agent | `pentest-probe-i5938/1.0` | 2026-10-25 | [Bitrise incident report](https://bitrise.io/artex-incident-report) | confirmed: Bitrise Intrusion |
 | user_agent | `pentest-probe-readonly/1.0 (authorized read-only baseline)` | 2026-10-25 | [Bitrise incident report](https://bitrise.io/artex-incident-report) | confirmed: Bitrise Intrusion |
 | user_agent | `PterodactylScan/2.0` | 2026-12-11 | [arcticwolf.com](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | confirmed: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 23-Nov 24 2026; backfill) |
+| user_agent | `python-requests/2.34.2` | 2026-12-15 | [Palo Alto Unit 42](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt) | confirmed: Unit 42: ARTEX use tied to CL-CRI-1331 (Inception extortion brand), Dec 15 |
 | user_agent | `Python/3.14 aiohttp/3.14.3` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `rce` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
 

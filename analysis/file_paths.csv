@@ -9,6 +9,7 @@ indicator,ext,style,canary_like
 %TEMP%\tdrv[0-9]{4}.log,.log,windows,False
 *.q7x (hidden web-shell),.q7x (hidden web-shell),bare,False
 /app/artex,,unix,False
+/app/data/tasks/<task>/i<intent>/raw/,,unix,False
 /etc/artx-ngx-node.sh,.sh,unix,False
 /etc/cron.d/artx-ngx,,unix,False
 /etc/zammad/conf.d/contrib95,,unix,False
@@ -52,6 +53,12 @@ focus2.sh,.sh,bare,False
 g<10 hex>.aspx (hidden web-shell ~1.5 KB),.5 KB),bare,False
 graphics-hook-filter64.dll,.dll,bare,False
 graphics-hook_config.bin,.bin,bare,False
+grw120044.yml,.yml,bare,False
+grw_entry_pku.yml,.yml,bare,False
+grw_entry_sakura.yml,.yml,bare,False
+grw_pku3_done.txt,.txt,bare,False
+grw_reuse_pku.yml,.yml,bare,False
+grw_reuse_sakura.yml,.yml,bare,False
 i12920_pg_hunt.py,.py,bare,False
 i13129_bytea_scan.sh,.sh,bare,False
 i13129_pgdump.sh,.sh,bare,False
@@ -85,6 +92,10 @@ pwn.html,.html,bare,False
 qs4.html,.html,bare,False
 relay.php,.php,bare,False
 rootrecon.sh,.sh,bare,False
+secrets_pku_all.json,.json,bare,False
+secrets_pku_s1.json,.json,bare,False
+secrets_pku_safe-rlhf.json,.json,bare,False
+secrets_sakura_all.json,.json,bare,False
 sh.aspx,.aspx,bare,False
 shell.aspx,.aspx,bare,False
 shell.html,.html,bare,False

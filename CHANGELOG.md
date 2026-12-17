@@ -1,5 +1,10 @@
 # Changelog
 
+## 2026-12-17 (daily sweep)
+- +32 confirmed indicators: 11 file_path, 8 git_commit, 5 github_repo, 4 runner_label, 2 email, 2 user_agent (SafeDep: 30; Unit 42 Timely Threat Intel: 2). +2 hosts (64.44.205.186, 217.217.97.179, free Shodan host lookups on the norforge.com IPs added Dec 15).
+- Sources: SafeDep, ARTEX agent GitHub Actions supply-chain attack (https://safedep.io/blog/artex-in-the-wild); Palo Alto Unit 42 Timely Threat Intel, Dec 15 Inception/CL-CRI-1331 (https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel). Reported but without new IOCs: DOJ/Gambit NemesIIS item; cyber_Folks victim claim is suspected only.
+- Shodan credits spent: 0 (free host lookups only). 64 query credits left.
+
 ## 2026-12-15 (daily sweep)
 - +8 confirmed indicators: 4 string_marker, 2 ipv4, 1 domain, 1 ip_port. +0 hosts (no new Shodan lookups). +71 rows added to Unconfirmed leads only (suspected; 28 file_path, 19 sha256, 13 ipv4, 5 url, 3 domain, 1 ip_port, 1 ipv6, 1 string_marker), not counted as confirmed.
 - Sources: NorForge, "Camouflaged ARTEX" (https://norforge.com/blog/camouflaged-artex); Microsoft Threat Intelligence, Dec 14, AOF supply-chain attack (https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/), which calls the AOF only potentially ARTEX-derived, so its indicators are mostly leads; Accenture ARTEX intrusion write-up (https://accenture.github.io/cyber-intelligence/artex-intrusion), lead-only.

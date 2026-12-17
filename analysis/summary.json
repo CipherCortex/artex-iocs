@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15",
+ "generated": "2026-12-17",
  "unique_ipv4": 4912,
  "reported": 3280,
  "console": 3657,
@@ -183,15 +183,15 @@
  "ports": [
   [
    8787,
-   2354
+   2355
   ],
   [
    443,
-   950
+   951
   ],
   [
    80,
-   327
+   328
   ],
   [
    8790,
@@ -207,7 +207,7 @@
   ],
   [
    22,
-   58
+   60
   ],
   [
    8888,
@@ -300,8 +300,8 @@
  ],
  "ua_families": {
   "pentest/probe-themed": 6,
-  "self-identifying ARTEX/ARTX": 37,
-  "other": 12,
+  "self-identifying ARTEX/ARTX": 38,
+  "other": 13,
   "browser-like": 6,
   "norma/* (agent web-fetch)": 2
  },
