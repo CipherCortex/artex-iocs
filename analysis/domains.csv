@@ -1,5 +1,6 @@
 domain,registrable,tld,artex_in_name,registrar_rdap,created_rdap,context
 *.dnslog.cn,dnslog.cn,cn,False,,,Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 2
+138.68.41.165.sslip.io,sslip.io,io,False,,,"Zafran (Dec 17): suspected foreign-intelligence, Chinese-speaking acto"
 179.43.175.22.nip.io,nip.io,io,False,,,"NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTE"
 213.111.150.229.nip.io,nip.io,io,False,,,Accenture APEX US financial-sector intrusion (ScopeWeaver/Wartex ARTEX
 artex.lol,artex.lol,lol,True,Porkbun LLC,2026-10-13,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir

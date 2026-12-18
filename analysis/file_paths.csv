@@ -8,6 +8,8 @@ indicator,ext,style,canary_like
 %TEMP%\sysout4400.txt,.txt,windows,False
 %TEMP%\tdrv[0-9]{4}.log,.log,windows,False
 *.q7x (hidden web-shell),.q7x (hidden web-shell),bare,False
+.artex17537_sh,,bare,False
+.artex<n>,,bare,False
 /app/artex,,unix,False
 /app/data/tasks/<task>/i<intent>/raw/,,unix,False
 /etc/artx-ngx-node.sh,.sh,unix,False
@@ -25,6 +27,7 @@ artex_p2.aspx,.aspx,bare,False
 artex_sh.aspx,.aspx,bare,False
 artex_shell.py,.py,bare,False
 artex_t.aspx,.aspx,bare,False
+artx877v.ashx,.ashx,bare,False
 artx_s5.php,.php,bare,False
 avkiller_2d.zip,.zip,bare,False
 C:\i1027_add.txt,.txt,windows,False
@@ -90,6 +93,7 @@ poc_waf.py,.py,bare,False
 pwn.aspx,.aspx,bare,False
 pwn.html,.html,bare,False
 qs4.html,.html,bare,False
+qz3n8.aspx,.aspx,bare,False
 relay.php,.php,bare,False
 rootrecon.sh,.sh,bare,False
 secrets_pku_all.json,.json,bare,False
