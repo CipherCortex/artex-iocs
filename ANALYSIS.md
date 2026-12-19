@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-18 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-19 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -15,18 +15,18 @@ Generated 2026-12-18 by `analyze.py` from `iocs.csv`. Every figure here is compu
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 addresses | 4914 |
+| Unique IPv4 addresses | 4915 |
 | Reported in public sources (not leads) | 3282 |
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
 | Both reported and console | 2135 (65.1% of reported) |
-| Leads only (source says suspected) | 112 |
+| Leads only (source says suspected) | 113 |
 | Reported with confirmed/high confidence | 237 |
 
-Indicator rows by type: host 3804, ipv4 3394, sha256 421, file_path 139, string_marker 80, user_agent 65, domain 35, exploited_cve 22, url 17, sha1 13, scheduled_task 11, email 9, git_commit 8, ip_port 8, url_path 7, github_repo 5, http_header 5, account 4, md5 4, runner_label 4, container_image 3, ipv6 3, yara_rule 3, cidr 2, asn 1, detection_name 1, mutex 1, registry_run 1, tls_cert_cn 1
+Indicator rows by type: host 3804, ipv4 3395, sha256 421, file_path 139, string_marker 84, user_agent 65, domain 35, exploited_cve 25, url 17, sha1 13, scheduled_task 11, email 9, url_path 9, git_commit 8, ip_port 8, github_repo 5, http_header 5, account 4, md5 4, runner_label 4, container_image 3, ipv6 3, yara_rule 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
-- 2941 distinct /24s. 458 hold 2 or more IPs, covering 2431 IPs (49.5%).
+- 2941 distinct /24s. 459 hold 2 or more IPs, covering 2433 IPs (49.5%).
 - 29 /24s hold 10 or more IPs, 1262 IPs in total. No /24 is fully populated; the densest holds 245 of 256 addresses.
 - 83 contiguous runs of 3 or more consecutive IPs cover 1237 IPs. The longest is 92.255.57.17–92.255.57.254 (238 addresses, SERVER-MANIA - B2 Net Solutions Inc.).
 
@@ -146,7 +146,7 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 | DE | 109 | 2.2% | 68 | 90 |
 | SG | 105 | 2.1% | 67 | 86 |
 | IT | 82 | 1.7% | 82 | 2 |
-| GB | 73 | 1.5% | 48 | 44 |
+| GB | 74 | 1.5% | 48 | 44 |
 | FR | 62 | 1.3% | 26 | 52 |
 | MY | 53 | 1.1% | 34 | 44 |
 | ?? | 45 | 0.9% | 0 | 0 |
@@ -209,13 +209,13 @@ Brand = the part of the HTML title before the separator. There are 65 distinct b
 | 观澜SEC | 6 | 4 | AS45753 |
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
-| TGSEC 社区专属版 | 4 | 0 | AS401701 |
+| TGSEC 社区专属版 | 4 | 0 | AS51167 |
 | LMTex | 3 | 0 | AS401701 |
 | ARTP | 2 | 2 | AS932 |
-| 鲲鹏渗透 | 2 | 1 | AS136907 |
-| Artex 远端实例 | 2 | 0 | AS22439 |
+| 鲲鹏渗透 | 2 | 1 | AS36352 |
+| Artex 远端实例 | 2 | 0 | AS42960 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
-| 888 | 2 | 0 | AS979 |
+| 888 | 2 | 0 | AS62904 |
 | SHRIKE | 2 | 0 | AS4907 |
 | DARKIN | 2 | 0 | AS138995 |
 | Raidlex | 1 | 1 | AS138968 |
@@ -241,9 +241,9 @@ Pivot types:
 |---|---|
 | 1 | 688 |
 | 2 | 2524 |
-| 3 | 62 |
+| 3 | 60 |
 | 4 | 5 |
-| 5 | 3 |
+| 5 | 5 |
 
 70 IPs are named by 3 or more sources (see `analysis/multi_source_ips.csv`).
 
@@ -262,11 +262,11 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-958 of 4267 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 62, 2026-11: 262, 2026-12: 610
+969 of 4278 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 65, 2026-11: 266, 2026-12: 614
 
 | Busiest dates | Indicators |
 |---|---|
-| 2026-12-10 | 150 |
+| 2026-12-10 | 152 |
 | 2026-12-06 | 107 |
 | 2026-11-26 | 73 |
 | 2026-12-15 | 54 |
@@ -331,9 +331,9 @@ Pairwise overlap of the top sources (IPs named by both):
 | xcai[.]pro | pro | — | — |
 | zeofast[.]cn | cn | — | — |
 
-**User agents (65):** self-identifying ARTEX/ARTX 38, other 13, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 63 of 98 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
+**User agents (65):** self-identifying ARTEX/ARTX 38, other 13, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 67 of 104 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
 
-**Exploited CVEs (22) by year:** 2017: 4, 2019: 2, 2020: 2, 2021: 2, 2022: 1, 2024: 1, 2025: 2, 2026: 8.
+**Exploited CVEs (25) by year:** 2017: 5, 2019: 2, 2020: 2, 2021: 2, 2022: 1, 2023: 1, 2024: 1, 2025: 3, 2026: 8.
 
 **Email addresses (9) by domain:** gmail.com 3, divd.nl 1, example.com 1, example.local 1, nonexistent.tld 1, 127.0.0.1 1, upload.bit.nl 1. Most are probe or sign-up values, not operator identities.
 
