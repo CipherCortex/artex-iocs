@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-19",
+ "generated": "2026-12-20",
  "unique_ipv4": 4915,
  "reported": 3282,
  "console": 3657,
@@ -300,7 +300,7 @@
  ],
  "ua_families": {
   "pentest/probe-themed": 6,
-  "self-identifying ARTEX/ARTX": 38,
+  "self-identifying ARTEX/ARTX": 40,
   "other": 13,
   "browser-like": 6,
   "norma/* (agent web-fetch)": 2

@@ -25,6 +25,8 @@ artex-spawn/1,self-identifying ARTEX/ARTX
 artex-verify/1.0,self-identifying ARTEX/ARTX
 ARTEX-worker/1.0,self-identifying ARTEX/ARTX
 artex/0.3.16.1,self-identifying ARTEX/ARTX
+artex/1.0,self-identifying ARTEX/ARTX
+artx/1.0,self-identifying ARTEX/ARTX
 c211-gitprobe/1.0,pentest/probe-themed
 c211-readonly-fp,other
 c211-sweep,other

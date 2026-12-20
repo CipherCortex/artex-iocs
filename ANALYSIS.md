@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-19 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-20 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -22,7 +22,7 @@ Generated 2026-12-19 by `analyze.py` from `iocs.csv`. Every figure here is compu
 | Leads only (source says suspected) | 113 |
 | Reported with confirmed/high confidence | 237 |
 
-Indicator rows by type: host 3804, ipv4 3395, sha256 421, file_path 139, string_marker 84, user_agent 65, domain 35, exploited_cve 25, url 17, sha1 13, scheduled_task 11, email 9, url_path 9, git_commit 8, ip_port 8, github_repo 5, http_header 5, account 4, md5 4, runner_label 4, container_image 3, ipv6 3, yara_rule 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
+Indicator rows by type: host 3804, ipv4 3395, sha256 421, file_path 139, string_marker 99, user_agent 67, domain 35, exploited_cve 25, url 17, sha1 13, scheduled_task 11, email 9, url_path 9, git_commit 8, ip_port 8, github_repo 5, http_header 5, account 4, md5 4, runner_label 4, container_image 3, ipv6 3, yara_rule 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
@@ -209,7 +209,7 @@ Brand = the part of the HTML title before the separator. There are 65 distinct b
 | 观澜SEC | 6 | 4 | AS45753 |
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
-| TGSEC 社区专属版 | 4 | 0 | AS51167 |
+| TGSEC 社区专属版 | 4 | 0 | AS62468 |
 | LMTex | 3 | 0 | AS401701 |
 | ARTP | 2 | 2 | AS932 |
 | 鲲鹏渗透 | 2 | 1 | AS36352 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-969 of 4278 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 65, 2026-11: 266, 2026-12: 614
+986 of 4295 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 65, 2026-11: 266, 2026-12: 631
 
 | Busiest dates | Indicators |
 |---|---|
@@ -331,7 +331,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | xcai[.]pro | pro | — | — |
 | zeofast[.]cn | cn | — | — |
 
-**User agents (65):** self-identifying ARTEX/ARTX 38, other 13, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 67 of 104 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
+**User agents (67):** self-identifying ARTEX/ARTX 40, other 13, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 82 of 119 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
 
 **Exploited CVEs (25) by year:** 2017: 5, 2019: 2, 2020: 2, 2021: 2, 2022: 1, 2023: 1, 2024: 1, 2025: 3, 2026: 8.
 
