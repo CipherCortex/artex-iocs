@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-20
+**Last updated:** 2026-12-21
 
 ## Counts
 
@@ -18,7 +18,7 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | domain | 27 | 8 |
 | email | 9 | 0 |
 | exploited_cve | 25 | 0 |
-| file_path | 91 | 48 |
+| file_path | 92 | 48 |
 | git_commit | 8 | 0 |
 | github_repo | 5 | 0 |
 | http_header | 4 | 1 |
@@ -32,18 +32,18 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | scheduled_task | 3 | 8 |
 | sha1 | 4 | 9 |
 | sha256 | 390 | 31 |
-| string_marker | 70 | 29 |
+| string_marker | 77 | 29 |
 | tls_cert_cn | 1 | 1 |
 | url | 3 | 14 |
 | url_path | 8 | 1 |
 | user_agent | 64 | 3 |
-| yara_rule | 3 | 0 |
+| yara_rule | 4 | 0 |
 | host (Shodan/Censys pinned) | 3804 | — |
-| **Total** | **7824** | **275** |
+| **Total** | **7833** | **275** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-20 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-21 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
@@ -128,7 +128,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 
 ## Key indicators (non-IP, non-hash)
 
-346 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+355 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -281,6 +281,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `secrets_sakura_all.json` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | file_path | `sh.aspx` | 2026-12-12 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) | confirmed: NemesIIS ARTEX post-exploitation (Microsoft) |
 | file_path | `srv.exe` | 2026-12-12 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) | confirmed: NemesIIS ARTEX post-exploitation (Microsoft) |
+| file_path | `task-%d-%d-%s.tar.zst` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - recovered archive filename format string (task-<number>-<number>-<string>.tar.zst); Binary Defense says treat a match as a lead |
 | file_path | `WINMM.dll side-loaded beside genuine zoom.exe in C:\Windows\Temp\W<digits>\` | 2026-12-12 | [esentire.com](https://www.esentire.com/blog/iis-it-over-yet-tracking-nemesiis-exploitation-and-post-compromise-activity) | confirmed: NemesIIS ARTEX panel / FleetAgent V8 (eSentire confirmed) |
 | file_path | `zloop.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Zammad-user C2 loop written by ERB dropper |
 | file_path | `zrun.sh` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - One-shot exec spawned by zloop.sh |
@@ -354,11 +355,14 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | string_marker | `artex_ar72050fa` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `artex_backdoor` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MongoDB backdoor admin user |
 | string_marker | `artex_bv72853fj` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
+| string_marker | `ARTEX_CONFIG` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - ARTEX configuration environment variable name |
 | string_marker | `artex_control_marker_zz9q` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `artex_i4324_proxy` | 2026-12-18 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/) | confirmed: AWS CIRT (Dec 18): naming/user-agent indicators from real-world ARTEX agent intrusions in AWS customer environments since Aug 2026 - Lambda function / SQS queue / MWAA resource name |
 | string_marker | `artex_i7774_apiprobe` | 2026-12-18 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/) | confirmed: AWS CIRT (Dec 18): naming/user-agent indicators from real-world ARTEX agent intrusions in AWS customer environments since Aug 2026 - Lambda function / SQS queue / MWAA resource name |
+| string_marker | `ARTEX_JWT_KEY_DIR` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - ARTEX configuration environment variable name (JWT key directory) |
 | string_marker | `ARTEX_OOB_207_CB` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - callback id |
 | string_marker | `ARTEX_OOB_INLINE_207` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - callback id |
+| string_marker | `ARTEX_PG_DSN` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - ARTEX configuration environment variable name (PostgreSQL DSN) |
 | string_marker | `ARTEX_PROBE_UNSET` | 2026-12-11 | [arcticwolf.com](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | confirmed: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 23-Nov 24 2026; backfill) |
 | string_marker | `artex_session_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MongoDB session record marker |
 | string_marker | `artex_test_` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - MongoDB test record marker (+unix time, value pwned) |
@@ -380,6 +384,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | string_marker | `ARTX_PERSIST_OK` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `cmd /c echo artex-<intent#> (e.g. artex-7421)` | 2026-12-12 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/11/critical-asp-net-iis-vulnerabilities-exploitation-mitigation-microsoft-defender-guidance/) | confirmed: NemesIIS ARTEX post-exploitation (Microsoft) |
 | string_marker | `com.artex.NoSuchClassZZZ` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) |
+| string_marker | `github.com/Autumn-27/artex/cmd/artex` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - Go symbol string invariant across all three builds; one of the four strings in YARA rule ARTEX_Framework_CrossPlatform |
+| string_marker | `github.com/Autumn-27/artex/evidence.(*Store).Collect` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - Go symbol string invariant across all three builds; one of the four strings in YARA rule ARTEX_Framework_CrossPlatform |
+| string_marker | `github.com/Autumn-27/artex/evidence.(*Store).Record` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - Go symbol string invariant across all three builds; one of the four strings in YARA rule ARTEX_Framework_CrossPlatform |
+| string_marker | `github.com/Autumn-27/artex/evidence.hashPath` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - Go symbol string invariant across all three builds; one of the four strings in YARA rule ARTEX_Framework_CrossPlatform |
 | string_marker | `HELLO123` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | string_marker | `k=x9f3c2b7e` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `MARK51-` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
@@ -475,6 +483,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | user_agent | `python-requests/2.34.2` | 2026-12-15 | [Palo Alto Unit 42](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt) | confirmed: Unit 42: ARTEX use tied to CL-CRI-1331 (Inception extortion brand), Dec 15 |
 | user_agent | `Python/3.14 aiohttp/3.14.3` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `rce` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
+| yara_rule | `ARTEX_Framework_CrossPlatform` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - experimental cross-platform YARA rule: PE or ELF header and all four build-invariant Go symbol strings |
 | yara_rule | `FOG0003_ZQAgent_backdoor` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | yara_rule | `FOG0003_ZQAgent_persistence_cron_root` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | yara_rule | `FOG0003_ZQAgent_persistence_service` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |

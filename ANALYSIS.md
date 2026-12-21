@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-20 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-21 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -22,7 +22,7 @@ Generated 2026-12-20 by `analyze.py` from `iocs.csv`. Every figure here is compu
 | Leads only (source says suspected) | 113 |
 | Reported with confirmed/high confidence | 237 |
 
-Indicator rows by type: host 3804, ipv4 3395, sha256 421, file_path 139, string_marker 99, user_agent 67, domain 35, exploited_cve 25, url 17, sha1 13, scheduled_task 11, email 9, url_path 9, git_commit 8, ip_port 8, github_repo 5, http_header 5, account 4, md5 4, runner_label 4, container_image 3, ipv6 3, yara_rule 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
+Indicator rows by type: host 3804, ipv4 3395, sha256 421, file_path 140, string_marker 106, user_agent 67, domain 35, exploited_cve 25, url 17, sha1 13, scheduled_task 11, email 9, url_path 9, git_commit 8, ip_port 8, github_repo 5, http_header 5, account 4, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
@@ -209,10 +209,10 @@ Brand = the part of the HTML title before the separator. There are 65 distinct b
 | 观澜SEC | 6 | 4 | AS45753 |
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
-| TGSEC 社区专属版 | 4 | 0 | AS62468 |
+| TGSEC 社区专属版 | 4 | 0 | AS401701 |
 | LMTex | 3 | 0 | AS401701 |
 | ARTP | 2 | 2 | AS932 |
-| 鲲鹏渗透 | 2 | 1 | AS36352 |
+| 鲲鹏渗透 | 2 | 1 | AS136907 |
 | Artex 远端实例 | 2 | 0 | AS42960 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
 | 888 | 2 | 0 | AS62904 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-986 of 4295 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 65, 2026-11: 266, 2026-12: 631
+995 of 4304 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 65, 2026-11: 266, 2026-12: 640
 
 | Busiest dates | Indicators |
 |---|---|
@@ -289,7 +289,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | sha256 | JFrog: ARTEX agent Hugging Face credential-stealer models | 7 |
 | sha256 | NemesIIS US-gov web-shell campaign | 5 |
 
-**File paths:** 139 in total. Style: bare 100, windows 28, unix_abs 11. Extensions: (none) 18, .sh 16, .txt 14, .exe 11, .html 9, .vbs 9, .py 8, .aspx 7. 27 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
+**File paths:** 140 in total. Style: bare 101, windows 28, unix_abs 11. Extensions: (none) 18, .sh 16, .txt 14, .exe 11, .html 9, .vbs 9, .py 8, .aspx 7. 27 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
 **Domains:** 35 in total. TLDs: .com 12, .cn 5, .io 3, .lol 2, .pro 2, .xyz 2, .site 1, .cc 1, .top 1, .cloud 1, .de 1, .link 1, .shop 1, .icu 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (4), trycloudflare.com (1).
 
@@ -331,7 +331,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | xcai[.]pro | pro | — | — |
 | zeofast[.]cn | cn | — | — |
 
-**User agents (67):** self-identifying ARTEX/ARTX 40, other 13, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 82 of 119 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
+**User agents (67):** self-identifying ARTEX/ARTX 40, other 13, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 89 of 126 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
 
 **Exploited CVEs (25) by year:** 2017: 5, 2019: 2, 2020: 2, 2021: 2, 2022: 1, 2023: 1, 2024: 1, 2025: 3, 2026: 8.
 

@@ -107,6 +107,7 @@ shell2.html,.html,bare,False
 srv.exe,.exe,bare,False
 ssrf-test.txt,.txt,bare,False
 sysout4400.txt,.txt,bare,False
+task-%d-%d-%s.tar.zst,.zst,bare,False
 tok.html,.html,bare,False
 v8agent.exe,.exe,bare,False
 WINMM.dll side-loaded beside genuine zoom.exe in C:\Windows\Temp\W<digits>\,.exe in C:\Windows\Temp\W<digits>\,windows,False
