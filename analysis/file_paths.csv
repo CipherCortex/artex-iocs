@@ -32,6 +32,7 @@ artx_s5.php,.php,bare,False
 avkiller_2d.zip,.zip,bare,False
 C:\i1027_add.txt,.txt,windows,False
 C:\ProgramData\artx5v\,,windows,False
+C:\ProgramData\MsEdge4435\UD8.dll,.dll,windows,False
 C:\ProgramData\winsvc.exe,.exe,windows,False
 C:\ProgramData\zz9911probe\,,windows,True
 C:\Users\Public\artx*.ps1,.ps1,windows,False
@@ -40,6 +41,7 @@ C:\Windows\Temp\cs.err,.err,windows,False
 C:\Windows\Temp\cs.out,.out,windows,False
 C:\Windows\Temp\cs_sync.exe,.exe,windows,False
 C:\Windows\Temp\deliver.out,.out,windows,False
+C:\Windows\Temp\psp2.bin,.bin,windows,False
 C:\Windows\Temp\px.txt,.txt,windows,False
 C:\Windows\Temp\recon2.bat,.bat,windows,False
 C:\Windows\Temp\srv.bin,.bin,windows,False

@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-21 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-22 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -15,18 +15,18 @@ Generated 2026-12-21 by `analyze.py` from `iocs.csv`. Every figure here is compu
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 addresses | 4915 |
-| Reported in public sources (not leads) | 3282 |
+| Unique IPv4 addresses | 4959 |
+| Reported in public sources (not leads) | 3295 |
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
-| Both reported and console | 2135 (65.1% of reported) |
-| Leads only (source says suspected) | 113 |
-| Reported with confirmed/high confidence | 237 |
+| Both reported and console | 2135 (64.8% of reported) |
+| Leads only (source says suspected) | 144 |
+| Reported with confirmed/high confidence | 250 |
 
-Indicator rows by type: host 3804, ipv4 3395, sha256 421, file_path 140, string_marker 106, user_agent 67, domain 35, exploited_cve 25, url 17, sha1 13, scheduled_task 11, email 9, url_path 9, git_commit 8, ip_port 8, github_repo 5, http_header 5, account 4, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
+Indicator rows by type: host 3814, ipv4 3439, sha256 421, file_path 142, string_marker 110, user_agent 71, domain 36, exploited_cve 28, url 17, sha1 13, scheduled_task 11, http_header 10, url_path 10, email 9, git_commit 8, ip_port 8, github_repo 5, account 4, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
-- 2941 distinct /24s. 459 hold 2 or more IPs, covering 2433 IPs (49.5%).
+- 2980 distinct /24s. 463 hold 2 or more IPs, covering 2442 IPs (49.2%).
 - 29 /24s hold 10 or more IPs, 1262 IPs in total. No /24 is fully populated; the densest holds 245 of 256 addresses.
 - 83 contiguous runs of 3 or more consecutive IPs cover 1237 IPs. The longest is 92.255.57.17–92.255.57.254 (238 addresses, SERVER-MANIA - B2 Net Solutions Inc.).
 
@@ -106,30 +106,30 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 ## Hosting: ASNs and countries
 
-506 ASNs in total. The top 10 hold 2387 IPs (48.6%).
+508 ASNs in total. The top 10 hold 2415 IPs (48.7%).
 
 | ASN | Org | IPs | % of all | Reported | Console | Top CC |
 |---|---|---|---|---|---|---|
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.4% | 60 | 489 | CN |
-| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.1% | 495 | 498 | US |
-| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.1% | 246 | 33 | CA |
-| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.1% | 174 | 213 | CN |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 534 | 10.8% | 60 | 489 | CN |
+| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.0% | 495 | 498 | US |
+| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 251 | 5.1% | 176 | 213 | CN |
+| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.0% | 246 | 33 | CA |
 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.0% | 243 | 240 | HK |
 | AS45102 | ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd. | 192 | 3.9% | 166 | 116 | CN |
-| AS209605 | hostbaltic UAB Host Baltic | 116 | 2.4% | 110 | 24 | LT |
-| AS36352 | AS-COLOCROSSING - HostPapa | 114 | 2.3% | 84 | 85 | US |
+| AS36352 | AS-COLOCROSSING - HostPapa | 117 | 2.4% | 87 | 85 | US |
+| AS209605 | hostbaltic UAB Host Baltic | 116 | 2.3% | 110 | 24 | LT |
 | AS401701 | COGNETCLOUD-2 - cognetcloud INC | 109 | 2.2% | 71 | 89 | US |
 | AS979 | NETLAB-SDN - NetLab Global | 102 | 2.1% | 74 | 82 | US |
-| AS152194 | CTGSERVERLIMITED-AS-AP - CTG Server Limited | 96 | 2.0% | 63 | 72 | HK |
+| AS152194 | CTGSERVERLIMITED-AS-AP - CTG Server Limited | 96 | 1.9% | 63 | 72 | HK |
 | AS212271 | C1V Cinzia Tocci trading as Lumanex Srl | 82 | 1.7% | 82 | 2 | IT |
 | AS37963 | ALIBABA-CN-NET - Hangzhou Alibaba Advertising Co.,Ltd. | 74 | 1.5% | 61 | 64 | CN |
 | AS142286 | HKIDC-AS-AP - LUOGELANG (FRANCE) LIMITED | 64 | 1.3% | 0 | 64 | HK |
 | AS20473 | AS-VULTR - The Constant Company, LLC | 58 | 1.2% | 36 | 48 | US |
-| AS31898 | ORACLE-BMC-31898 - Oracle Corporation | 56 | 1.1% | 38 | 44 | US |
+| AS31898 | ORACLE-BMC-31898 - Oracle Corporation | 57 | 1.1% | 39 | 44 | US |
 | AS402506 | ZENIX - Zenixcloud | 53 | 1.1% | 40 | 43 | US |
 | AS138995 | ANTBOX1-AS-AP - Antbox Networks Limited | 46 | 0.9% | 31 | 36 | HK |
-| AS16276 | OVH OVH SAS | 42 | 0.9% | 14 | 37 | FR |
-| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | 40 | 0.8% | 22 | 27 | HK |
+| AS16276 | OVH OVH SAS | 42 | 0.8% | 14 | 37 | FR |
+| AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | 41 | 0.8% | 22 | 27 | HK |
 | AS45753 | NETSEC-HK - Netsec Limited | 39 | 0.8% | 25 | 31 | HK |
 | AS139659 | LUCID-AS-AP - LUCIDACLOUD LIMITED | 38 | 0.8% | 29 | 29 | HK |
 | AS401696 | COGNETCLOUD - cognetcloud INC | 36 | 0.7% | 28 | 29 | US |
@@ -138,42 +138,42 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 | Country | IPs | % of all | Reported | Console |
 |---|---|---|---|---|
-| US | 1613 | 32.8% | 1230 | 1328 |
-| CN | 1174 | 23.9% | 561 | 993 |
-| HK | 793 | 16.1% | 541 | 669 |
-| CA | 295 | 6.0% | 269 | 67 |
+| US | 1619 | 32.6% | 1235 | 1328 |
+| CN | 1204 | 24.3% | 568 | 993 |
+| HK | 797 | 16.1% | 542 | 669 |
+| CA | 295 | 5.9% | 269 | 67 |
 | LT | 122 | 2.5% | 114 | 27 |
 | DE | 109 | 2.2% | 68 | 90 |
-| SG | 105 | 2.1% | 67 | 86 |
+| SG | 107 | 2.2% | 67 | 86 |
 | IT | 82 | 1.7% | 82 | 2 |
 | GB | 74 | 1.5% | 48 | 44 |
 | FR | 62 | 1.3% | 26 | 52 |
-| MY | 53 | 1.1% | 34 | 44 |
+| MY | 54 | 1.1% | 34 | 44 |
 | ?? | 45 | 0.9% | 0 | 0 |
-| NL | 44 | 0.9% | 9 | 41 |
+| NL | 45 | 0.9% | 9 | 41 |
 | CZ | 29 | 0.6% | 28 | 2 |
 | NZ | 24 | 0.5% | 15 | 21 |
 
 ## Ports and services (host rows)
 
-3798 hosts have port data from Shodan, Censys or Shodan host lookups.
+3808 hosts have port data from Shodan, Censys or Shodan host lookups.
 
 | Port | Hosts | % |
 |---|---|---|
-| 8787 | 2356 | 62.0% |
-| 443 | 952 | 25.1% |
-| 80 | 329 | 8.7% |
-| 8790 | 296 | 7.8% |
-| 8080 | 74 | 1.9% |
-| 8443 | 70 | 1.8% |
-| 22 | 62 | 1.6% |
-| 8888 | 25 | 0.7% |
+| 8787 | 2356 | 61.9% |
+| 443 | 955 | 25.1% |
+| 80 | 332 | 8.7% |
+| 8790 | 298 | 7.8% |
+| 8080 | 75 | 2.0% |
+| 8443 | 71 | 1.9% |
+| 22 | 69 | 1.8% |
+| 8888 | 26 | 0.7% |
+| 8081 | 20 | 0.5% |
 | 8789 | 20 | 0.5% |
-| 8081 | 19 | 0.5% |
+| 8090 | 19 | 0.5% |
 | 19000 | 19 | 0.5% |
 | 18800 | 19 | 0.5% |
 | 9443 | 18 | 0.5% |
-| 8090 | 18 | 0.5% |
 | 3000 | 16 | 0.4% |
 
 Most common port sets:
@@ -195,7 +195,7 @@ Most common port sets:
 
 ## Console brands (ARTEX and forks)
 
-Brand = the part of the HTML title before the separator. There are 65 distinct brands.
+Brand = the part of the HTML title before the separator. There are 66 distinct brands.
 
 | Title brand | Hosts | Also in vendor lists | Top ASN |
 |---|---|---|---|
@@ -209,11 +209,11 @@ Brand = the part of the HTML title before the separator. There are 65 distinct b
 | 观澜SEC | 6 | 4 | AS45753 |
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
-| TGSEC 社区专属版 | 4 | 0 | AS401701 |
+| TGSEC 社区专属版 | 4 | 0 | AS51167 |
 | LMTex | 3 | 0 | AS401701 |
 | ARTP | 2 | 2 | AS932 |
 | 鲲鹏渗透 | 2 | 1 | AS136907 |
-| Artex 远端实例 | 2 | 0 | AS42960 |
+| Artex 远端实例 | 2 | 0 | AS22439 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
 | 888 | 2 | 0 | AS62904 |
 | SHRIKE | 2 | 0 | AS4907 |
@@ -239,8 +239,8 @@ Pivot types:
 
 | Sources naming the IP | IPs |
 |---|---|
-| 1 | 688 |
-| 2 | 2524 |
+| 1 | 700 |
+| 2 | 2525 |
 | 3 | 60 |
 | 4 | 5 |
 | 5 | 5 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-995 of 4304 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 65, 2026-11: 266, 2026-12: 640
+1059 of 4368 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 88, 2026-11: 266, 2026-12: 681
 
 | Busiest dates | Indicators |
 |---|---|
@@ -289,9 +289,9 @@ Pairwise overlap of the top sources (IPs named by both):
 | sha256 | JFrog: ARTEX agent Hugging Face credential-stealer models | 7 |
 | sha256 | NemesIIS US-gov web-shell campaign | 5 |
 
-**File paths:** 140 in total. Style: bare 101, windows 28, unix_abs 11. Extensions: (none) 18, .sh 16, .txt 14, .exe 11, .html 9, .vbs 9, .py 8, .aspx 7. 27 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
+**File paths:** 142 in total. Style: bare 101, windows 30, unix_abs 11. Extensions: (none) 18, .sh 16, .txt 14, .exe 11, .html 9, .vbs 9, .py 8, .aspx 7. 27 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
-**Domains:** 35 in total. TLDs: .com 12, .cn 5, .io 3, .lol 2, .pro 2, .xyz 2, .site 1, .cc 1, .top 1, .cloud 1, .de 1, .link 1, .shop 1, .icu 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (4), trycloudflare.com (1).
+**Domains:** 36 in total. TLDs: .com 12, .cn 5, .io 4, .lol 2, .pro 2, .xyz 2, .site 1, .cc 1, .top 1, .cloud 1, .de 1, .link 1, .shop 1, .icu 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (4), trycloudflare.com (1).
 
 | Domain | TLD | Registrar (RDAP) | Created (RDAP) |
 |---|---|---|---|
@@ -320,6 +320,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | panel[.]effulgentgoods[.]shop | shop | GNAME.COM PTE. LTD. | 2026-06-11 |
 | panel[.]iouuhkcc[.]com | com | Gransy, s.r.o. | 2026-06-21 |
 | plains-roof-anybody-seasons[.]trycloudflare[.]com | com | Cloudflare, Inc. | 2018-07-07 |
+| previous-scene[.]metalseed[.]io | io | — | — |
 | roomsranked[.]com | com | NameCheap, Inc. | 2026-09-14 |
 | silverbullet[.]icu | icu | Gname.com Pte. Ltd. | 2026-10-12 |
 | sqlserver-sqlite[.]com | com | GoDaddy.com, LLC | 2026-09-10 |
@@ -331,17 +332,17 @@ Pairwise overlap of the top sources (IPs named by both):
 | xcai[.]pro | pro | — | — |
 | zeofast[.]cn | cn | — | — |
 
-**User agents (67):** self-identifying ARTEX/ARTX 40, other 13, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 89 of 126 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
+**User agents (71):** self-identifying ARTEX/ARTX 41, other 16, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 89 of 131 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
 
-**Exploited CVEs (25) by year:** 2017: 5, 2019: 2, 2020: 2, 2021: 2, 2022: 1, 2023: 1, 2024: 1, 2025: 3, 2026: 8.
+**Exploited CVEs (28) by year:** 2017: 5, 2019: 2, 2020: 2, 2021: 2, 2022: 2, 2023: 1, 2024: 1, 2025: 3, 2026: 10.
 
 **Email addresses (9) by domain:** gmail.com 3, divd.nl 1, example.com 1, example.local 1, nonexistent.tld 1, 127.0.0.1 1, upload.bit.nl 1. Most are probe or sign-up values, not operator identities.
 
 ## Reuse between confirmed infrastructure and console hosts
 
-- 24 of 237 confirmed/high reported IPs were themselves seen serving an ARTEX console.
-- 31 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
-- 58 of 146 ASNs carrying confirmed/high IPs also host ARTEX consoles.
+- 24 of 250 confirmed/high reported IPs were themselves seen serving an ARTEX console.
+- 33 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
+- 60 of 150 ASNs carrying confirmed/high IPs also host ARTEX consoles.
 
 | IP | ASN | Org | Sources |
 |---|---|---|---|

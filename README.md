@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-21
+**Last updated:** 2026-12-22
 
 ## Counts
 
@@ -15,15 +15,15 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 27 | 8 |
+| domain | 27 | 9 |
 | email | 9 | 0 |
-| exploited_cve | 25 | 0 |
-| file_path | 92 | 48 |
+| exploited_cve | 25 | 3 |
+| file_path | 92 | 50 |
 | git_commit | 8 | 0 |
 | github_repo | 5 | 0 |
-| http_header | 4 | 1 |
+| http_header | 9 | 1 |
 | ip_port | 4 | 4 |
-| ipv4 | 3282 | 113 |
+| ipv4 | 3295 | 144 |
 | ipv6 | 2 | 1 |
 | md5 | 4 | 0 |
 | mutex | 0 | 1 |
@@ -32,38 +32,38 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | scheduled_task | 3 | 8 |
 | sha1 | 4 | 9 |
 | sha256 | 390 | 31 |
-| string_marker | 77 | 29 |
+| string_marker | 77 | 33 |
 | tls_cert_cn | 1 | 1 |
 | url | 3 | 14 |
-| url_path | 8 | 1 |
-| user_agent | 64 | 3 |
+| url_path | 8 | 2 |
+| user_agent | 66 | 5 |
 | yara_rule | 4 | 0 |
-| host (Shodan/Censys pinned) | 3804 | — |
-| **Total** | **7833** | **275** |
+| host (Shodan/Censys pinned) | 3814 | — |
+| **Total** | **7863** | **319** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-21 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-22 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4915 |
-| Reported / console / both | 3282 / 3657 / 2135 |
-| /24s with ≥2 IPs | 459 (2433 IPs, 49.5%) |
+| Unique IPv4 (reported + console hosts) | 4959 |
+| Reported / console / both | 3295 / 3657 / 2135 |
+| /24s with ≥2 IPs | 463 (2442 IPs, 49.2%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
-| Top 10 ASNs' share | 48.6% |
-| Reported IPs named by ≥2 sources | 2594 |
-| Confirmed/high IPs also serving a console | 24 of 237 |
+| Top 10 ASNs' share | 48.7% |
+| Reported IPs named by ≥2 sources | 2595 |
+| Confirmed/high IPs also serving a console | 24 of 250 |
 
 **Top hosting ASNs**
 
 | ASN | Org | IPs | % |
 |---|---|---|---|
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 511 | 10.4% |
-| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.1% |
-| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.1% |
-| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 249 | 5.1% |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 534 | 10.8% |
+| AS54600 | PEG-SV - PEG TECH INC | 498 | 10.0% |
+| AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 251 | 5.1% |
+| AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.0% |
 | AS138415 | YANCYLIMITED-AS-HK - Yancy Limited | 246 | 5.0% |
 
 **Densest /24s**
@@ -79,8 +79,8 @@ Computed by `analyze.py` on 2026-12-21 from this repo's data. ASN data comes fro
 | 156.234.15.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 | 156.234.18.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 
-**Console brands:** ARTEX 2900, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2356), 443 (952), 80 (329), 8790 (296), 8080 (74).
-**User agents:** 40 of 67 self-identify as ARTEX/ARTX. **Exploited CVEs:** 25 spanning 2017–2026.
+**Console brands:** ARTEX 2900, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2356), 443 (955), 80 (332), 8790 (298), 8080 (75).
+**User agents:** 41 of 71 self-identify as ARTEX/ARTX. **Exploited CVEs:** 28 spanning 2017–2026.
 
 ## Files
 
@@ -128,7 +128,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 
 ## Key indicators (non-IP, non-hash)
 
-355 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+362 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -307,10 +307,15 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | github_repo | `adaptnova/ci-verify-1796825221` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | github_repo | `adaptnova/jcode` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | github_repo | `labc3/ci-verify-20261210` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
+| http_header | `cookie: artex_gate` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
+| http_header | `www-authenticate: artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
+| http_header | `x-artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | http_header | `X-ARTX-KEY` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header |
 | http_header | `X-K / X-Op / X-Exe / X-Args / X-Cmd / X-Sid / X-Dst (loader headers)` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
+| http_header | `x-marker: artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | http_header | `X-Marker: zn[a-z0-9]{8} \| zc[a-z0-9]{8}` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | http_header | `X-NemesIIS (8-hex value; set on successful injection)` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
+| http_header | `x-origin-served: artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | ip_port | `108.181.48.111:8000` | 2026-12-15 | [norforge.com](https://norforge.com/blog/camouflaged-artex) | confirmed: NorForge camouflaged ARTEX (Chinese-speaking financially motivated; gift cards + LLM access) [backup location] |
 | ip_port | `23.248.226.250:18099` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
 | ip_port | `23.248.226.250:8001` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
@@ -446,6 +451,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | user_agent | `ARTEX-worker/1.0` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/), [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/) | high: Datadog AWS ARTEX activity: ARTEX user agent seen in CloudTrail/S3 logs |
 | user_agent | `artex/0.3.16.1` | 2026-11-27 | [Terrace Networks](https://www.terracenetworks.com/blog/2026-11-23-artex-agent-traffic-indicators/) | confirmed: Terrace Networks sensor telemetry (Nov 3-23) - Ollama model list / model pull |
 | user_agent | `artex/1.0` | 2026-12-18 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/) | confirmed: AWS CIRT (Dec 18): naming/user-agent indicators from real-world ARTEX agent intrusions in AWS customer environments since Aug 2026 - HTTP user agent seen in requests to customer applications (ALB, CloudFront, web server logs) |
+| user_agent | `artexverify/` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | user_agent | `artx/1.0` | 2026-12-18 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/) | confirmed: AWS CIRT (Dec 18): naming/user-agent indicators from real-world ARTEX agent intrusions in AWS customer environments since Aug 2026 - HTTP user agent seen in requests to customer applications (ALB, CloudFront, web server logs) |
 | user_agent | `c211-gitprobe/1.0` | 2026-12-11 | [arcticwolf.com](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | confirmed: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 23-Nov 24 2026; backfill) |
 | user_agent | `c211-readonly-fp` | 2026-12-11 | [arcticwolf.com](https://arcticwolf.com/resources/blog/agentic-intrusions-in-the-wild/) | confirmed: Arctic Wolf: ARTEX-tagged infra/artifacts in agentic intrusions (Oct 23-Nov 24 2026; backfill) |
@@ -483,6 +489,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | user_agent | `python-requests/2.34.2` | 2026-12-15 | [Palo Alto Unit 42](https://raw.githubusercontent.com/PaloAltoNetworks/Unit42-timely-threat-intel/main/2026-12-15-ARTEX-use-in-CL-CRI-1331-activity.txt) | confirmed: Unit 42: ARTEX use tied to CL-CRI-1331 (Inception extortion brand), Dec 15 |
 | user_agent | `Python/3.14 aiohttp/3.14.3` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
 | user_agent | `rce` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
+| user_agent | `spa-api-recon` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | yara_rule | `ARTEX_Framework_CrossPlatform` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - experimental cross-platform YARA rule: PE or ELF header and all four build-invariant Go symbol strings |
 | yara_rule | `FOG0003_ZQAgent_backdoor` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | yara_rule | `FOG0003_ZQAgent_persistence_cron_root` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |

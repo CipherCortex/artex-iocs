@@ -26,6 +26,7 @@ artex-verify/1.0,self-identifying ARTEX/ARTX
 ARTEX-worker/1.0,self-identifying ARTEX/ARTX
 artex/0.3.16.1,self-identifying ARTEX/ARTX
 artex/1.0,self-identifying ARTEX/ARTX
+artexverify/,self-identifying ARTEX/ARTX
 artx/1.0,self-identifying ARTEX/ARTX
 c211-gitprobe/1.0,pentest/probe-themed
 c211-readonly-fp,other
@@ -66,3 +67,6 @@ PterodactylScan/2.0,other
 python-requests/2.34.2,other
 Python/3.14 aiohttp/3.14.3,other
 rce,other
+scopeweaver,other
+spa-api-recon,other
+webdir_download.py/1.0.0,other
