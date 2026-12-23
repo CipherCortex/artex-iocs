@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-22 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-23 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -15,18 +15,18 @@ Generated 2026-12-22 by `analyze.py` from `iocs.csv`. Every figure here is compu
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 addresses | 4959 |
+| Unique IPv4 addresses | 4962 |
 | Reported in public sources (not leads) | 3295 |
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
 | Both reported and console | 2135 (64.8% of reported) |
-| Leads only (source says suspected) | 144 |
+| Leads only (source says suspected) | 147 |
 | Reported with confirmed/high confidence | 250 |
 
-Indicator rows by type: host 3814, ipv4 3439, sha256 421, file_path 142, string_marker 110, user_agent 71, domain 36, exploited_cve 28, url 17, sha1 13, scheduled_task 11, http_header 10, url_path 10, email 9, git_commit 8, ip_port 8, github_repo 5, account 4, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
+Indicator rows by type: host 3814, ipv4 3442, sha256 421, file_path 142, string_marker 110, user_agent 71, domain 36, exploited_cve 28, url 17, sha1 13, scheduled_task 11, http_header 10, url_path 10, email 9, git_commit 8, ip_port 8, github_repo 5, account 4, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
-- 2980 distinct /24s. 463 hold 2 or more IPs, covering 2442 IPs (49.2%).
+- 2982 distinct /24s. 464 hold 2 or more IPs, covering 2444 IPs (49.3%).
 - 29 /24s hold 10 or more IPs, 1262 IPs in total. No /24 is fully populated; the densest holds 245 of 256 addresses.
 - 83 contiguous runs of 3 or more consecutive IPs cover 1237 IPs. The longest is 92.255.57.17–92.255.57.254 (238 addresses, SERVER-MANIA - B2 Net Solutions Inc.).
 
@@ -106,11 +106,11 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 ## Hosting: ASNs and countries
 
-508 ASNs in total. The top 10 hold 2415 IPs (48.7%).
+508 ASNs in total. The top 10 hold 2418 IPs (48.7%).
 
 | ASN | Org | IPs | % of all | Reported | Console | Top CC |
 |---|---|---|---|---|---|---|
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 534 | 10.8% | 60 | 489 | CN |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 537 | 10.8% | 60 | 489 | CN |
 | AS54600 | PEG-SV - PEG TECH INC | 498 | 10.0% | 495 | 498 | US |
 | AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 251 | 5.1% | 176 | 213 | CN |
 | AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.0% | 246 | 33 | CA |
@@ -139,7 +139,7 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 | Country | IPs | % of all | Reported | Console |
 |---|---|---|---|---|
 | US | 1619 | 32.6% | 1235 | 1328 |
-| CN | 1204 | 24.3% | 568 | 993 |
+| CN | 1207 | 24.3% | 568 | 993 |
 | HK | 797 | 16.1% | 542 | 669 |
 | CA | 295 | 5.9% | 269 | 67 |
 | LT | 122 | 2.5% | 114 | 27 |
@@ -147,7 +147,7 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 | SG | 107 | 2.2% | 67 | 86 |
 | IT | 82 | 1.7% | 82 | 2 |
 | GB | 74 | 1.5% | 48 | 44 |
-| FR | 62 | 1.3% | 26 | 52 |
+| FR | 62 | 1.2% | 26 | 52 |
 | MY | 54 | 1.1% | 34 | 44 |
 | ?? | 45 | 0.9% | 0 | 0 |
 | NL | 45 | 0.9% | 9 | 41 |
@@ -210,9 +210,9 @@ Brand = the part of the HTML title before the separator. There are 66 distinct b
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
 | TGSEC 社区专属版 | 4 | 0 | AS51167 |
-| LMTex | 3 | 0 | AS401701 |
+| LMTex | 3 | 0 | AS136188 |
 | ARTP | 2 | 2 | AS932 |
-| 鲲鹏渗透 | 2 | 1 | AS136907 |
+| 鲲鹏渗透 | 2 | 1 | AS36352 |
 | Artex 远端实例 | 2 | 0 | AS22439 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
 | 888 | 2 | 0 | AS62904 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-1059 of 4368 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 88, 2026-11: 266, 2026-12: 681
+1062 of 4371 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 88, 2026-11: 266, 2026-12: 684
 
 | Busiest dates | Indicators |
 |---|---|

@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-22
+**Last updated:** 2026-12-23
 
 ## Counts
 
@@ -23,7 +23,7 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | github_repo | 5 | 0 |
 | http_header | 9 | 1 |
 | ip_port | 4 | 4 |
-| ipv4 | 3295 | 144 |
+| ipv4 | 3295 | 147 |
 | ipv6 | 2 | 1 |
 | md5 | 4 | 0 |
 | mutex | 0 | 1 |
@@ -39,17 +39,17 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | user_agent | 66 | 5 |
 | yara_rule | 4 | 0 |
 | host (Shodan/Censys pinned) | 3814 | — |
-| **Total** | **7863** | **319** |
+| **Total** | **7863** | **322** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-22 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-23 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 4959 |
+| Unique IPv4 (reported + console hosts) | 4962 |
 | Reported / console / both | 3295 / 3657 / 2135 |
-| /24s with ≥2 IPs | 463 (2442 IPs, 49.2%) |
+| /24s with ≥2 IPs | 464 (2444 IPs, 49.3%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
 | Top 10 ASNs' share | 48.7% |
@@ -60,7 +60,7 @@ Computed by `analyze.py` on 2026-12-22 from this repo's data. ASN data comes fro
 
 | ASN | Org | IPs | % |
 |---|---|---|---|
-| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 534 | 10.8% |
+| AS132203 | TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue | 537 | 10.8% |
 | AS54600 | PEG-SV - PEG TECH INC | 498 | 10.0% |
 | AS45090 | TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited | 251 | 5.1% |
 | AS55286 | SERVER-MANIA - B2 Net Solutions Inc. | 250 | 5.0% |
