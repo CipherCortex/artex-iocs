@@ -43,6 +43,7 @@ ip,n_sources,sources,asn,org,console_pivot
 154.12.86.207,3,Censys ; Cisco Talos ; ReversingLabs,AS401696,COGNETCLOUD - cognetcloud INC,True
 178.16.54.129,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,AS6461,ZAYO-6461 - Zayo Bandwidth,False
 181.41.194.136,3,Censys ; Cisco Talos ; ReversingLabs,AS16276,OVH OVH SAS,True
+186.244.215.55,3,Cisco Talos ; ReversingLabs ; lupovis.io,AS402169,USCLOUD INC - Uscloud Inc,True
 187.15.88.186,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,AS212238,CDNEXT Datacamp Limited,False
 187.15.89.186,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,AS212238,CDNEXT Datacamp Limited,False
 187.15.90.217,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,AS212238,CDNEXT Datacamp Limited,False

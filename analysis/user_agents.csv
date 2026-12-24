@@ -28,6 +28,8 @@ artex/0.3.16.1,self-identifying ARTEX/ARTX
 artex/1.0,self-identifying ARTEX/ARTX
 artexverify/,self-identifying ARTEX/ARTX
 artx/1.0,self-identifying ARTEX/ARTX
+ARTX1384-whd-fp/1.0,self-identifying ARTEX/ARTX
+ArtxRecon/1.0,self-identifying ARTEX/ARTX
 c211-gitprobe/1.0,pentest/probe-themed
 c211-readonly-fp,other
 c211-sweep,other
@@ -37,6 +39,7 @@ graph-worker/1.0,other
 HTTPS-Evidence-Collector/1.0,other
 MinIO (recon),other
 Mozilla/5.0 (ARTEX),self-identifying ARTEX/ARTX
+Mozilla/5.0 (artex-i1086),self-identifying ARTEX/ARTX
 Mozilla/5.0 (artex-recon),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; a-verify-i4786),browser-like
 Mozilla/5.0 (compatible; ARTEX-F5-FP),self-identifying ARTEX/ARTX

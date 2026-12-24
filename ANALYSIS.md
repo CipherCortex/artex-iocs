@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-23 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-24 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -20,9 +20,9 @@ Generated 2026-12-23 by `analyze.py` from `iocs.csv`. Every figure here is compu
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
 | Both reported and console | 2135 (64.8% of reported) |
 | Leads only (source says suspected) | 147 |
-| Reported with confirmed/high confidence | 250 |
+| Reported with confirmed/high confidence | 251 |
 
-Indicator rows by type: host 3814, ipv4 3442, sha256 421, file_path 142, string_marker 110, user_agent 71, domain 36, exploited_cve 28, url 17, sha1 13, scheduled_task 11, http_header 10, url_path 10, email 9, git_commit 8, ip_port 8, github_repo 5, account 4, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
+Indicator rows by type: host 3814, ipv4 3442, sha256 421, file_path 142, string_marker 111, user_agent 74, domain 36, exploited_cve 29, url 17, sha1 13, scheduled_task 11, http_header 10, url_path 10, email 9, git_commit 8, ip_port 8, github_repo 5, account 4, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
@@ -161,12 +161,12 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 | Port | Hosts | % |
 |---|---|---|
 | 8787 | 2356 | 61.9% |
-| 443 | 955 | 25.1% |
+| 443 | 956 | 25.1% |
 | 80 | 332 | 8.7% |
 | 8790 | 298 | 7.8% |
-| 8080 | 75 | 2.0% |
+| 8080 | 76 | 2.0% |
 | 8443 | 71 | 1.9% |
-| 22 | 69 | 1.8% |
+| 22 | 70 | 1.8% |
 | 8888 | 26 | 0.7% |
 | 8081 | 20 | 0.5% |
 | 8789 | 20 | 0.5% |
@@ -180,7 +180,7 @@ Most common port sets:
 
 | Ports | Hosts |
 |---|---|
-| 8787 | 1912 |
+| 8787 | 1911 |
 | 443 | 814 |
 | 8787,8790 | 265 |
 | 80 | 170 |
@@ -209,13 +209,13 @@ Brand = the part of the HTML title before the separator. There are 66 distinct b
 | 观澜SEC | 6 | 4 | AS45753 |
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
-| TGSEC 社区专属版 | 4 | 0 | AS51167 |
-| LMTex | 3 | 0 | AS136188 |
+| TGSEC 社区专属版 | 4 | 0 | AS42960 |
+| LMTex | 3 | 0 | AS401701 |
 | ARTP | 2 | 2 | AS932 |
 | 鲲鹏渗透 | 2 | 1 | AS36352 |
-| Artex 远端实例 | 2 | 0 | AS22439 |
+| Artex 远端实例 | 2 | 0 | AS42960 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
-| 888 | 2 | 0 | AS62904 |
+| 888 | 2 | 0 | AS979 |
 | SHRIKE | 2 | 0 | AS4907 |
 | DARKIN | 2 | 0 | AS138995 |
 | Raidlex | 1 | 1 | AS138968 |
@@ -240,12 +240,12 @@ Pivot types:
 | Sources naming the IP | IPs |
 |---|---|
 | 1 | 700 |
-| 2 | 2525 |
-| 3 | 60 |
+| 2 | 2524 |
+| 3 | 61 |
 | 4 | 5 |
 | 5 | 5 |
 
-70 IPs are named by 3 or more sources (see `analysis/multi_source_ips.csv`).
+71 IPs are named by 3 or more sources (see `analysis/multi_source_ips.csv`).
 
 Pairwise overlap of the top sources (IPs named by both):
 
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-1062 of 4371 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 88, 2026-11: 266, 2026-12: 684
+1067 of 4376 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 88, 2026-11: 266, 2026-12: 689
 
 | Busiest dates | Indicators |
 |---|---|
@@ -332,16 +332,16 @@ Pairwise overlap of the top sources (IPs named by both):
 | xcai[.]pro | pro | — | — |
 | zeofast[.]cn | cn | — | — |
 
-**User agents (71):** self-identifying ARTEX/ARTX 41, other 16, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 89 of 131 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
+**User agents (74):** self-identifying ARTEX/ARTX 44, other 16, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 89 of 132 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
 
-**Exploited CVEs (28) by year:** 2017: 5, 2019: 2, 2020: 2, 2021: 2, 2022: 2, 2023: 1, 2024: 1, 2025: 3, 2026: 10.
+**Exploited CVEs (29) by year:** 2017: 5, 2019: 2, 2020: 2, 2021: 2, 2022: 2, 2023: 1, 2024: 1, 2025: 3, 2026: 11.
 
 **Email addresses (9) by domain:** gmail.com 3, divd.nl 1, example.com 1, example.local 1, nonexistent.tld 1, 127.0.0.1 1, upload.bit.nl 1. Most are probe or sign-up values, not operator identities.
 
 ## Reuse between confirmed infrastructure and console hosts
 
-- 24 of 250 confirmed/high reported IPs were themselves seen serving an ARTEX console.
-- 33 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
+- 25 of 251 confirmed/high reported IPs were themselves seen serving an ARTEX console.
+- 34 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
 - 60 of 150 ASNs carrying confirmed/high IPs also host ARTEX consoles.
 
 | IP | ASN | Org | Sources |
@@ -357,6 +357,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | 130[.]94[.]31[.]86 | AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | SentinelOne |
 | 130[.]94[.]40[.]86 | AS154177 | LIGHT4-AS-AP - LIGHT NODE LIMITED | atos.ai |
 | 15[.]235[.]160[.]67 | AS16276 | OVH OVH SAS | Cisco Talos, NYDFS alert, ReversingLabs |
+| 186[.]244[.]215[.]55 | AS402169 | USCLOUD INC - Uscloud Inc | Cisco Talos, ReversingLabs, lupovis.io |
 | 186[.]244[.]247[.]196 | AS400619 | AROSS-AS - AROSSCLOUD INC. | group-ib.com |
 | 192[.]236[.]172[.]197 | AS36352 | AS-COLOCROSSING - HostPapa | Check Point Research |
 | 192[.]238[.]246[.]157 | AS138995 | ANTBOX1-AS-AP - Antbox Networks Limited | Wiz Research |
