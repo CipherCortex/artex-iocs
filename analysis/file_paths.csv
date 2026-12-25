@@ -23,10 +23,15 @@ indicator,ext,style,canary_like
 /var/tmp/i95/i95rootsh,,unix,False
 acrobat_compat.dll,.dll,bare,False
 ajuda_login_evidence.py,.py,bare,False
+artex29282*.aspx,.aspx,bare,False
+artex4954-*,,bare,False
 artex_p2.aspx,.aspx,bare,False
 artex_sh.aspx,.aspx,bare,False
 artex_shell.py,.py,bare,False
 artex_t.aspx,.aspx,bare,False
+artexfa08e2e1.aspx,.aspx,bare,False
+artx877.aspx,.aspx,bare,False
+artx877s.aspx,.aspx,bare,False
 artx877v.ashx,.ashx,bare,False
 artx_s5.php,.php,bare,False
 avkiller_2d.zip,.zip,bare,False
@@ -50,6 +55,7 @@ C:\Windows\Temp\zc*.txt,.txt,windows,False
 C:\Windows\Temp\zcj_sam.hiv,.hiv,windows,False
 C:\Windows\Temp\zcj_sys.hiv,.hiv,windows,False
 C:\Windows\Temp\zcs.exe,.exe,windows,False
+calc-7d2f9a1c.php,.php,bare,False
 config_oegzvp.tmp,.tmp,bare,False
 d.exe,.exe,bare,False
 dbx.php,.php,bare,False

@@ -4,7 +4,7 @@ ip,n_sources,sources,asn,org,console_pivot
 144.172.64.99,5,FBI FLASH-20261113-001 ; Huntress ; Microsoft Threat Intelligence ; ReversingLabs ; Wiz Research,AS14956,ROUTERHOSTING - RouterHosting LLC,False
 199.19.95.66,5,Darktrace ; FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs ; flare.io,AS7040,NETMINDERS - Netminders Server Hosting,False
 85.11.167.52,5,Darktrace ; FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs ; flare.io,AS197170,TECHTIES-AS TechTies Inc.,False
-154.201.79.246,4,CrowdStrike ; FBI FLASH-20261113-001 ; ReversingLabs ; hunt.io,AS402506,ZENIX - Zenixcloud,False
+154.201.79.246,4,CrowdStrike ; FBI FLASH-20261113-001 ; ReversingLabs ; hunt.io,AS402506,ZENIX - Zenixcloud Inc,False
 199.19.95.67,4,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs ; flare.io,AS7040,NETMINDERS - Netminders Server Hosting,False
 199.19.95.68,4,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs ; flare.io,AS7040,NETMINDERS - Netminders Server Hosting,False
 31.77.229.35,4,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; NYDFS alert ; ReversingLabs,AS218877,GUARD Samuel Dierich,False
@@ -41,7 +41,7 @@ ip,n_sources,sources,asn,org,console_pivot
 134.122.163.240,3,Cisco Talos ; ReversingLabs ; Wiz Research,AS152194,CTGSERVERLIMITED-AS-AP - CTG Server Limited,False
 15.235.160.67,3,Cisco Talos ; NYDFS alert ; ReversingLabs,AS16276,OVH OVH SAS,True
 154.12.86.207,3,Censys ; Cisco Talos ; ReversingLabs,AS401696,COGNETCLOUD - cognetcloud INC,True
-178.16.54.129,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,AS6461,ZAYO-6461 - Zayo Bandwidth,False
+178.16.54.129,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,,,False
 181.41.194.136,3,Censys ; Cisco Talos ; ReversingLabs,AS16276,OVH OVH SAS,True
 186.244.215.55,3,Cisco Talos ; ReversingLabs ; lupovis.io,AS402169,USCLOUD INC - Uscloud Inc,True
 187.15.88.186,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,AS212238,CDNEXT Datacamp Limited,False
@@ -61,12 +61,12 @@ ip,n_sources,sources,asn,org,console_pivot
 23.248.226.250,3,ReversingLabs ; SentinelOne ; hunt.io,AS138415,YANCYLIMITED-AS-HK - Yancy Limited,False
 23.248.249.90,3,CrowdStrike ; FBI FLASH-20261113-001 ; ReversingLabs,AS138415,YANCYLIMITED-AS-HK - Yancy Limited,False
 45.145.228.25,3,Cisco Talos ; Datadog Security Labs ; ReversingLabs,AS139659,LUCID-AS-AP - LUCIDACLOUD LIMITED,True
-45.199.130.245,3,NYDFS alert ; ReversingLabs ; Wiz Research,,,True
+45.199.130.245,3,NYDFS alert ; ReversingLabs ; Wiz Research,AS54801,ZILLION-NETWORK - Zillion Network Inc.,True
 45.87.53.10,3,Censys ; Cisco Talos ; ReversingLabs,AS142637,SRFX-AS-AP - STAR FAX GROUP PTE LTD,False
 45.87.53.14,3,Censys ; Cisco Talos ; ReversingLabs,AS142637,SRFX-AS-AP - STAR FAX GROUP PTE LTD,False
 45.87.53.3,3,Censys ; Cisco Talos ; ReversingLabs,AS142637,SRFX-AS-AP - STAR FAX GROUP PTE LTD,False
 45.87.53.4,3,Censys ; Cisco Talos ; ReversingLabs,AS142637,SRFX-AS-AP - STAR FAX GROUP PTE LTD,True
 45.87.53.6,3,Censys ; Cisco Talos ; ReversingLabs,AS142637,SRFX-AS-AP - STAR FAX GROUP PTE LTD,False
-82.158.88.233,3,Cisco Talos ; Datadog Security Labs ; ReversingLabs,AS402506,ZENIX - Zenixcloud,False
+82.158.88.233,3,Cisco Talos ; Datadog Security Labs ; ReversingLabs,AS402506,ZENIX - Zenixcloud Inc,False
 85.11.168.45,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,AS207144,BG-SOFCOMPANY-AS SOFCOMPANY Ltd,False
-91.92.240.238,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,AS6461,ZAYO-6461 - Zayo Bandwidth,False
+91.92.240.238,3,FBI FLASH-20261113-001 ; Microsoft Threat Intelligence ; ReversingLabs,,,False

@@ -31,6 +31,7 @@ sqlserver-sqlite.com,sqlserver-sqlite.com,com,False,"GoDaddy.com, LLC",2026-09-1
 staging.artex.lol,artex.lol,lol,True,Porkbun LLC,2026-10-13,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 t4u64s.dnslog.cn,dnslog.cn,cn,False,,,Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API
 u6ud2s.dnslog.cn,dnslog.cn,cn,False,,,ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot
+us.1024proxy.io:3000,1024proxy.io:3000,io:3000,False,,,"SOCRadar STRU (Dec 24): five exposed ARTEX operator servers, campaigns"
 vip.aipro.love,aipro.love,love,False,Alibaba Cloud Computing Ltd.,2025-10-17,JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - o
 www.ddduuuppp.com,ddduuuppp.com,com,False,"GoDaddy.com, LLC",2026-03-02,VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations
 xcai.pro,xcai.pro,pro,False,,,South Korea Finance (Unattributed/TAG-217) ; FBI FLASH-20261113-001 Co

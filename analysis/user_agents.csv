@@ -11,6 +11,7 @@ artex-egress-probe/1.0,self-identifying ARTEX/ARTX
 artex-enrich/*,self-identifying ARTEX/ARTX
 artex-enrich/1.0,self-identifying ARTEX/ARTX
 ARTEX-FastLane/1.0,self-identifying ARTEX/ARTX
+artex-fofa-skill/1.0,self-identifying ARTEX/ARTX
 artex-i21861-canary,self-identifying ARTEX/ARTX
 artex-judge-r121,self-identifying ARTEX/ARTX
 ARTEX-Nuclei-Fingerprint/1.0,self-identifying ARTEX/ARTX
@@ -20,6 +21,7 @@ artex-readonly/1.0,self-identifying ARTEX/ARTX
 artex-recon/1.0,self-identifying ARTEX/ARTX
 artex-ro-probe/1.0,self-identifying ARTEX/ARTX
 artex-security-test/1.0,self-identifying ARTEX/ARTX
+artex-shodan-skill/1.0,self-identifying ARTEX/ARTX
 artex-sni-scan,self-identifying ARTEX/ARTX
 artex-spawn/1,self-identifying ARTEX/ARTX
 artex-verify/1.0,self-identifying ARTEX/ARTX
