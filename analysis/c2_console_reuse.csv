@@ -24,6 +24,7 @@ ip_or_block,kind,asn,org,sources
 45.148.10.183,confirmed/high reported IP that also serves an ARTEX console,AS48090,DMZHOST TECHOFF SRV LIMITED,arcticwolf.com
 45.199.130.245,confirmed/high reported IP that also serves an ARTEX console,AS54801,ZILLION-NETWORK - Zillion Network Inc.,NYDFS alert ; ReversingLabs ; Wiz Research
 45.95.42.53,confirmed/high reported IP that also serves an ARTEX console,AS60117,HS Host Sailor Ltd,NYDFS alert
+66.42.81.86,confirmed/high reported IP that also serves an ARTEX console,AS20473,"AS-VULTR - The Constant Company, LLC",VulnCheck
 80.82.65.22,confirmed/high reported IP that also serves an ARTEX console,AS202425,INT-NETWORK IP Volume inc,arcticwolf.com
 102.220.162.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS197769,VPSDEDICATED-AS VPS Dedicated LLC,
 103.122.245.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS152918,LNL-AS-AP - Liberally Network LLC,
@@ -41,6 +42,7 @@ ip_or_block,kind,asn,org,sources
 179.43.140.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS51852,PLI-AS Private Layer INC,
 186.244.215.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS402169,USCLOUD INC - Uscloud Inc,
 186.244.247.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS400619,AROSS-AS - AROSSCLOUD INC.,
+191.217.210.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS210457,KYONIX Kyonix Networks Limited,
 192.236.172.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS36352,AS-COLOCROSSING - HostPapa,
 192.238.246.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS138995,ANTBOX1-AS-AP - Antbox Networks Limited,
 198.44.123.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS36352,AS-COLOCROSSING - HostPapa,
@@ -57,6 +59,7 @@ ip_or_block,kind,asn,org,sources
 45.199.130.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS54801,ZILLION-NETWORK - Zillion Network Inc.,
 45.61.137.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS399629,BLNWX - BL Networks,
 45.95.42.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS60117,HS Host Sailor Ltd,
+66.42.81.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS20473,"AS-VULTR - The Constant Company, LLC",
 80.82.65.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS202425,INT-NETWORK IP Volume inc,
 85.11.167.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS197170,TECHTIES-AS TechTies Inc.,
 91.224.92.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS209605,hostbaltic UAB Host Baltic,

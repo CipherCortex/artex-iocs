@@ -8,8 +8,10 @@ artex.noog2infra.site,noog2infra.site,site,True,"NameCheap, Inc.",2026-08-04,Eye
 artex.ok7777.eu.cc,ok7777.eu.cc,cc,True,,,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 artex.tokena2b.top,tokena2b.top,top,True,"NameSilo,LLC",2026-08-10,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
 artxdiag20261106artx.3vd1og.dnslog.cn,dnslog.cn,cn,True,,,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
+b19b4c30946b.dnslog.cn,dnslog.cn,cn,False,,,Etugen IOC list: out-of-band interaction domain seen in worker probes
 bloonspace.com,bloonspace.com,com,False,Porkbun LLC,2026-01-16,FOG0003 ZQAgent backdoor via ARTEX (NVISO)
 cldbase.us-west-1.rumble.cloud,rumble.cloud,cloud,False,Tucows Domains Inc.,2021-08-28,JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - o
+dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast.pro,oast.pro,pro,False,,,Etugen IOC list: out-of-band interaction domain seen in worker probes
 deutz-diagnose.de,deutz-diagnose.de,de,False,,,DEUTZ SerDia updater supply chain (Microsoft: AOF potentially ARTEX-de
 direct.xcai.pro,xcai.pro,pro,False,,,ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot
 euploading.com,euploading.com,com,False,"NameSilo, LLC",2006-06-25,NYDFS ARTEX industry alert (2026-11-21)
@@ -29,6 +31,7 @@ roomsranked.com,roomsranked.com,com,False,"NameCheap, Inc.",2026-09-14,NYDFS ART
 silverbullet.icu,silverbullet.icu,icu,False,Gname.com Pte. Ltd.,2026-10-12,Chainstack incident (Oct 26-Nov 2): victim-attributed ARTEX intrusion 
 sqlserver-sqlite.com,sqlserver-sqlite.com,com,False,"GoDaddy.com, LLC",2026-09-10,VAPOR PANDA (BLOODALCHEMY) ; Darktrace three ARTEX investigations
 staging.artex.lol,artex.lol,lol,True,Porkbun LLC,2026-10-13,Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce fir
+sync.microsoftupdateonline.com,microsoftupdateonline.com,com,False,,,BI.ZONE (Dec 25): NemesIIS activity against Russian companies; technic
 t4u64s.dnslog.cn,dnslog.cn,cn,False,,,Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API
 u6ud2s.dnslog.cn,dnslog.cn,cn,False,,,ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot
 us.1024proxy.io:3000,1024proxy.io:3000,io:3000,False,,,"SOCRadar STRU (Dec 24): five exposed ARTEX operator servers, campaigns"

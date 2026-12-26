@@ -1,4 +1,5 @@
 user_agent,family
+(compatible; artx-security),self-identifying ARTEX/ARTX
 admin-probe/1.0,pentest/probe-themed
 artex-agent,self-identifying ARTEX/ARTX
 ARTEX-Assessment/1.0,self-identifying ARTEX/ARTX
@@ -28,6 +29,7 @@ artex-verify/1.0,self-identifying ARTEX/ARTX
 ARTEX-worker/1.0,self-identifying ARTEX/ARTX
 artex/0.3.16.1,self-identifying ARTEX/ARTX
 artex/1.0,self-identifying ARTEX/ARTX
+ArtexFleet-Recon/1.0,self-identifying ARTEX/ARTX
 artexverify/,self-identifying ARTEX/ARTX
 artx/1.0,self-identifying ARTEX/ARTX
 ARTX1384-whd-fp/1.0,self-identifying ARTEX/ARTX
@@ -57,6 +59,7 @@ Mozilla/5.0 (spa-api-recon spider),browser-like
 Mozilla/5.0 (spa-api-recon),browser-like
 "Mozilla/5.0 (Windows NT 10.0; Win64; x64) [exact, nothing after; web-shell caller]",browser-like
 Mozilla/5.0 (Windows NT 10.0; Win64; x64) ARTeX-authorized-pentest,self-identifying ARTEX/ARTX
+Mozilla/5.0 (X11; Linux x86_64) artex-i28722,self-identifying ARTEX/ARTX
 Mozilla/5.0 (X11; Linux x86_64) artex-verify/1.0,self-identifying ARTEX/ARTX
 Mozilla/5.0 (X11; Linux x86_64; rv:38.0) Gecko/20100101 Firefox/38.0,browser-like
 Mozilla/5.0 ARTeX,self-identifying ARTEX/ARTX

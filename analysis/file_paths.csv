@@ -1,5 +1,6 @@
 indicator,ext,style,canary_like
 %APPDATA%\Microsoft\EdgeUpdate\winsvc.exe,.exe,windows,False
+%ProgramData%\OneDriveSyncCore\,,windows,False
 %TEMP%\artex_*.b64,.b64,windows,False
 %TEMP%\drv[0-9]{4}.log,.log,windows,False
 %TEMP%\mrsx.log,.log,windows,False
@@ -10,12 +11,19 @@ indicator,ext,style,canary_like
 *.q7x (hidden web-shell),.q7x (hidden web-shell),bare,False
 .artex17537_sh,,bare,False
 .artex<n>,,bare,False
+/app/.artex_id,,unix,False
 /app/artex,,unix,False
 /app/data/tasks/<task>/i<intent>/raw/,,unix,False
+/artex_data/data/egress-audit/,,unix,False
+/artex_data/data/transcripts/,,unix,False
+/artex_data/tools/cloudflare_bypass/,,unix,False
+/artex_skills/,,unix,False
 /etc/artx-ngx-node.sh,.sh,unix,False
 /etc/cron.d/artx-ngx,,unix,False
 /etc/zammad/conf.d/contrib95,,unix,False
+/geoserver/www/artx6isgnfcgl6.txt,.txt,unix,False
 /opt/zammad/.i95r,,unix,False
+/tmp/artx_created_$N,,unix,False
 /tmp/EXECUTED_NOEXFIL,,unix,False
 /tmp/zqa/systemd-timesyncd,,unix,False
 /tmp/zz*.jsp,.jsp,unix,True
@@ -35,6 +43,7 @@ artx877s.aspx,.aspx,bare,False
 artx877v.ashx,.ashx,bare,False
 artx_s5.php,.php,bare,False
 avkiller_2d.zip,.zip,bare,False
+business_corp_164k.txt,.txt,bare,False
 C:\i1027_add.txt,.txt,windows,False
 C:\ProgramData\artx5v\,,windows,False
 C:\ProgramData\MsEdge4435\UD8.dll,.dll,windows,False
@@ -61,6 +70,7 @@ d.exe,.exe,bare,False
 dbx.php,.php,bare,False
 Exploit.class,.class,bare,False
 focus2.sh,.sh,bare,False
+fresh_dec05_filtered.txt,.txt,bare,False
 g<10 hex>.aspx (hidden web-shell ~1.5 KB),.5 KB),bare,False
 graphics-hook-filter64.dll,.dll,bare,False
 graphics-hook_config.bin,.bin,bare,False
@@ -70,6 +80,18 @@ grw_entry_sakura.yml,.yml,bare,False
 grw_pku3_done.txt,.txt,bare,False
 grw_reuse_pku.yml,.yml,bare,False
 grw_reuse_sakura.yml,.yml,bare,False
+HealthModule.cs,.cs,bare,False
+heli_export_stats.json,.json,bare,False
+heli_OP_TICKET.csv,.csv,bare,False
+heli_summary.csv,.csv,bare,False
+hk_tickets_passengers.csv,.csv,bare,False
+hk_tickets_passengers_with_phone.csv,.csv,bare,False
+hk_tickets_table.xlsx,.xlsx,bare,False
+hk_unflown_funnel.json,.json,bare,False
+hk_unflown_passengers_5cols.csv,.csv,bare,False
+hk_unflown_passengers_5cols.jsonl,.jsonl,bare,False
+hk_unflown_passengers_5cols.xlsx,.xlsx,bare,False
+hk_unflown_passengers_5cols_phone_sources.csv,.csv,bare,False
 i12920_pg_hunt.py,.py,bare,False
 i13129_bytea_scan.sh,.sh,bare,False
 i13129_pgdump.sh,.sh,bare,False
@@ -87,11 +109,16 @@ i13940pwn.jar,.jar,bare,False
 i760sniff.txt,.txt,bare,False
 i95_root_payload.sh,.sh,bare,False
 i<N>_<label>.<ext>,.<ext>,bare,False
+invoices_pii.jsonl,.jsonl,bare,False
+invoices_pii_sixcols.csv,.csv,bare,False
 laravel_probe.sh,.sh,bare,False
+Microsoft.Web.Deployment.Health.dll,.dll,bare,False
 Microsoft\EdgeUpdate\ewzio2zs\ths75esvc.exe,.exe,windows,False
 msdtc.exe,.exe,bare,False
 nonexistent-i3185,,bare,True
 Notexist-xyz,,bare,True
+passenger_level.jsonl,.jsonl,bare,False
+phase2lite.ps1,.ps1,bare,False
 poc-read-test.txt,.txt,bare,False
 poc.html,.html,bare,False
 poc183.html,.html,bare,False
@@ -100,6 +127,7 @@ poc_v3.py,.py,bare,False
 poc_waf.py,.py,bare,False
 pwn.aspx,.aspx,bare,False
 pwn.html,.html,bare,False
+q4539_*.sql,.sql,bare,False
 qs4.html,.html,bare,False
 qz3n8.aspx,.aspx,bare,False
 relay.php,.php,bare,False
@@ -112,6 +140,8 @@ sh.aspx,.aspx,bare,False
 shell.aspx,.aspx,bare,False
 shell.html,.html,bare,False
 shell2.html,.html,bare,False
+smtp_hits_verified.txt,.txt,bare,False
+sqlq.exe,.exe,bare,False
 srv.exe,.exe,bare,False
 ssrf-test.txt,.txt,bare,False
 sysout4400.txt,.txt,bare,False
