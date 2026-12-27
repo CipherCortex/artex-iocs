@@ -61,5 +61,6 @@ ip_or_block,kind,asn,org,sources
 45.95.42.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS60117,HS Host Sailor Ltd,
 66.42.81.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS20473,"AS-VULTR - The Constant Company, LLC",
 80.82.65.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS202425,INT-NETWORK IP Volume inc,
+82.158.193.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS43180,TRUNKNETWORKS-AS Trunk Networks LTD,
 85.11.167.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS197170,TECHTIES-AS TechTies Inc.,
 91.224.92.0/24,shared /24: confirmed/high reported IP(s) + console host(s),AS209605,hostbaltic UAB Host Baltic,

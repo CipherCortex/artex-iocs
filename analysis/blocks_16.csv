@@ -40,12 +40,12 @@ block,ips,reported,console_pivot,asn,org,cc
 43.128.0.0/16,16,0,16,AS132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",CN
 186.241.0.0/16,15,9,14,AS400619,ZONT-LLC - Zont LLC,US
 192.238.0.0/16,15,8,12,AS138995,ANTBOX1-AS-AP - Antbox Networks Limited,HK
+82.158.0.0/16,15,9,13,AS402506,TRUNKNETWORKS-AS Trunk Networks LTD,SC
 124.222.0.0/16,14,7,11,AS45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,CN
 156.254.0.0/16,14,2,14,AS142286,CLOUDIE-AS-AP - Cloudie Limited,HK
 186.240.0.0/16,14,5,13,AS4907,BGPNETPTELTD-AS-AP - BGPNET PTE. LTD.,SG
 43.135.0.0/16,14,1,7,AS132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",CN
 43.155.0.0/16,14,4,14,AS132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",CN
-82.158.0.0/16,14,8,13,AS402506,ZENIX - Zenixcloud Inc,US
 154.201.0.0/16,13,9,9,AS401696,COGNETCLOUD - cognetcloud INC,US
 85.137.0.0/16,13,8,11,AS401701,COGNETCLOUD-2 - cognetcloud INC,US
 161.120.0.0/16,13,0,13,AS132203,"TENCENT-NET-AP-CN - Tencent Building, Kejizhongyi Avenue",CN
@@ -167,6 +167,7 @@ block,ips,reported,console_pivot,asn,org,cc
 150.158.0.0/16,5,4,5,AS45090,TENCENT-NET-AP - Shenzhen Tencent Computer Systems Company Limited,CN
 154.94.0.0/16,5,2,4,AS401701,COGNETCLOUD-2 - cognetcloud INC,US
 155.103.0.0/16,5,4,4,AS42960,VH-GLOBAL - VH Global Limited,HK
+157.22.0.0/16,5,5,0,AS213954,GTS-AS Global Transit Systems LLC,US
 161.33.0.0/16,5,4,4,AS31898,ORACLE-BMC-31898 - Oracle Corporation,US
 166.88.0.0/16,5,3,5,AS153656,EVOXTSDNBHD-AS-AP - Evoxt Sdn. Bhd.,MY
 167.104.0.0/16,5,3,3,AS43969,PRINODE Prinode AB,SE
@@ -188,6 +189,7 @@ block,ips,reported,console_pivot,asn,org,cc
 45.153.0.0/16,5,5,1,AS197170,AKTON-AS Akton d.o.o.,SI
 45.192.0.0/16,5,3,4,AS401701,COGNETCLOUD-2 - cognetcloud INC,US
 45.197.0.0/16,5,4,3,AS54801,ZILLION-NETWORK - Zillion Network Inc.,US
+45.61.0.0/16,5,4,3,AS399629,BLNWX - BL Networks,US
 45.77.0.0/16,5,4,5,AS20473,"AS-VULTR - The Constant Company, LLC",US
 45.87.0.0/16,5,5,1,AS142637,SRFX-AS-AP - STAR FAX GROUP PTE LTD,HK
 47.237.0.0/16,5,3,5,AS45102,"ALIBABA-CN-NET - Alibaba (US) Technology Co., Ltd.",CN

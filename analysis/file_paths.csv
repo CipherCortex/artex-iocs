@@ -117,6 +117,7 @@ Microsoft\EdgeUpdate\ewzio2zs\ths75esvc.exe,.exe,windows,False
 msdtc.exe,.exe,bare,False
 nonexistent-i3185,,bare,True
 Notexist-xyz,,bare,True
+opt/websehll2/artex.php,.php,bare,False
 passenger_level.jsonl,.jsonl,bare,False
 phase2lite.ps1,.ps1,bare,False
 poc-read-test.txt,.txt,bare,False

@@ -5,6 +5,7 @@ artex-agent,self-identifying ARTEX/ARTX
 ARTEX-Assessment/1.0,self-identifying ARTEX/ARTX
 artex-audit/1.0,self-identifying ARTEX/ARTX
 artex-auth-pentest,self-identifying ARTEX/ARTX
+artex-chain-dial/1.0,self-identifying ARTEX/ARTX
 artex-ctrl-,self-identifying ARTEX/ARTX
 ARTEX-CVE2026-133968,self-identifying ARTEX/ARTX
 artex-doris,self-identifying ARTEX/ARTX
@@ -12,6 +13,7 @@ artex-egress-probe/1.0,self-identifying ARTEX/ARTX
 artex-enrich/*,self-identifying ARTEX/ARTX
 artex-enrich/1.0,self-identifying ARTEX/ARTX
 ARTEX-FastLane/1.0,self-identifying ARTEX/ARTX
+artex-fc-http/1.0,self-identifying ARTEX/ARTX
 artex-fofa-skill/1.0,self-identifying ARTEX/ARTX
 artex-i21861-canary,self-identifying ARTEX/ARTX
 artex-judge-r121,self-identifying ARTEX/ARTX
@@ -50,8 +52,10 @@ Mozilla/5.0 (compatible; ARTEX-F5-FP),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; artex-fp/1.0),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; artex-probe/1.0),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; ARTEX-Recon),self-identifying ARTEX/ARTX
+Mozilla/5.0 (compatible; artex-recon/1.0),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; ARTEX-Subfinder-MCP/1.0),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; ArtExVerify/1.0),self-identifying ARTEX/ARTX
+Mozilla/5.0 (compatible; artx),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; artx-probe),self-identifying ARTEX/ARTX
 Mozilla/5.0 (compatible; authorized-pentest/bitrise-readonly),pentest/probe-themed
 Mozilla/5.0 (compatible; pathscan/1.0),browser-like
