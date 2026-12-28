@@ -1,6 +1,6 @@
 {
  "generated": "2026-12-28",
- "count": 8408,
+ "count": 8407,
  "iocs": [
   {
    "type": "account",
@@ -201,16 +201,6 @@
    "confidence": "suspected",
    "notes": "Accenture APEX US financial-sector intrusion (ScopeWeaver/Wartex ARTEX-derived console)",
    "added": "2026-12-01"
-  },
-  {
-   "type": "domain",
-   "indicator": "api.experientiallabs.ai",
-   "first_reported": "2026-12-09",
-   "source_url": "https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/",
-   "source_name": "Etugen",
-   "confidence": "suspected",
-   "notes": "Etugen: third-party uncensored-LLM inference API (deepseek-v4.1-flash-uncensored) configured in ARTEX; dual-use third-party service",
-   "added": "2026-12-28"
   },
   {
    "type": "domain",

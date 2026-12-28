@@ -4352,7 +4352,7 @@ Last updated: 2026-12-28. Network indicators are defanged; raw values are in [io
 | yara_rule | `FOG0003_ZQAgent_persistence_cron_root` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | yara_rule | `FOG0003_ZQAgent_persistence_service` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 
-## Unconfirmed leads (344)
+## Unconfirmed leads (343)
 
 Labelled as suspected by the reporting source. Do not block on these alone.
 
@@ -4362,7 +4362,6 @@ Labelled as suspected by the reporting source. Do not block on these alone.
 | cidr | `102.220.160[.]0/22` | 2026-08-27 | [Exaforce](https://www.exaforce.com/blogs/silent-claimant-artex-aws-data-exfiltration) | suspected: SILENT CLAIMANT (EXA-2026-001) |
 | domain | `179.43.175.22.nip[.]io` | 2026-12-10 | [cynet.com](https://www.cynet.com/blog/beyond-recon-what-cynet-telemetry-reveals-about-nemesiis-cve-2026-142748-ransomware-staging-artex-fleet-and-active-post-exploitation/ ; https://blackpointcyber.com/blog/nemesiis-exploitation-attempts-and-asp-net-machine-key-target/) | suspected: NemesIIS ARTEX-FLEET / FleetAgent V8 (Cynet+Blackpoint, suspected ARTEX) |
 | domain | `213.111.150.229.nip[.]io` | 2026-12-14 | [accenture.github.io](https://accenture.github.io/cyber-intelligence/artex-intrusion/) | suspected: Accenture APEX US financial-sector intrusion (ScopeWeaver/Wartex ARTEX-derived console) |
-| domain | `api.experientiallabs[.]ai` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | suspected: Etugen: third-party uncensored-LLM inference API (deepseek-v4.1-flash-uncensored) configured in ARTEX; dual-use third-party service |
 | domain | `deutz-diagnose[.]de` | 2026-12-15 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | suspected: DEUTZ SerDia updater supply chain (Microsoft: AOF potentially ARTEX-derived, lower confidence) [domain also hosts legit update service] |
 | domain | `internet-money[.]xyz` | 2026-12-02 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/01/threat-actors-use-ai-assisted-framework-to-target-linux-systems-cyberstrike/) | suspected: Microsoft ISP Linux intrusion (CyberStrikeAI console, later swapped to modified ARTEX 'Hounded') - console domain |
 | domain | `ns1.api-msft[.]link` | 2026-12-06 | [x.com](https://x.com/akaclandestine/status/2129304301818593506) | suspected: Banco do Brasil/BR fintech targeting via exposed ARTEX open dir 45.38.20.248 (researcher @akaclandestine, Hunt.io AttackCapture) - C2 domain |

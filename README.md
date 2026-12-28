@@ -15,7 +15,7 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 30 | 11 |
+| domain | 30 | 10 |
 | email | 9 | 0 |
 | exploited_cve | 39 | 4 |
 | file_path | 125 | 54 |
@@ -39,7 +39,7 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | user_agent | 78 | 5 |
 | yara_rule | 4 | 0 |
 | host (Shodan/Censys pinned) | 3839 | — |
-| **Total** | **8064** | **344** |
+| **Total** | **8064** | **343** |
 
 ## Analysis
 
