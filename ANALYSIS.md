@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-27 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-28 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -15,18 +15,18 @@ Generated 2026-12-27 by `analyze.py` from `iocs.csv`. Every figure here is compu
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 addresses | 5031 |
-| Reported in public sources (not leads) | 3358 |
+| Unique IPv4 addresses | 5032 |
+| Reported in public sources (not leads) | 3359 |
 | Seen serving an ARTEX/fork console (pivot) | 3657 |
 | Both reported and console | 2137 (63.6% of reported) |
 | Leads only (source says suspected) | 155 |
-| Reported with confirmed/high confidence | 314 |
+| Reported with confirmed/high confidence | 315 |
 
-Indicator rows by type: host 3839, ipv4 3513, sha256 431, file_path 179, string_marker 141, user_agent 83, exploited_cve 42, domain 40, url 19, url_path 15, scheduled_task 13, sha1 13, http_header 12, account 9, email 9, git_commit 8, ip_port 8, github_repo 5, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
+Indicator rows by type: host 3839, ipv4 3514, sha256 431, file_path 179, string_marker 141, user_agent 83, exploited_cve 43, domain 41, url 19, url_path 15, scheduled_task 13, sha1 13, http_header 12, account 9, email 9, git_commit 8, ip_port 8, github_repo 5, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
-- 3044 distinct /24s. 469 hold 2 or more IPs, covering 2456 IPs (48.8%).
+- 3045 distinct /24s. 469 hold 2 or more IPs, covering 2456 IPs (48.8%).
 - 29 /24s hold 10 or more IPs, 1262 IPs in total. No /24 is fully populated; the densest holds 245 of 256 addresses.
 - 83 contiguous runs of 3 or more consecutive IPs cover 1237 IPs. The longest is 92.255.57.17–92.255.57.254 (238 addresses, SERVER-MANIA - B2 Net Solutions Inc.).
 
@@ -106,7 +106,7 @@ Run lengths (≥3 IPs): 5 IPs ×23, 3 IPs ×23, 29 IPs ×16, 4 IPs ×9, 6 IPs ×
 
 ## Hosting: ASNs and countries
 
-515 ASNs in total. The top 10 hold 2442 IPs (48.5%).
+516 ASNs in total. The top 10 hold 2442 IPs (48.5%).
 
 | ASN | Org | IPs | % of all | Reported | Console | Top CC |
 |---|---|---|---|---|---|---|
@@ -212,10 +212,10 @@ Brand = the part of the HTML title before the separator. There are 66 distinct b
 | TGSEC 社区专属版 | 4 | 0 | AS51167 |
 | LMTex | 3 | 0 | AS62468 |
 | ARTP | 2 | 2 | AS932 |
-| 鲲鹏渗透 | 2 | 1 | AS36352 |
-| Artex 远端实例 | 2 | 0 | AS22439 |
+| 鲲鹏渗透 | 2 | 1 | AS136907 |
+| Artex 远端实例 | 2 | 0 | AS42960 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
-| 888 | 2 | 0 | AS979 |
+| 888 | 2 | 0 | AS62904 |
 | SHRIKE | 2 | 0 | AS4907 |
 | DARKIN | 2 | 0 | AS138995 |
 | Raidlex | 1 | 1 | AS138968 |
@@ -239,7 +239,7 @@ Pivot types:
 
 | Sources naming the IP | IPs |
 |---|---|
-| 1 | 760 |
+| 1 | 761 |
 | 2 | 2527 |
 | 3 | 61 |
 | 4 | 5 |
@@ -255,14 +255,14 @@ Pairwise overlap of the top sources (IPs named by both):
 | Cisco Talos | 2546 | 2546 | 0 | 0 | 0 | 20 | 3 | 0 |
 | FBI FLASH-20261113-001 | 24 | 0 | 126 | 0 | 0 | 0 | 1 | 14 |
 | VulnCheck | 0 | 0 | 0 | 34 | 0 | 0 | 0 | 0 |
-| James Brine | 0 | 0 | 0 | 0 | 22 | 0 | 0 | 0 |
+| James Brine | 0 | 0 | 0 | 0 | 23 | 0 | 0 | 0 |
 | Censys | 20 | 20 | 0 | 0 | 0 | 20 | 0 | 0 |
 | NYDFS alert | 6 | 3 | 1 | 0 | 0 | 0 | 20 | 1 |
 | Microsoft Threat Intelligence | 15 | 0 | 14 | 0 | 0 | 0 | 1 | 17 |
 
 ## Timeline (rows with a first-reported date)
 
-1257 of 4566 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 107, 2026-11: 277, 2026-12: 849
+1260 of 4569 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 107, 2026-11: 277, 2026-12: 852
 
 | Busiest dates | Indicators |
 |---|---|
@@ -291,7 +291,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 **File paths:** 179 in total. Style: bare 130, windows 31, unix_abs 18. Extensions: (none) 26, .txt 18, .sh 16, .exe 12, .aspx 11, .html 9, .vbs 9, .py 8. 27 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
-**Domains:** 40 in total. TLDs: .com 13, .cn 6, .io 4, .pro 3, .lol 2, .xyz 2, .site 1, .cc 1, .top 1, .cloud 1, .de 1, .link 1, .shop 1, .icu 1, .io:3000 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (5), trycloudflare.com (1).
+**Domains:** 41 in total. TLDs: .com 13, .cn 6, .io 4, .pro 3, .lol 2, .xyz 2, .ai 1, .site 1, .cc 1, .top 1, .cloud 1, .de 1, .link 1, .shop 1, .icu 1, .io:3000 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (5), trycloudflare.com (1).
 
 | Domain | TLD | Registrar (RDAP) | Created (RDAP) |
 |---|---|---|---|
@@ -299,6 +299,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | 138[.]68[.]41[.]165[.]sslip[.]io | io | — | — |
 | 179[.]43[.]175[.]22[.]nip[.]io | io | — | — |
 | 213[.]111[.]150[.]229[.]nip[.]io | io | — | — |
+| api[.]experientiallabs[.]ai | ai | — | — |
 | artex[.]lol | lol | Porkbun LLC | 2026-10-13 |
 | artex[.]noog2infra[.]site | site | NameCheap, Inc. | 2026-08-04 |
 | artex[.]ok7777[.]eu[.]cc | cc | — | — |
@@ -338,15 +339,15 @@ Pairwise overlap of the top sources (IPs named by both):
 
 **User agents (83):** self-identifying ARTEX/ARTX 53, other 16, pentest/probe-themed 6, browser-like 6, norma/* (agent web-fetch) 2. 118 of 169 string/path/task markers contain `artex`/`artx`. Operators often leave ARTEX's default self-labels in place.
 
-**Exploited CVEs (42) by year:** 2014: 2, 2017: 5, 2019: 3, 2020: 2, 2021: 3, 2022: 2, 2023: 3, 2024: 2, 2025: 5, 2026: 15.
+**Exploited CVEs (43) by year:** 2014: 2, 2017: 5, 2019: 3, 2020: 2, 2021: 3, 2022: 2, 2023: 3, 2024: 2, 2025: 5, 2026: 16.
 
 **Email addresses (9) by domain:** gmail.com 3, divd.nl 1, example.com 1, example.local 1, nonexistent.tld 1, 127.0.0.1 1, upload.bit.nl 1. Most are probe or sign-up values, not operator identities.
 
 ## Reuse between confirmed infrastructure and console hosts
 
-- 27 of 314 confirmed/high reported IPs were themselves seen serving an ARTEX console.
+- 27 of 315 confirmed/high reported IPs were themselves seen serving an ARTEX console.
 - 38 /24 blocks contain both a confirmed/high reported IP and an ARTEX console host.
-- 77 of 180 ASNs carrying confirmed/high IPs also host ARTEX consoles.
+- 77 of 181 ASNs carrying confirmed/high IPs also host ARTEX consoles.
 
 | IP | ASN | Org | Sources |
 |---|---|---|---|

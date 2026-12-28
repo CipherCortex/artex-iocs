@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-27
+**Last updated:** 2026-12-28
 
 ## Counts
 
@@ -15,15 +15,15 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 30 | 10 |
+| domain | 30 | 11 |
 | email | 9 | 0 |
-| exploited_cve | 38 | 4 |
+| exploited_cve | 39 | 4 |
 | file_path | 125 | 54 |
 | git_commit | 8 | 0 |
 | github_repo | 5 | 0 |
 | http_header | 10 | 2 |
 | ip_port | 4 | 4 |
-| ipv4 | 3358 | 155 |
+| ipv4 | 3359 | 155 |
 | ipv6 | 2 | 1 |
 | md5 | 4 | 0 |
 | mutex | 0 | 1 |
@@ -39,22 +39,22 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | user_agent | 78 | 5 |
 | yara_rule | 4 | 0 |
 | host (Shodan/Censys pinned) | 3839 | — |
-| **Total** | **8062** | **343** |
+| **Total** | **8064** | **344** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-27 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-28 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 5031 |
-| Reported / console / both | 3358 / 3657 / 2137 |
+| Unique IPv4 (reported + console hosts) | 5032 |
+| Reported / console / both | 3359 / 3657 / 2137 |
 | /24s with ≥2 IPs | 469 (2456 IPs, 48.8%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
 | Top 10 ASNs' share | 48.5% |
 | Reported IPs named by ≥2 sources | 2598 |
-| Confirmed/high IPs also serving a console | 27 of 314 |
+| Confirmed/high IPs also serving a console | 27 of 315 |
 
 **Top hosting ASNs**
 
@@ -80,7 +80,7 @@ Computed by `analyze.py` on 2026-12-27 from this repo's data. ASN data comes fro
 | 156.234.18.0/24 | 29 | YANCYLIMITED-AS-HK - Yancy Limited | HK |
 
 **Console brands:** ARTEX 2902, AntiFox 544, ScopeWeaver 71, Autonomous Pentest Agent 12, artex-mx 11, 渗透工作台 11. **Top console ports:** 8787 (2360), 443 (968), 80 (346), 8790 (299), 22 (86).
-**User agents:** 53 of 83 self-identify as ARTEX/ARTX. **Exploited CVEs:** 42 spanning 2014–2026.
+**User agents:** 53 of 83 self-identify as ARTEX/ARTX. **Exploited CVEs:** 43 spanning 2014–2026.
 
 ## Files
 
@@ -118,7 +118,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - VulnCheck: 65
 - DIVD/Merlon forensic report: 59
 - Amazon Threat Intelligence: 38
-- James Brine: 36
+- James Brine: 37
 - socradar.io: 31
 - safedep.io: 30
 - SOCRadar: 29
@@ -128,7 +128,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 
 ## Key indicators (non-IP, non-hash)
 
-463 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+464 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -153,10 +153,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | domain | `artex.ok7777.eu[.]cc` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | domain | `artex.tokena2b[.]top` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | domain | `artxdiag20261106artx.3vd1og.dnslog[.]cn` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
-| domain | `b19b4c30946b.dnslog[.]cn` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: out-of-band interaction domain seen in worker probes |
+| domain | `b19b4c30946b.dnslog[.]cn` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: out-of-band interaction domain seen in worker probes |
 | domain | `bloonspace[.]com` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | domain | `cldbase.us-west-1.rumble[.]cloud` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - operator infra |
-| domain | `dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast[.]pro` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: out-of-band interaction domain seen in worker probes |
+| domain | `dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast[.]pro` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: out-of-band interaction domain seen in worker probes |
 | domain | `direct.xcai[.]pro` | — | [SentinelOne](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/), [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | high: ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot |
 | domain | `euploading[.]com` | 2026-11-21 | [NYDFS alert](https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI), [socradar.io](https://socradar.io/wp-content/uploads/2026/12/artex-agents-us-government-networks.pdf) | confirmed: NYDFS ARTEX industry alert (2026-11-21) |
 | domain | `fldubai[.]com` | 2026-11-02 | [Dosu incident report](https://dosu.dev/security/incident-2026-11-02) | high: Dosu Production Intrusion |
@@ -216,6 +216,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | exploited_cve | `CVE-2026-102490` | 2026-09-21 | [DIVD](https://www.divd.nl/hacked/), [DIVD (LinkedIn)](https://www.linkedin.com/posts/divd-nl_let-us-introduce-you-to-artex-now-that-our-activity-7521918922900754436-FSF-), [Sysdig](https://www.sysdig.com/blog/ai-agent-exploits-zammad-zero-days-in-divd-breach-what-we-know-and-how-to-detect-it) | confirmed: DIVD Breach (Zammad zero-day) |
 | exploited_cve | `CVE-2026-116779` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian staging server FreeSWITCH scripts - attempted, not successful |
 | exploited_cve | `CVE-2026-122051` | 2026-10-29 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck: CVE listed against confirmed ARTEX canary records |
+| exploited_cve | `CVE-2026-123890` | 2026-12-28 | [Ido Naor (@IdoNaor1 / Security Joes)](https://x.com/IdoNaor1/status/2137428188083130371) | confirmed: Security Joes: JP cloud ARTEX cluster (15+ sequential worker IDs) sweeping 1,345 VMware vCenter hosts for CVE-2026-123890 to drop XMRig onto ESXi hypervisors |
 | exploited_cve | `CVE-2026-133968` | 2026-11-26 | [Previdian](https://blog.previdian.com/uncovering-an-artex-linked-offensive-operation-in-the-wild/) | confirmed: Previdian MONAI Label honeypot (CVE-2026-133968) - exploited (root code exec) |
 | exploited_cve | `CVE-2026-136536` | 2026-10-29 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck: CVE listed against confirmed ARTEX canary records |
 | exploited_cve | `CVE-2026-138294` | 2026-10-29 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck: CVE listed against confirmed ARTEX canary records |
@@ -235,10 +236,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `/app/.artex_id` | 2026-11-26 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck canary hunt: file marker in confirmed ARTEX traffic |
 | file_path | `/app/artex` | — | [SentinelOne](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/) | high: ARTEX Operator / Backdoor Artifact |
 | file_path | `/app/data/tasks/<task>/i<intent>/raw/` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
-| file_path | `/artex_data/data/egress-audit/` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: exposed ARTEX path on the operator server |
-| file_path | `/artex_data/data/transcripts/` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: exposed ARTEX path on the operator server |
-| file_path | `/artex_data/tools/cloudflare_bypass/` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: exposed ARTEX path on the operator server |
-| file_path | `/artex_skills/` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: exposed ARTEX path on the operator server |
+| file_path | `/artex_data/data/egress-audit/` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: exposed ARTEX path on the operator server |
+| file_path | `/artex_data/data/transcripts/` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: exposed ARTEX path on the operator server |
+| file_path | `/artex_data/tools/cloudflare_bypass/` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: exposed ARTEX path on the operator server |
+| file_path | `/artex_skills/` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: exposed ARTEX path on the operator server |
 | file_path | `/etc/zammad/conf.d/contrib95` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Root-owned Zammad config; runs payload on |
 | file_path | `/geoserver/www/artx6isgnfcgl6.txt` | 2026-10-31 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck canary hunt: file marker in confirmed ARTEX traffic |
 | file_path | `/opt/zammad/.i95r` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Second SUID-root shell used by loops and |
@@ -397,8 +398,8 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | string_marker | `artex / artx / arx / probe + 4-5 digits (task-numbered names)` | 2026-12-17 | [zafran.io](https://www.zafran.io/resources/ai-agents-breached-federal-agencies) | confirmed: Zafran (Dec 17): suspected foreign-intelligence, Chinese-speaking actor used ARTEX against US federal systems (Nov 27-Dec 14) - intent numbers written into names of mailboxes, certificates, scripts and files |
 | string_marker | `artex-45861-helm-beacon` | 2026-12-18 | [Amazon Threat Intelligence](https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/) | confirmed: AWS CIRT (Dec 18): naming/user-agent indicators from real-world ARTEX agent intrusions in AWS customer environments since Aug 2026 - EKS Pod / container / Helm release name |
 | string_marker | `artex-c2` | 2026-11-24 | [flare.io](https://flare.io/learn/resources/blog/lola-ai-agent-storm-3358-artex-driven-bank-intrusions) | confirmed: Flare: Storm-3358 LOLA/ARTEX operator SSH key name |
-| string_marker | `artex-egress-<task_id>:1080` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
-| string_marker | `artex-egress-<task_id>:3128` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
+| string_marker | `artex-egress-<task_id>:1080` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
+| string_marker | `artex-egress-<task_id>:3128` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
 | string_marker | `artex-i10046` | 2026-12-10 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck canary hunt: marker in confirmed ARTEX traffic |
 | string_marker | `artex-i1086` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/), [lupovis.io](https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) |
 | string_marker | `artex-i13033` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Attacker-created Zammad admin API token |
@@ -467,7 +468,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | string_marker | `echo ARTEX_OK` | 2026-12-24 | [James Brine](https://jamesbrine.com.au/intel/artex/) | confirmed: James Brine honeypots: command verification marker appended to executed commands |
 | string_marker | `echo ARTEX_WRITE_OK` | 2026-12-24 | [James Brine](https://jamesbrine.com.au/intel/artex/) | confirmed: James Brine honeypots: command verification marker appended to write commands |
 | string_marker | `favicon mmh3 -1898746557` | 2026-12-22 | [lupovis.io](https://www.lupovis.io/blog/artex-ai-agent-19-hours-137-products-how-to-detect) | confirmed: Lupovis (Dec 22): console favicon mmh3 hash shared by many ARTEX consoles and forks (distinct from the ReversingLabs favicon hash -576220750) |
-| string_marker | `fresh_cve_2026` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
+| string_marker | `fresh_cve_2026` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
 | string_marker | `github.com/Autumn-27/artex/cmd/artex` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - Go symbol string invariant across all three builds; one of the four strings in YARA rule ARTEX_Framework_CrossPlatform |
 | string_marker | `github.com/Autumn-27/artex/evidence.(*Store).Collect` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - Go symbol string invariant across all three builds; one of the four strings in YARA rule ARTEX_Framework_CrossPlatform |
 | string_marker | `github.com/Autumn-27/artex/evidence.(*Store).Record` | 2026-12-17 | [binarydefense.com](https://binarydefense.com/resources/blog/the-art-of-exploitation-what-artex-leaves-behind) | confirmed: Binary Defense Threat Research (published Dec 17, static analysis of three ARTEX x86-64 builds tied to github.com/Autumn-27/artex) - Go symbol string invariant across all three builds; one of the four strings in YARA rule ARTEX_Framework_CrossPlatform |
@@ -479,15 +480,15 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | string_marker | `NEMESIIS-FILE` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | string_marker | `NEMESIIS-R` | 2026-12-12 | [infrawatch.com](https://infrawatch.com/blog/artex-us-government-servers-nemesiis) | confirmed: NemesIIS US-gov web-shell campaign (Infrawatch; Chinese-speaking ARTEX actor) |
 | string_marker | `NONCE51A` | 2026-12-01 | [cypho.io](https://cypho.io/blogs/artex-ai-pentest-agents-in-the-wild) | confirmed: Cypho Siren sensor telemetry: ARTEX-named agents vs exposed Docker API (Nov 21-29) |
-| string_marker | `OPERATION ARTEX SWARM` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
-| string_marker | `OPERATION HYDRA` | 2026-12-09 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
+| string_marker | `OPERATION ARTEX SWARM` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
+| string_marker | `OPERATION HYDRA` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: host or campaign marker |
 | string_marker | `pentest-probe (OAuth client name)` | 2026-12-17 | [zafran.io](https://www.zafran.io/resources/ai-agents-breached-federal-agencies) | confirmed: Zafran (Dec 17): suspected foreign-intelligence, Chinese-speaking actor used ARTEX against US federal systems (Nov 27-Dec 14) - OAuth client name |
 | string_marker | `qa.audit29a` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) |
 | string_marker | `RCE43861` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - payload marker |
 | string_marker | `service name zc + 14 or more digits` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | string_marker | `SQL Agent job hwmjob` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | string_marker | `SSH-2.0-ARTEX_probe` | 2026-12-23 | [James Brine](https://jamesbrine.com.au/intel/artex/) | confirmed: James Brine honeypots: SSH client banner (disconnects before key exchange) |
-| string_marker | `TWVdb5xQG9gXJ3pL8wR4mN2bZ7cK9odvs5` | 2026-12-14 | [etugen.io](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: destination USDT TRC-20 address specified in Wave 2 Operation ARTEX Swarm directives |
+| string_marker | `TWVdb5xQG9gXJ3pL8wR4mN2bZ7cK9odvs5` | 2026-12-14 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: destination USDT TRC-20 address specified in Wave 2 Operation ARTEX Swarm directives |
 | string_marker | `zz11694probe` | 2026-12-15 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | confirmed: Microsoft: zz##### intent-ID naming seen in other ARTEX-confirmed breaches (unnamed) |
 | string_marker | `zz11965_cfg` | 2026-12-15 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | confirmed: Microsoft: zz##### intent-ID naming seen in other ARTEX-confirmed breaches (unnamed) |
 | string_marker | `zz11965_perm` | 2026-12-15 | [Microsoft Threat Intelligence](https://www.microsoft.com/en-us/security/blog/2026/12/14/agentic-offensive-framework-used-software-supply-chain-attack-affecting-hundreds/) | confirmed: Microsoft: zz##### intent-ID naming seen in other ARTEX-confirmed breaches (unnamed) |
