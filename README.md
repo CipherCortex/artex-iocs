@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-28
+**Last updated:** 2026-12-29
 
 ## Counts
 
@@ -18,12 +18,12 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | domain | 30 | 10 |
 | email | 9 | 0 |
 | exploited_cve | 39 | 4 |
-| file_path | 125 | 54 |
+| file_path | 128 | 54 |
 | git_commit | 8 | 0 |
 | github_repo | 5 | 0 |
-| http_header | 10 | 2 |
+| http_header | 11 | 2 |
 | ip_port | 4 | 4 |
-| ipv4 | 3359 | 155 |
+| ipv4 | 3361 | 155 |
 | ipv6 | 2 | 1 |
 | md5 | 4 | 0 |
 | mutex | 0 | 1 |
@@ -39,22 +39,22 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | user_agent | 78 | 5 |
 | yara_rule | 4 | 0 |
 | host (Shodan/Censys pinned) | 3839 | — |
-| **Total** | **8064** | **343** |
+| **Total** | **8070** | **343** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-28 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-29 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
-| Unique IPv4 (reported + console hosts) | 5032 |
-| Reported / console / both | 3359 / 3657 / 2137 |
+| Unique IPv4 (reported + console hosts) | 5034 |
+| Reported / console / both | 3361 / 3657 / 2137 |
 | /24s with ≥2 IPs | 469 (2456 IPs, 48.8%) |
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
 | Top 10 ASNs' share | 48.5% |
 | Reported IPs named by ≥2 sources | 2598 |
-| Confirmed/high IPs also serving a console | 27 of 315 |
+| Confirmed/high IPs also serving a console | 27 of 317 |
 
 **Top hosting ASNs**
 
@@ -128,7 +128,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 
 ## Key indicators (non-IP, non-hash)
 
-464 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+468 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -243,6 +243,8 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `/etc/zammad/conf.d/contrib95` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Root-owned Zammad config; runs payload on |
 | file_path | `/geoserver/www/artx6isgnfcgl6.txt` | 2026-10-31 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck canary hunt: file marker in confirmed ARTEX traffic |
 | file_path | `/opt/zammad/.i95r` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Second SUID-root shell used by loops and |
+| file_path | `/root/.ssh/boxpull` | 2026-12-29 | [Ido Naor (@IdoNaor1 / Security Joes)](https://x.com/IdoNaor1/status/2137669270838358201) | confirmed: Security Joes Part 3 Op 4: SSH path used to push ARTEX shards across 6 nodes on BL Networks (AS399629) |
+| file_path | `/root/w02` | 2026-12-29 | [Ido Naor (@IdoNaor1 / Security Joes)](https://x.com/IdoNaor1/status/2137669267763896479) | confirmed: Security Joes Part 3 Op 3: NemesIIS + MiCollab + GodPotato crew runs /root/w02 with a custom w02 AD post-exploitation kit |
 | file_path | `/tmp/artx_created_$N` | 2026-10-31 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck canary hunt: file marker in confirmed ARTEX traffic |
 | file_path | `/tmp/EXECUTED_NOEXFIL` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - host marker |
 | file_path | `/tmp/zqa/systemd-timesyncd` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
@@ -320,6 +322,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | file_path | `invoices_pii.jsonl` | 2026-12-18 | [lupovis.io](https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list) | confirmed: Lupovis indicators: delivery file from the ARTEX operator workspace |
 | file_path | `invoices_pii_sixcols.csv` | 2026-12-18 | [lupovis.io](https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list) | confirmed: Lupovis indicators: delivery file from the ARTEX operator workspace |
 | file_path | `msdtc.exe` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor name on operator host (randomized on victims) |
+| file_path | `nemesiis_exec.py` | 2026-12-29 | [Ido Naor (@IdoNaor1 / Security Joes)](https://x.com/IdoNaor1/status/2137669267763896479) | confirmed: Security Joes Part 3 Op 3: nemesiis_exec.py carries a "by clevergod" banner linking to a public tool author |
 | file_path | `nonexistent-i3185` | 2026-09-24 | [Palo Alto Unit 42](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt) | medium: Unit 42 Exposed APIs & IdP Probing (Canary S3 Keys) |
 | file_path | `Notexist-xyz` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
 | file_path | `opt/websehll2/artex.php` | 2026-12-22 | [James Brine](https://jamesbrine.com.au/intel/artex/) | confirmed: James Brine honeypots: one-line PHP web shell written via privileged Docker container mount |
@@ -366,6 +369,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | http_header | `www-authenticate: artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | http_header | `x-artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | http_header | `X-Artex-Auth: basic` | 2026-12-27 | [Michael Koczwara (@MichalKoczwara)](https://x.com/MichalKoczwara/status/2137153693224984775) | confirmed: Hardcoded HTTP response header set by ARTEX Basic Auth code; 353 hosts on Shodan 2026-12-27 |
+| http_header | `X-Artex-Replay-Nonce` | 2026-12-28 | [CrowdSec](https://crowdsec.net/blog/detect-block-artex) | confirmed: CrowdSec (Dec 28): ARTEX-specific HTTP header matched by crowdsecurity/generic-agentic-pentest-markers |
 | http_header | `X-ARTX-KEY` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header |
 | http_header | `X-K / X-Op / X-Exe / X-Args / X-Cmd / X-Sid / X-Dst (loader headers)` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | http_header | `x-marker: artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |

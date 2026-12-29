@@ -1,6 +1,6 @@
 # ARTEX IOCs: full table
 
-Last updated: 2026-12-28. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
+Last updated: 2026-12-29. Network indicators are defanged; raw values are in [iocs.csv](iocs.csv).
 
 ## account (9)
 
@@ -129,7 +129,7 @@ Last updated: 2026-12-28. Network indicators are defanged; raw values are in [io
 | exploited_cve | `CVE-2026-33497` | 2026-11-29 | [Previdian](https://blog.previdian.com/artex-traffic-previdian-threat-intelligence-report-november-2026/) | confirmed: Previdian honeypot ARTEX traffic Oct 18-Nov 15 (WebLogic/Langflow/Flowise; attempts only) - attempted |
 | exploited_cve | `CVE-2026-37004` | 2026-10-29 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck: CVE listed against confirmed ARTEX canary records |
 
-## file_path (125)
+## file_path (128)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -152,6 +152,8 @@ Last updated: 2026-12-28. Network indicators are defanged; raw values are in [io
 | file_path | `/etc/zammad/conf.d/contrib95` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Root-owned Zammad config; runs payload on |
 | file_path | `/geoserver/www/artx6isgnfcgl6.txt` | 2026-10-31 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck canary hunt: file marker in confirmed ARTEX traffic |
 | file_path | `/opt/zammad/.i95r` | 2026-11-26 | [DIVD/Merlon forensic report](https://csirt.divd.nl/downloads/DIVD-2026-00014/DIVD-2026-00014-forensics-report.pdf) | confirmed: DIVD/Merlon forensic report: DIVD breach (Sep 21-22) - Second SUID-root shell used by loops and |
+| file_path | `/root/.ssh/boxpull` | 2026-12-29 | [Ido Naor (@IdoNaor1 / Security Joes)](https://x.com/IdoNaor1/status/2137669270838358201) | confirmed: Security Joes Part 3 Op 4: SSH path used to push ARTEX shards across 6 nodes on BL Networks (AS399629) |
+| file_path | `/root/w02` | 2026-12-29 | [Ido Naor (@IdoNaor1 / Security Joes)](https://x.com/IdoNaor1/status/2137669267763896479) | confirmed: Security Joes Part 3 Op 3: NemesIIS + MiCollab + GodPotato crew runs /root/w02 with a custom w02 AD post-exploitation kit |
 | file_path | `/tmp/artx_created_$N` | 2026-10-31 | [vulncheck.com](https://www.vulncheck.com/blog/hunting-for-artex) | confirmed: VulnCheck canary hunt: file marker in confirmed ARTEX traffic |
 | file_path | `/tmp/EXECUTED_NOEXFIL` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - host marker |
 | file_path | `/tmp/zqa/systemd-timesyncd` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
@@ -229,6 +231,7 @@ Last updated: 2026-12-28. Network indicators are defanged; raw values are in [io
 | file_path | `invoices_pii.jsonl` | 2026-12-18 | [lupovis.io](https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list) | confirmed: Lupovis indicators: delivery file from the ARTEX operator workspace |
 | file_path | `invoices_pii_sixcols.csv` | 2026-12-18 | [lupovis.io](https://www.lupovis.io/blog/ai-agent-hong-kong-travellers-unflown-call-list) | confirmed: Lupovis indicators: delivery file from the ARTEX operator workspace |
 | file_path | `msdtc.exe` | 2026-12-03 | [sophos.com](https://www.sophos.com/en-us/blog/backstage-at-an-artex-financial-campaign) | confirmed: Sophos CTU: exposed ARTEX operator server, ~100-org financial/digital-asset campaign (Oct 9-Nov 11) - AdaptixC2 backdoor name on operator host (randomized on victims) |
+| file_path | `nemesiis_exec.py` | 2026-12-29 | [Ido Naor (@IdoNaor1 / Security Joes)](https://x.com/IdoNaor1/status/2137669267763896479) | confirmed: Security Joes Part 3 Op 3: nemesiis_exec.py carries a "by clevergod" banner linking to a public tool author |
 | file_path | `nonexistent-i3185` | 2026-09-24 | [Palo Alto Unit 42](https://github.com/PaloAltoNetworks/Unit42-timely-threat-intel/blob/main/2026-10-30-activity-using-ARTEX-agentic-AI.txt) | medium: Unit 42 Exposed APIs & IdP Probing (Canary S3 Keys) |
 | file_path | `Notexist-xyz` | — | [Datadog Security Labs](https://securitylabs.datadoghq.com/articles/artex-agentic-attacks-aws-environments/) | medium: Datadog AWS S3 Recon Canary |
 | file_path | `opt/websehll2/artex.php` | 2026-12-22 | [James Brine](https://jamesbrine.com.au/intel/artex/) | confirmed: James Brine honeypots: one-line PHP web shell written via privileged Docker container mount |
@@ -282,7 +285,7 @@ Last updated: 2026-12-28. Network indicators are defanged; raw values are in [io
 | github_repo | `adaptnova/jcode` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 | github_repo | `labc3/ci-verify-20261210` | 2026-12-16 | [safedep.io](https://safedep.io/blog/artex-in-the-wild) | confirmed: SafeDep: ARTEX agent GitHub Actions secret theft (PKU-Alignment/safe-rlhf, Sakura-Path/leiyu), Dec 16 |
 
-## http_header (10)
+## http_header (11)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -290,6 +293,7 @@ Last updated: 2026-12-28. Network indicators are defanged; raw values are in [io
 | http_header | `www-authenticate: artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | http_header | `x-artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
 | http_header | `X-Artex-Auth: basic` | 2026-12-27 | [Michael Koczwara (@MichalKoczwara)](https://x.com/MichalKoczwara/status/2137153693224984775) | confirmed: Hardcoded HTTP response header set by ARTEX Basic Auth code; 353 hosts on Shodan 2026-12-27 |
+| http_header | `X-Artex-Replay-Nonce` | 2026-12-28 | [CrowdSec](https://crowdsec.net/blog/detect-block-artex) | confirmed: CrowdSec (Dec 28): ARTEX-specific HTTP header matched by crowdsecurity/generic-agentic-pentest-markers |
 | http_header | `X-ARTX-KEY` | 2026-11-29 | [Eye Security](https://labs.eye.security/how-we-defended-against-an-ai-driven-attack/) | confirmed: Eye Security: ARTEX intrusion of unnamed Dutch/European e-commerce firm (gift-card theft; Nov 2026) - webshell auth header |
 | http_header | `X-K / X-Op / X-Exe / X-Args / X-Cmd / X-Sid / X-Dst (loader headers)` | 2026-12-13 | [socradar.io](https://socradar.io/blog/global-nemesiis-pandemic/) | confirmed: NemesIIS Operator #2 (SOCRadar Dec 12; Singapore server, ARTEX+DeepSeek recon, fileless loader) |
 | http_header | `x-marker: artex` | 2026-12-21 | [proofpoint.com](https://www.proofpoint.com/us/blog/threat-insight/security-brief-emerging-threats-artex-signatures-available-community) | confirmed: Proofpoint ET ARTEX signatures (Dec 21; detection indicators) |
@@ -306,7 +310,7 @@ Last updated: 2026-12-28. Network indicators are defanged; raw values are in [io
 | ip_port | `23.248.226.250:8001` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
 | ip_port | `38.244.50.120:8000` | 2026-12-04 | [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | confirmed: South Korea Finance (Unattributed/TAG-217) - Hunt.io infra pivot |
 
-## ipv4 (3359)
+## ipv4 (3361)
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -3155,9 +3159,11 @@ Last updated: 2026-12-28. Network indicators are defanged; raw values are in [io
 | ipv4 | `8.209.239[.]239` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `8.209.253[.]246` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `8.209.78[.]55` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `8.211.134[.]28` | 2026-12-24 | [Frappe](https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026) | confirmed: Frappe Cloud intrusion: second Alibaba Cloud Japan address used in attacks on internal systems on Dec 24 |
 | ipv4 | `8.211.136[.]255` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `8.211.152[.]82` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `8.211.166[.]96` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
+| ipv4 | `8.211.171[.]15` | 2026-12-23 | [Frappe](https://frappe.io/blog/frappe-cloud/security-incident-23-12-2026) | confirmed: Frappe Cloud intrusion (Dec 23-27): main attack source, Alibaba Cloud Japan (AS45102); AI agents used ARTEX or a modified version |
 | ipv4 | `8.211.175[.]219` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `8.211.182[.]18` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |
 | ipv4 | `8.211.189[.]226` | — | [ReversingLabs IOC CSV](https://3375217.fs1.hubspotusercontent-na1.net/hubfs/3375217/ReveringLabs_IOCs_artex.csv) | medium: ARTEX & Forks Infrastructure (ReversingLabs) |

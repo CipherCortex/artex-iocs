@@ -23,6 +23,8 @@ indicator,ext,style,canary_like
 /etc/zammad/conf.d/contrib95,,unix,False
 /geoserver/www/artx6isgnfcgl6.txt,.txt,unix,False
 /opt/zammad/.i95r,,unix,False
+/root/.ssh/boxpull,,unix,False
+/root/w02,,unix,False
 /tmp/artx_created_$N,,unix,False
 /tmp/EXECUTED_NOEXFIL,,unix,False
 /tmp/zqa/systemd-timesyncd,,unix,False
@@ -115,6 +117,7 @@ laravel_probe.sh,.sh,bare,False
 Microsoft.Web.Deployment.Health.dll,.dll,bare,False
 Microsoft\EdgeUpdate\ewzio2zs\ths75esvc.exe,.exe,windows,False
 msdtc.exe,.exe,bare,False
+nemesiis_exec.py,.py,bare,False
 nonexistent-i3185,,bare,True
 Notexist-xyz,,bare,True
 opt/websehll2/artex.php,.php,bare,False
