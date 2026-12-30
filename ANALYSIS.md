@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-29 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-30 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -22,7 +22,7 @@ Generated 2026-12-29 by `analyze.py` from `iocs.csv`. Every figure here is compu
 | Leads only (source says suspected) | 155 |
 | Reported with confirmed/high confidence | 317 |
 
-Indicator rows by type: host 3839, ipv4 3516, sha256 431, file_path 182, string_marker 141, user_agent 83, exploited_cve 43, domain 40, url 19, url_path 15, http_header 13, scheduled_task 13, sha1 13, account 9, email 9, git_commit 8, ip_port 8, github_repo 5, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
+Indicator rows by type: host 3839, ipv4 3516, sha256 457, file_path 182, string_marker 141, user_agent 83, exploited_cve 43, domain 41, url 19, url_path 15, http_header 13, scheduled_task 13, sha1 13, account 9, email 9, git_commit 8, ip_port 8, github_repo 5, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
@@ -210,12 +210,12 @@ Brand = the part of the HTML title before the separator. There are 66 distinct b
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
 | TGSEC 社区专属版 | 4 | 0 | AS401701 |
-| LMTex | 3 | 0 | AS62468 |
+| LMTex | 3 | 0 | AS401701 |
 | ARTP | 2 | 2 | AS932 |
 | 鲲鹏渗透 | 2 | 1 | AS136907 |
-| Artex 远端实例 | 2 | 0 | AS22439 |
+| Artex 远端实例 | 2 | 0 | AS42960 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
-| 888 | 2 | 0 | AS62904 |
+| 888 | 2 | 0 | AS979 |
 | SHRIKE | 2 | 0 | AS4907 |
 | DARKIN | 2 | 0 | AS138995 |
 | Raidlex | 1 | 1 | AS138968 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-1265 of 4574 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 107, 2026-11: 277, 2026-12: 857
+1292 of 4601 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 107, 2026-11: 277, 2026-12: 884
 
 | Busiest dates | Indicators |
 |---|---|
@@ -278,6 +278,7 @@ Pairwise overlap of the top sources (IPs named by both):
 |---|---|---|
 | sha256 | ARTEX & Forks Operator Binary | 183 |
 | sha256 | CyberSuperMan | 111 |
+| sha256 | Security Joes ARTEX hunt: 26 custom operator tools | 26 |
 | sha256 | DIVD/Merlon forensic report: DIVD breach | 24 |
 | sha256 | DEUTZ SerDia updater supply chain | 19 |
 | sha256 | Atos TRC LATAM cluster | 16 |
@@ -287,11 +288,10 @@ Pairwise overlap of the top sources (IPs named by both):
 | sha256 | ARTEX & Forks Console Favicon | 9 |
 | sha256 | Chainstack incident | 8 |
 | sha1 | NemesIIS ARTEX-FLEET / FleetAgent V8 | 7 |
-| sha256 | JFrog: ARTEX agent Hugging Face credential-stealer models | 7 |
 
 **File paths:** 182 in total. Style: bare 131, windows 31, unix_abs 20. Extensions: (none) 28, .txt 18, .sh 16, .exe 12, .aspx 11, .py 9, .html 9, .vbs 9. 27 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
-**Domains:** 40 in total. TLDs: .com 13, .cn 6, .io 4, .pro 3, .lol 2, .xyz 2, .site 1, .cc 1, .top 1, .cloud 1, .de 1, .link 1, .shop 1, .icu 1, .io:3000 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (5), trycloudflare.com (1).
+**Domains:** 41 in total. TLDs: .com 13, .cn 6, .io 4, .pro 3, .lol 2, .xyz 2, .site 1, .cc 1, .top 1, .cloud 1, .stream 1, .de 1, .link 1, .shop 1, .icu 1, .io:3000 1, .love 1. 6 contain `artex`/`artx` in the name. Free services abused for callbacks: dnslog.cn (5), trycloudflare.com (1).
 
 | Domain | TLD | Registrar (RDAP) | Created (RDAP) |
 |---|---|---|---|
@@ -307,6 +307,7 @@ Pairwise overlap of the top sources (IPs named by both):
 | b19b4c30946b[.]dnslog[.]cn | cn | — | — |
 | bloonspace[.]com | com | Porkbun LLC | 2026-01-16 |
 | cldbase[.]us-west-1[.]rumble[.]cloud | cloud | Tucows Domains Inc. | 2021-08-28 |
+| darkrelay[.]stream | stream | Cloudflare, Inc. | 2026-12-15 |
 | dcd1bvs47are03v1sp1gbospgwt6w9wa8[.]oast[.]pro | pro | — | — |
 | deutz-diagnose[.]de | de | — | — |
 | direct[.]xcai[.]pro | pro | — | — |

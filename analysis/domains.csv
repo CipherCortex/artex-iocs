@@ -11,6 +11,7 @@ artxdiag20261106artx.3vd1og.dnslog.cn,dnslog.cn,cn,True,,,Eye Security: ARTEX in
 b19b4c30946b.dnslog.cn,dnslog.cn,cn,False,,,Etugen IOC list: out-of-band interaction domain seen in worker probes
 bloonspace.com,bloonspace.com,com,False,Porkbun LLC,2026-01-16,FOG0003 ZQAgent backdoor via ARTEX (NVISO)
 cldbase.us-west-1.rumble.cloud,rumble.cloud,cloud,False,Tucows Domains Inc.,2021-08-28,JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - o
+darkrelay.stream,darkrelay.stream,stream,False,"Cloudflare, Inc.",2026-12-15,Security Joes Part 4 Op1 Indonesian-speaking operator (makima)
 dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast.pro,oast.pro,pro,False,,,Etugen IOC list: out-of-band interaction domain seen in worker probes
 deutz-diagnose.de,deutz-diagnose.de,de,False,,,DEUTZ SerDia updater supply chain (Microsoft: AOF potentially ARTEX-de
 direct.xcai.pro,xcai.pro,pro,False,,,ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot

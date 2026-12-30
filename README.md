@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-29
+**Last updated:** 2026-12-30
 
 ## Counts
 
@@ -15,7 +15,7 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | cidr | 1 | 1 |
 | container_image | 3 | 0 |
 | detection_name | 1 | 0 |
-| domain | 30 | 10 |
+| domain | 31 | 10 |
 | email | 9 | 0 |
 | exploited_cve | 39 | 4 |
 | file_path | 128 | 54 |
@@ -31,7 +31,7 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | runner_label | 4 | 0 |
 | scheduled_task | 3 | 10 |
 | sha1 | 4 | 9 |
-| sha256 | 400 | 31 |
+| sha256 | 426 | 31 |
 | string_marker | 106 | 35 |
 | tls_cert_cn | 1 | 1 |
 | url | 3 | 16 |
@@ -39,11 +39,11 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | user_agent | 78 | 5 |
 | yara_rule | 4 | 0 |
 | host (Shodan/Censys pinned) | 3839 | — |
-| **Total** | **8070** | **343** |
+| **Total** | **8097** | **343** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-29 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-30 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
@@ -120,15 +120,15 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - Amazon Threat Intelligence: 38
 - James Brine: 37
 - socradar.io: 31
+- Ido Naor (@IdoNaor1 / Security Joes): 31
 - safedep.io: 30
 - SOCRadar: 29
 - Eye Security: 28
 - Previdian: 27
-- Microsoft Threat Intelligence: 26
 
 ## Key indicators (non-IP, non-hash)
 
-468 rows. IPs and hashes are in [IOCS.md](IOCS.md).
+469 rows. IPs and hashes are in [IOCS.md](IOCS.md).
 
 | Type | Indicator | First Seen/Reported | Source | Notes |
 |---|---|---|---|---|
@@ -156,6 +156,7 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 | domain | `b19b4c30946b.dnslog[.]cn` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: out-of-band interaction domain seen in worker probes |
 | domain | `bloonspace[.]com` | 2026-11-23 | [NVISO Labs](https://blog.nviso.eu/2026/11/23/artex-fog0003-zqagent-backdoor/) | confirmed: FOG0003 ZQAgent backdoor via ARTEX (NVISO) |
 | domain | `cldbase.us-west-1.rumble[.]cloud` | 2026-11-25 | [JFrog](https://research.jfrog.com/post/the-agent-that-robbed-itself-an-ai-driven-hugging-face-malware-campaign-leaks-its-own-operator/) | confirmed: JFrog: ARTEX agent Hugging Face credential-stealer models (Nov 24) - operator infra |
+| domain | `darkrelay[.]stream` | 2026-12-30 | [Ido Naor (@IdoNaor1 / Security Joes)](https://x.com/IdoNaor1/status/2138163948293595144) | confirmed: Security Joes Part 4 Op1 Indonesian-speaking operator (makima) |
 | domain | `dcd1bvs47are03v1sp1gbospgwt6w9wa8.oast[.]pro` | 2026-12-09 | [Etugen](https://etugen.io/blog/artex-autonomous-swarm-financial-igaming/) | confirmed: Etugen IOC list: out-of-band interaction domain seen in worker probes |
 | domain | `direct.xcai[.]pro` | — | [SentinelOne](https://www.sentinelone.com/blog/artex-unmasked-the-rise-of-ai-powered-artex-in-cybercrime-espionage/), [hunt.io](https://hunt.io/blog/artex-south-korea-bank-infrastructure) | high: ARTEX Operator Shims / Recon / Exploit Callback ; Hunt.io infra pivot |
 | domain | `euploading[.]com` | 2026-11-21 | [NYDFS alert](https://www.dfs.ny.gov/industry_guidance/industry_letters/20261121-cybersecurity-alert-Artex-AI), [socradar.io](https://socradar.io/wp-content/uploads/2026/12/artex-agents-us-government-networks.pdf) | confirmed: NYDFS ARTEX industry alert (2026-11-21) |
