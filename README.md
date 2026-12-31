@@ -4,7 +4,7 @@ Open, sourced indicators of compromise for **ARTEX**, the open-source multi-agen
 
 Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a daily sweep.
 
-**Last updated:** 2026-12-30
+**Last updated:** 2026-12-31
 
 ## Counts
 
@@ -31,7 +31,7 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | runner_label | 4 | 0 |
 | scheduled_task | 3 | 10 |
 | sha1 | 4 | 9 |
-| sha256 | 426 | 31 |
+| sha256 | 451 | 31 |
 | string_marker | 106 | 35 |
 | tls_cert_cn | 1 | 1 |
 | url | 3 | 16 |
@@ -39,11 +39,11 @@ Maintained by [Cipher Cortex](https://ciphercortex.com/research). Updated by a d
 | user_agent | 78 | 5 |
 | yara_rule | 4 | 0 |
 | host (Shodan/Censys pinned) | 3839 | — |
-| **Total** | **8097** | **343** |
+| **Total** | **8122** | **343** |
 
 ## Analysis
 
-Computed by `analyze.py` on 2026-12-30 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
+Computed by `analyze.py` on 2026-12-31 from this repo's data. ASN data comes from iptoasn.com. The full write-up is in [ANALYSIS.md](ANALYSIS.md), and CSVs are in [`analysis/`](analysis/). Console rows are Shodan/Censys pivots: an exposed console shows ARTEX is installed, not that it is used maliciously.
 
 | Metric | Value |
 |---|---|
@@ -53,7 +53,7 @@ Computed by `analyze.py` on 2026-12-30 from this repo's data. ASN data comes fro
 | /24s with ≥10 IPs | 29 (1262 IPs) |
 | Contiguous runs (≥3 IPs) | 83 (1237 IPs); 16 are whole-/27-style runs of 29 |
 | Top 10 ASNs' share | 48.5% |
-| Reported IPs named by ≥2 sources | 2598 |
+| Reported IPs named by ≥2 sources | 2599 |
 | Confirmed/high IPs also serving a console | 27 of 317 |
 
 **Top hosting ASNs**
@@ -117,10 +117,10 @@ Network indicators in the Markdown tables are defanged (`hxxp`, `[.]`, `[@]`). R
 - group-ib.com: 127
 - VulnCheck: 65
 - DIVD/Merlon forensic report: 59
+- Ido Naor (@IdoNaor1 / Security Joes): 57
 - Amazon Threat Intelligence: 38
 - James Brine: 37
 - socradar.io: 31
-- Ido Naor (@IdoNaor1 / Security Joes): 31
 - safedep.io: 30
 - SOCRadar: 29
 - Eye Security: 28

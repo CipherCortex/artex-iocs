@@ -8,8 +8,11 @@ sha256,Atos TRC LATAM cluster,16
 sha256,SOCRadar STRU,10
 sha256,NemesIIS Operator #2,10
 sha256,huntback: ARTEX console intrusion of South Korean university,10
+sha256,Security Joes ARTEX hunt Dec 31: opc side-load kit,9
 sha256,ARTEX & Forks Console Favicon,9
 sha256,Chainstack incident,8
+sha256,Security Joes ARTEX hunt Dec 31: CyberStrikeAI / POJUN kit,8
+sha256,Security Joes ARTEX hunt Dec 31: sxq webshell kit,8
 sha1,NemesIIS ARTEX-FLEET / FleetAgent V8,7
 sha256,JFrog: ARTEX agent Hugging Face credential-stealer models,7
 sha256,NemesIIS US-gov web-shell campaign,5

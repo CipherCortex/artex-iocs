@@ -1,6 +1,6 @@
 # ARTEX IOC analysis
 
-Generated 2026-12-30 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
+Generated 2026-12-31 by `analyze.py` from `iocs.csv`. Every figure here is computed from the repo data. Machine-readable outputs are in [`analysis/`](analysis/).
 
 ## Method and caveats
 
@@ -22,7 +22,7 @@ Generated 2026-12-30 by `analyze.py` from `iocs.csv`. Every figure here is compu
 | Leads only (source says suspected) | 155 |
 | Reported with confirmed/high confidence | 317 |
 
-Indicator rows by type: host 3839, ipv4 3516, sha256 457, file_path 182, string_marker 141, user_agent 83, exploited_cve 43, domain 41, url 19, url_path 15, http_header 13, scheduled_task 13, sha1 13, account 9, email 9, git_commit 8, ip_port 8, github_repo 5, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
+Indicator rows by type: host 3839, ipv4 3516, sha256 482, file_path 182, string_marker 141, user_agent 83, exploited_cve 43, domain 41, url 19, url_path 15, http_header 13, scheduled_task 13, sha1 13, account 9, email 9, git_commit 8, ip_port 8, github_repo 5, md5 4, runner_label 4, yara_rule 4, container_image 3, ipv6 3, cidr 2, tls_cert_cn 2, asn 1, detection_name 1, mutex 1, registry_run 1
 
 ## Network blocks
 
@@ -209,13 +209,13 @@ Brand = the part of the HTML title before the separator. There are 66 distinct b
 | 观澜SEC | 6 | 4 | AS45753 |
 | 月落 | 6 | 0 | AS45090 |
 | BoomInner | 5 | 0 | AS154376 |
-| TGSEC 社区专属版 | 4 | 0 | AS401701 |
-| LMTex | 3 | 0 | AS401701 |
+| TGSEC 社区专属版 | 4 | 0 | AS51167 |
+| LMTex | 3 | 0 | AS136188 |
 | ARTP | 2 | 2 | AS932 |
 | 鲲鹏渗透 | 2 | 1 | AS136907 |
 | Artex 远端实例 | 2 | 0 | AS42960 |
 | ARTEX-Pro | 2 | 0 | AS20473 |
-| 888 | 2 | 0 | AS979 |
+| 888 | 2 | 0 | AS62904 |
 | SHRIKE | 2 | 0 | AS4907 |
 | DARKIN | 2 | 0 | AS138995 |
 | Raidlex | 1 | 1 | AS138968 |
@@ -239,8 +239,8 @@ Pivot types:
 
 | Sources naming the IP | IPs |
 |---|---|
-| 1 | 763 |
-| 2 | 2527 |
+| 1 | 762 |
+| 2 | 2528 |
 | 3 | 61 |
 | 4 | 5 |
 | 5 | 5 |
@@ -262,7 +262,7 @@ Pairwise overlap of the top sources (IPs named by both):
 
 ## Timeline (rows with a first-reported date)
 
-1292 of 4601 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 107, 2026-11: 277, 2026-12: 884
+1317 of 4626 non-host rows carry a date. By month: 2026-08: 3, 2026-09: 21, 2026-10: 107, 2026-11: 277, 2026-12: 909
 
 | Busiest dates | Indicators |
 |---|---|
@@ -285,9 +285,9 @@ Pairwise overlap of the top sources (IPs named by both):
 | sha256 | SOCRadar STRU | 10 |
 | sha256 | NemesIIS Operator #2 | 10 |
 | sha256 | huntback: ARTEX console intrusion of South Korean university | 10 |
+| sha256 | Security Joes ARTEX hunt Dec 31: opc side-load kit | 9 |
 | sha256 | ARTEX & Forks Console Favicon | 9 |
 | sha256 | Chainstack incident | 8 |
-| sha1 | NemesIIS ARTEX-FLEET / FleetAgent V8 | 7 |
 
 **File paths:** 182 in total. Style: bare 131, windows 31, unix_abs 20. Extensions: (none) 28, .txt 18, .sh 16, .exe 12, .aspx 11, .py 9, .html 9, .vbs 9. 27 are canary/probe names (e.g. `no-such`, `nonexistent`, `zz`). These are agent self-tests for existence checks, not malware.
 
